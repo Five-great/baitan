@@ -1,5 +1,5 @@
 import "./modulepreload-polyfill-DaKOjhqt.js";
-import { f as findProfileByAgentCode, s as switchProfile, a as addProfile, g as getOrCreateProfile, i as initStorage, C as COLLECTIONS, b as storage } from "./schema-CxiIvDUT.js";
+import { f as findProfileWithAgentStore, s as switchProfile, a as findProfileByAgentCode, b as addProfile, g as getOrCreateProfile, i as initStorage, C as COLLECTIONS, c as storage } from "./schema-DiElPGfE.js";
 function fromBase64(b64) {
   const bin = atob(String(b64 || ""));
   const bytes = new Uint8Array(bin.length);
@@ -29,15 +29,25 @@ window.addEventListener("message", async (event) => {
       agentStore.updatedAt = Date.now();
     }
     const profileName = agent.name ? agent.name + "的店" : "代理店铺";
+    const parentId = String(agent.parentStoreId || agentStore && agentStore.id || "");
+    try {
+      const existing = await findProfileWithAgentStore({ code: agent.code, parentStoreId: parentId });
+      if (existing) {
+        switchProfile(existing.profileId);
+        say("本机已有这家店和代理身份，直接进入…");
+        if (event.source) event.source.postMessage({ type: "stall-boot-ok", code: agent.code || "" }, "*");
+        return;
+      }
+    } catch (e) {
+      console.warn("[boot] 查找已有代理配置档失败", e);
+    }
     const oldPid = findProfileByAgentCode(agent.code, profileName);
     if (oldPid) {
       switchProfile(oldPid);
-      say("本机已有这个代理的数据，直接进入…");
-      if (event.source) event.source.postMessage({ type: "stall-boot-ok", code: agent.code || "" }, "*");
-      return;
+    } else {
+      const newId = addProfile(profileName, { agentCode: agent.code });
+      switchProfile(newId);
     }
-    const newId = addProfile(profileName, { agentCode: agent.code });
-    switchProfile(newId);
     const cur = getOrCreateProfile();
     await initStorage({ dbName: "stall3_" + cur.id });
     for (const name of COLLECTIONS) {

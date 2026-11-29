@@ -321,12 +321,13 @@ function readOverride() {
     return {};
   }
 }
-function currentDbName() {
-  const p = getOrCreateProfile();
-  const base = "stall3_" + p.id;
+function dbNameForProfile(profileId) {
+  const base = "stall3_" + profileId;
   const map = readOverride();
-  const alt = map[p.id];
-  return alt || base;
+  return map[profileId] || base;
+}
+function currentDbName() {
+  return dbNameForProfile(getOrCreateProfile().id);
 }
 function setDbOverride(profileId, dbName) {
   const map = readOverride();
@@ -339,6 +340,45 @@ function setDbOverride(profileId, dbName) {
 }
 function baseDbName(profileId) {
   return "stall3_" + profileId;
+}
+async function dbExists(name) {
+  try {
+    if (typeof indexedDB === "undefined" || !indexedDB.databases) return true;
+    const dbs = await indexedDB.databases();
+    return dbs.some((d) => d.name === name);
+  } catch (e) {
+    return true;
+  }
+}
+async function findProfileWithAgentStore({ code = "", parentStoreId = "" } = {}) {
+  const c = String(code || "").trim().toUpperCase();
+  if (!c || typeof indexedDB === "undefined") return null;
+  const list = readProfiles();
+  if (!list.length) return null;
+  const curId = readCurrentProfileId();
+  const ordered = list.slice().sort((a, b) => a.id === curId ? -1 : b.id === curId ? 1 : 0);
+  for (const p of ordered) {
+    const dbName = dbNameForProfile(p.id);
+    if (!await dbExists(dbName)) continue;
+    const adapter = createIndexedDBAdapter(dbName);
+    try {
+      await adapter.init();
+      const agents = await adapter.read("agents");
+      const stores = await adapter.read("stores");
+      const agent = (Array.isArray(agents) ? agents : []).find((a) => String(a.code || "").toUpperCase() === c);
+      if (!agent) continue;
+      const ids = [String(parentStoreId || ""), String(agent.parentStoreId || "")].filter(Boolean);
+      const store = (Array.isArray(stores) ? stores : []).find((s) => !s.placeholder && ids.includes(String(s.id)));
+      if (store) return { profileId: p.id, dbName, storeId: store.id, agentId: agent.id };
+    } catch (e) {
+    } finally {
+      try {
+        await adapter.close();
+      } catch (e) {
+      }
+    }
+  }
+  return null;
 }
 function readDriverPref() {
   try {
@@ -682,22 +722,23 @@ export {
   ROLE as R,
   THEME_COLORS as T,
   UNITS as U,
-  addProfile as a,
-  storage as b,
-  createIndexedDBAdapter as c,
-  defaultMeta as d,
-  defaultSettings as e,
-  findProfileByAgentCode as f,
+  findProfileByAgentCode as a,
+  addProfile as b,
+  storage as c,
+  createIndexedDBAdapter as d,
+  defaultMeta as e,
+  findProfileWithAgentStore as f,
   getOrCreateProfile as g,
-  newId as h,
+  defaultSettings as h,
   initStorage as i,
-  currentDbName as j,
-  storageErrors as k,
-  dbBreakdown as l,
-  baseDbName as m,
+  newId as j,
+  currentDbName as k,
+  storageErrors as l,
+  dbBreakdown as m,
   newStoreId as n,
-  setDbOverride as o,
-  dropOtherDbs as p,
-  storageUsage as q,
+  baseDbName as o,
+  setDbOverride as p,
+  dropOtherDbs as q,
+  storageUsage as r,
   switchProfile as s
 };
