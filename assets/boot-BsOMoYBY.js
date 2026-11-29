@@ -1,5 +1,5 @@
 import "./modulepreload-polyfill-DaKOjhqt.js";
-import { f as findProfileWithAgentStore, s as switchProfile, a as findProfileByAgentCode, b as addProfile, g as getOrCreateProfile, i as initStorage, C as COLLECTIONS, c as storage } from "./schema-DiElPGfE.js";
+import { f as findProfileWithAgentStore, s as switchProfile, a as findProfileByAgentCode, b as addProfile, g as getOrCreateProfile, i as initStorage, d as dbNameForProfile, C as COLLECTIONS, c as storage } from "./schema-BnTaTaSS.js";
 function fromBase64(b64) {
   const bin = atob(String(b64 || ""));
   const bytes = new Uint8Array(bin.length);
@@ -49,7 +49,7 @@ window.addEventListener("message", async (event) => {
       switchProfile(newId);
     }
     const cur = getOrCreateProfile();
-    await initStorage({ dbName: "stall3_" + cur.id });
+    await initStorage({ dbName: dbNameForProfile(cur.id) });
     for (const name of COLLECTIONS) {
       if (Array.isArray(c[name])) await storage.write(name, c[name]);
     }

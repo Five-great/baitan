@@ -1,6 +1,6 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./DevConsole-DUdY9oGK.js","./runtime-dom.esm-bundler-q_bMS1-u.js","./schema-DiElPGfE.js","./DevConsole-q3zGm_6y.css"])))=>i.map(i=>d[i]);
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./DevConsole-CBi6Vnmr.js","./runtime-dom.esm-bundler-q_bMS1-u.js","./schema-BnTaTaSS.js","./DevConsole-q3zGm_6y.css"])))=>i.map(i=>d[i]);
 import { w as watch, i as isRef, j as onBeforeUnmount, k as onDeactivated, g as ref, l as onMounted, m as nextTick, p as onActivated, q as onUnmounted, s as onUpdated, v as provide, x as reactive, f as computed, u as unref, y as getCurrentInstance, z as isVNode, A as inject, h as createApp, B as h, C as defineComponent, D as Comment, F as Fragment, E as onBeforeMount, G as createVNode, T as Teleport, H as withDirectives, I as vShow, J as Transition, K as mergeProps, o as openBlock, c as createElementBlock, e as normalizeStyle, n as normalizeClass, L as createBlock, M as resolveDynamicComponent, N as withCtx, a as createBaseVNode, t as toDisplayString, O as createCommentVNode, P as renderSlot, Q as resolveComponent, R as createSlots, S as normalizeProps, U as guardReactiveProps, r as renderList, d as createTextVNode, V as resolveDirective, W as TransitionGroup, X as withModifiers, Y as withKeys, Z as vModelText, b as createStaticVNode, _ as vModelCheckbox, $ as defineAsyncComponent } from "./runtime-dom.esm-bundler-q_bMS1-u.js";
-import { d as createIndexedDBAdapter, n as newStoreId, C as COLLECTIONS, R as ROLE, e as defaultMeta, h as defaultSettings, j as newId, c as storage, k as currentDbName, D as DB_NAME, f as findProfileWithAgentStore, g as getOrCreateProfile, s as switchProfile, i as initStorage, l as storageErrors, m as dbBreakdown, o as baseDbName, p as setDbOverride, q as dropOtherDbs, U as UNITS, F as FONT_STEPS, T as THEME_COLORS, r as storageUsage } from "./schema-DiElPGfE.js";
+import { e as createIndexedDBAdapter, n as newStoreId, C as COLLECTIONS, R as ROLE, h as defaultMeta, j as defaultSettings, k as newId, c as storage, l as currentDbName, D as DB_NAME, f as findProfileWithAgentStore, g as getOrCreateProfile, s as switchProfile, i as initStorage, m as storageErrors, o as dbBreakdown, p as baseDbName, q as setDbOverride, r as dropOtherDbs, U as UNITS, F as FONT_STEPS, T as THEME_COLORS, t as storageUsage } from "./schema-BnTaTaSS.js";
 function isArray(val) {
   return Array.isArray(val);
 }
@@ -5485,6 +5485,7 @@ const fileCache = /* @__PURE__ */ new Map();
 const fileInflight = /* @__PURE__ */ new Map();
 const REASON_TEXT = {
   "list-files": "列目录",
+  "list-files-fallback": "列目录兜底",
   "read-main": "读主文件",
   "read-main-legacy": "读旧主文件",
   "pull-member-pack": "下拉成员包",
@@ -5574,6 +5575,9 @@ function tempRequestStats() {
 async function tfFetch(url, opts = {}) {
   recordRequest();
   const { timeoutMs = TIMEOUT_MS$1, logReason = "", ...fetchOpts } = opts;
+  if (!fetchOpts.method || String(fetchOpts.method).toUpperCase() === "GET") {
+    if (!fetchOpts.cache) fetchOpts.cache = "no-store";
+  }
   const started = Date.now();
   const ctl = typeof AbortController !== "undefined" ? new AbortController() : null;
   const timer2 = ctl ? setTimeout(() => ctl.abort(), timeoutMs) : 0;
@@ -5769,12 +5773,32 @@ async function listFiles(cfg, opts = {}) {
   if (fileInflight.has("list:" + key)) return await fileInflight.get("list:" + key);
   const promise = (async () => {
     const started = Date.now();
-    const res = await tfFetch(API_BASE + "/folder/" + encodeURIComponent(cfg.folderId) + "/files", {
-      headers: { "X-Folder-Token": cfg.manageToken },
+    const filesUrl = API_BASE + "/folder/" + encodeURIComponent(cfg.folderId) + "/files/";
+    const filesPlainUrl = API_BASE + "/folder/" + encodeURIComponent(cfg.folderId) + "/files";
+    const folderUrl = API_BASE + "/folder/" + encodeURIComponent(cfg.folderId) + "/";
+    let res = await tfFetch(filesUrl, {
       logReason: opts.reason || "list-files"
     });
-    const json = await readJson(res);
-    const list = json.files || json.data && json.data.files || (Array.isArray(json) ? json : []);
+    let json = null;
+    if (res.ok) {
+      json = await readJson(res);
+    } else if (res.status === 404) {
+      cacheLog("目录路径 404，改用无斜杠/云群组详情兜底", { folderId: cfg.folderId, reason: opts.reason || "list-files" });
+      res = await tfFetch(filesPlainUrl, {
+        logReason: "list-files-fallback"
+      });
+      if (res.ok) {
+        json = await readJson(res);
+      } else if (res.status === 404) {
+        res = await tfFetch(folderUrl, {
+          logReason: "list-files-fallback"
+        });
+        if (res.ok) json = await readJson(res);
+      }
+    }
+    if (!res.ok) throw apiError(json, res);
+    const folderJson = json && (json.folder || json.data || {});
+    const list = json.files || json.data && json.data.files || folderJson && folderJson.files || (Array.isArray(json) ? json : []);
     const normalized = list.map(normalizeFile).filter(Boolean).filter((f) => !/^__83-init/i.test(f.name));
     listCache.set(key, { at: Date.now(), list: normalized });
     cacheLog("目录请求完成", { reason: opts.reason || "list-files", folderId: cfg.folderId, count: normalized.length, ms: Date.now() - started });
@@ -5789,7 +5813,7 @@ async function listFiles(cfg, opts = {}) {
 }
 async function getFolder(cfg, opts = {}) {
   if (!cfg || !cfg.folderId || !cfg.manageToken) throw new Error("还没有云群组凭证");
-  let res = await tfFetch(API_BASE + "/folder/" + encodeURIComponent(cfg.folderId), {
+  let res = await tfFetch(API_BASE + "/folder/" + encodeURIComponent(cfg.folderId) + "/", {
     logReason: opts.reason || "get-folder"
   });
   if (!res.ok && res.status === 404) {
@@ -5837,20 +5861,32 @@ function normalizeUploadResult(json, fallbackName) {
 async function uploadFile(cfg, file) {
   if (!cfg || !cfg.folderId || !cfg.manageToken) throw new Error("还没有云群组凭证");
   if (!file) throw new Error("没有要上传的文件");
-  const fd = new FormData();
-  fd.append("files", file, file.name || "83-sync-" + Date.now() + ".json");
-  const res = await tfFetch(API_BASE + "/upload/local", {
-    method: "POST",
-    headers: {
-      "X-Folder-Id": cfg.folderId,
-      "X-Folder-Token": cfg.manageToken
-    },
-    body: fd,
-    timeoutMs: 45e3,
-    logReason: "upload-main"
-  });
-  const json = await readJson(res);
-  const info = normalizeUploadResult(json, file.name);
+  function makeBody() {
+    const fd = new FormData();
+    fd.append("files", file, file.name || "83-sync-" + Date.now() + ".json");
+    fd.append("folderId", cfg.folderId);
+    fd.append("folderToken", cfg.manageToken);
+    return fd;
+  }
+  async function doUpload() {
+    const res = await tfFetch(API_BASE + "/upload/local", {
+      method: "POST",
+      body: makeBody(),
+      timeoutMs: 45e3,
+      logReason: "upload-main"
+    });
+    const json = await readJson(res);
+    return normalizeUploadResult(json, file.name);
+  }
+  let info;
+  try {
+    info = await doUpload();
+  } catch (e) {
+    if (e && e.name === "AbortError") throw e;
+    if (e && e.status) throw e;
+    await new Promise((r) => setTimeout(r, 450));
+    info = await doUpload();
+  }
   invalidateTempListCache(cfg);
   cacheLog("主文件上传完成", { fileId: info.id, name: info.name });
   return info;
@@ -5937,7 +5973,8 @@ async function fetchFileText(file, opts = {}) {
   }
   const promise = (async () => {
     const started = Date.now();
-    const res = await tfFetch(url, { mode: "cors", logReason: file.reason || opts.reason || "read-file" });
+    const requestUrl = /\/download(\?.*)?$/.test(url) ? url.replace(/\/download(\?.*)?$/, "/download/$1") : url;
+    const res = await tfFetch(requestUrl, { mode: "cors", logReason: file.reason || opts.reason || "read-file" });
     if (!res.ok) throw new Error("下载失败 HTTP " + res.status);
     const text = await res.text();
     if (text) {
@@ -23853,7 +23890,7 @@ const _sfc_main$7 = {
   }
 };
 const StatsView = /* @__PURE__ */ _export_sfc(_sfc_main$7, [["__scopeId", "data-v-766d44c2"]]);
-const APP_BUILD = "3.11.96";
+const APP_BUILD = "3.11.97";
 const AUTO_SYNC_MS = 15 * 60 * 1e3;
 const MAIN_SYNC_MS = 15 * 60 * 1e3;
 const PACK_TTL_MS = 1 * 60 * 60 * 1e3;
@@ -26001,7 +26038,7 @@ const _sfc_main$4 = {
               _cache[8] || (_cache[8] = createBaseVNode("p", {
                 class: "hint",
                 style: { "margin": "14px 0 calc(18px + env(safe-area-inset-bottom))", "line-height": "1.9" }
-              }, " 说明随功能更新（当前 v3.11.96）；入口在「我的 → 功能使用说明」。遇到没写到的情况，先把当前页截图记下来再看日志。 ", -1))
+              }, " 说明随功能更新（当前 v3.11.97）；入口在「我的 → 功能使用说明」。遇到没写到的情况，先把当前页截图记下来再看日志。 ", -1))
             ])
           ])
         ]),
@@ -26010,7 +26047,7 @@ const _sfc_main$4 = {
     };
   }
 };
-const HelpSheet = /* @__PURE__ */ _export_sfc(_sfc_main$4, [["__scopeId", "data-v-90faaaf0"]]);
+const HelpSheet = /* @__PURE__ */ _export_sfc(_sfc_main$4, [["__scopeId", "data-v-c2fb77ee"]]);
 const _hoisted_1$3 = { class: "sheet login-sheet" };
 const _hoisted_2$3 = { class: "auth-head" };
 const _hoisted_3$3 = { class: "auth-brand" };
@@ -31229,7 +31266,7 @@ const _sfc_main$1 = {
             ])
           ]),
           sec.value.help ? (openBlock(), createElementBlock("div", _hoisted_254, [..._cache[147] || (_cache[147] = [
-            createStaticVNode('<p class="hint" style="line-height:2;" data-v-f6ee89f5> · 数据默认存 IndexedDB（库 <span class="mono" data-v-f6ee89f5>stall3</span>），浏览器禁用时自动降到 localStorage，再不行就内存兜底。<br data-v-f6ee89f5> · <b data-v-f6ee89f5>同步包 ≠ 整机备份</b>：<br data-v-f6ee89f5> 　– <b data-v-f6ee89f5>同步包</b>（.json + sync 标记）：导入是<b data-v-f6ee89f5>全量覆盖</b>，本机被整套替掉 → 目标是你手机和电脑装着同一份库（哪台改都一样，导过去就完全一致），导入前会二次确认。<br data-v-f6ee89f5> 　– <b data-v-f6ee89f5>整机备份</b>（.json，无标记）：用于留底保存；恢复时按店铺逐家导入「店铺数据包」， 已有店铺做更新合并、没有就建共管店，其他店不受影响。<br data-v-f6ee89f5> 　– 一句话记：<b data-v-f6ee89f5>同步 = 覆盖成一模一样</b>，<b data-v-f6ee89f5>店铺包 = 按店更新合并</b>。<br data-v-f6ee89f5> · 三种数据包，互不混淆：<b data-v-f6ee89f5>同步包</b>（同一个人的手机 ↔ 电脑，整包全量覆盖，含设置）、 <b data-v-f6ee89f5>店铺包</b>（只带一家店，可交给别人共管，不含头像/主题等设置）、 <b data-v-f6ee89f5>代理包</b>（店铺包 + 代理身份，导入后自动是代理视角）。<br data-v-f6ee89f5> · 店铺包导出会<b data-v-f6ee89f5>自动选更小的格式</b>：压得动就出 <span class="mono" data-v-f6ee89f5>.txt</span>，压不动才出 <span class="mono" data-v-f6ee89f5>.json</span>；两种都能直接导入，.txt 也能直接发给微信好友。<br data-v-f6ee89f5> · 店铺包导入规则：本机已有这家店 → 只做一次数据更新，<b data-v-f6ee89f5>角色保持不变</b>； 本机没有 → 按第一次导入的包类型建店：店铺包建「共管店铺」，代理包建「代理店铺」。<br data-v-f6ee89f5> · <b data-v-f6ee89f5>角色由第一次导入锁定</b>：代理店后来导入全量店铺包，也只合数据，不会自动变成共管； 全量包里的商品/仓库/库存都能同步，但代理权限仍然只读。要提升，必须由店铺所有人生成「授权共管包」并让对方导入。<br data-v-f6ee89f5> · 「共管」店铺可以随时<b data-v-f6ee89f5>退出</b>（店铺行右侧的「退出」）：它的商品、库存、订单、挂单、日志一起清掉， 别的店还在用的仓库和数据一件不动；代理身份同理由「退出代理」卸掉。<br data-v-f6ee89f5> · 代理端是本站的 <span class="mono" data-v-f6ee89f5>agent.html</span> 页面，和店主共用同一个库；换设备用「代理店铺包」在他的「我的 → 导入店铺包」接入。<br data-v-f6ee89f5> · <b data-v-f6ee89f5>入库是加、盘点是覆盖</b>：仓库页「入库 / 盘点」面板里先选动作再填数—— 入库 = 现存 + 填的数（进货天天发生，必须是加法）；盘点 = 直接改成填的数（纠正账实差异）。 明细页只做「调货到店」，不在每行挤一排按钮。<br data-v-f6ee89f5> · <b data-v-f6ee89f5>代理端也算毛利，只是不显示</b>：成本和毛利一直按完整数据算（订单行有成本快照， 缺的会在启动/导入时补上），代理端只是把成本、毛利、毛利率这几块藏起来， 统计口径和店主完全一致，不会出现&quot;毛利被算成负数&quot;。<br data-v-f6ee89f5> · <b data-v-f6ee89f5>库存按流水对账</b>：两边库存数量不一样时，不再&quot;谁新就用谁&quot;，而是取较早的那份快照， 再加上之后发生的所有变动（卖货、入库、盘点、调货都会留一条流水）。 eg: 同步时两边都 10 件；你这台入库 +5、另一台卖了 2 件 → 导回来是 10 + 5 − 2 = 13 件， 订单和营业额也一起在，不会出现&quot;库存对但营业额少&quot;或反过来。<br data-v-f6ee89f5> · <b data-v-f6ee89f5>仓库有主人</b>：仓库归&quot;建它的人&quot;（ownerId）。导入别人的店铺包时，包里仓库的 id 撞上我的仓库 （常见就是都叫「主仓 · 家里」、id 都是 w1）不会覆盖我的那条，而是给包里的仓库换一个新 id 接进来， 包内挂载关系和库存行一起改过去；别人建的仓库在本机只能看，不能挂到我的店上。<br data-v-f6ee89f5> · <b data-v-f6ee89f5>代理店也能收全量数据</b>：代理包/全量店铺包里的商品、仓库、库存、订单都会合并进来， 但权限仍按「代理」处理，挂仓库、建仓、改商品都会被拦下。<br data-v-f6ee89f5> · <b data-v-f6ee89f5>谁能生成代理</b>：只有自己建的店（mine）和店主交我共管的店（coManaged）能生成/管理代理； 「代理」不能往下再发展代理，共管者也不能把代理提升成共管 —— 提升只有店铺所有人能做。<br data-v-f6ee89f5> · <b data-v-f6ee89f5>代理和代理之间</b>：A 代卖点导给 B 代卖点，两边都还是代理（不变成共管），数据合并到同一个上级店， 各自拿自己的代理身份卖货；想把某个代卖点变成能改商品的共管，必须由店铺所有人在代理面板生成「授权共管包」。<br data-v-f6ee89f5> · 店铺带两种「不是自己建的」标记：<b data-v-f6ee89f5>代理</b>（我只是代卖，只能卖货、看不到成本，点它会切到代理身份）和 <b data-v-f6ee89f5>共管</b>（店主把店交给我管，能改商品和订单）。两种都不会变成我的店。<br data-v-f6ee89f5> · 表格导入的 .xlsx 需要在线加载 SheetJS，断网时请另存为 CSV。<br data-v-f6ee89f5> · 抹零、欠货、分装都会如实记进账里，不做美化。 </p>', 1)
+            createStaticVNode('<p class="hint" style="line-height:2;" data-v-a11cbb37> · 数据默认存 IndexedDB（库 <span class="mono" data-v-a11cbb37>stall3</span>），浏览器禁用时自动降到 localStorage，再不行就内存兜底。<br data-v-a11cbb37> · <b data-v-a11cbb37>同步包 ≠ 整机备份</b>：<br data-v-a11cbb37> 　– <b data-v-a11cbb37>同步包</b>（.json + sync 标记）：导入是<b data-v-a11cbb37>全量覆盖</b>，本机被整套替掉 → 目标是你手机和电脑装着同一份库（哪台改都一样，导过去就完全一致），导入前会二次确认。<br data-v-a11cbb37> 　– <b data-v-a11cbb37>整机备份</b>（.json，无标记）：用于留底保存；恢复时按店铺逐家导入「店铺数据包」， 已有店铺做更新合并、没有就建共管店，其他店不受影响。<br data-v-a11cbb37> 　– 一句话记：<b data-v-a11cbb37>同步 = 覆盖成一模一样</b>，<b data-v-a11cbb37>店铺包 = 按店更新合并</b>。<br data-v-a11cbb37> · 三种数据包，互不混淆：<b data-v-a11cbb37>同步包</b>（同一个人的手机 ↔ 电脑，整包全量覆盖，含设置）、 <b data-v-a11cbb37>店铺包</b>（只带一家店，可交给别人共管，不含头像/主题等设置）、 <b data-v-a11cbb37>代理包</b>（店铺包 + 代理身份，导入后自动是代理视角）。<br data-v-a11cbb37> · 店铺包导出会<b data-v-a11cbb37>自动选更小的格式</b>：压得动就出 <span class="mono" data-v-a11cbb37>.txt</span>，压不动才出 <span class="mono" data-v-a11cbb37>.json</span>；两种都能直接导入，.txt 也能直接发给微信好友。<br data-v-a11cbb37> · 店铺包导入规则：本机已有这家店 → 只做一次数据更新，<b data-v-a11cbb37>角色保持不变</b>； 本机没有 → 按第一次导入的包类型建店：店铺包建「共管店铺」，代理包建「代理店铺」。<br data-v-a11cbb37> · <b data-v-a11cbb37>角色由第一次导入锁定</b>：代理店后来导入全量店铺包，也只合数据，不会自动变成共管； 全量包里的商品/仓库/库存都能同步，但代理权限仍然只读。要提升，必须由店铺所有人生成「授权共管包」并让对方导入。<br data-v-a11cbb37> · 「共管」店铺可以随时<b data-v-a11cbb37>退出</b>（店铺行右侧的「退出」）：它的商品、库存、订单、挂单、日志一起清掉， 别的店还在用的仓库和数据一件不动；代理身份同理由「退出代理」卸掉。<br data-v-a11cbb37> · 代理端是本站的 <span class="mono" data-v-a11cbb37>agent.html</span> 页面，和店主共用同一个库；换设备用「代理店铺包」在他的「我的 → 导入店铺包」接入。<br data-v-a11cbb37> · <b data-v-a11cbb37>入库是加、盘点是覆盖</b>：仓库页「入库 / 盘点」面板里先选动作再填数—— 入库 = 现存 + 填的数（进货天天发生，必须是加法）；盘点 = 直接改成填的数（纠正账实差异）。 明细页只做「调货到店」，不在每行挤一排按钮。<br data-v-a11cbb37> · <b data-v-a11cbb37>代理端也算毛利，只是不显示</b>：成本和毛利一直按完整数据算（订单行有成本快照， 缺的会在启动/导入时补上），代理端只是把成本、毛利、毛利率这几块藏起来， 统计口径和店主完全一致，不会出现&quot;毛利被算成负数&quot;。<br data-v-a11cbb37> · <b data-v-a11cbb37>库存按流水对账</b>：两边库存数量不一样时，不再&quot;谁新就用谁&quot;，而是取较早的那份快照， 再加上之后发生的所有变动（卖货、入库、盘点、调货都会留一条流水）。 eg: 同步时两边都 10 件；你这台入库 +5、另一台卖了 2 件 → 导回来是 10 + 5 − 2 = 13 件， 订单和营业额也一起在，不会出现&quot;库存对但营业额少&quot;或反过来。<br data-v-a11cbb37> · <b data-v-a11cbb37>仓库有主人</b>：仓库归&quot;建它的人&quot;（ownerId）。导入别人的店铺包时，包里仓库的 id 撞上我的仓库 （常见就是都叫「主仓 · 家里」、id 都是 w1）不会覆盖我的那条，而是给包里的仓库换一个新 id 接进来， 包内挂载关系和库存行一起改过去；别人建的仓库在本机只能看，不能挂到我的店上。<br data-v-a11cbb37> · <b data-v-a11cbb37>代理店也能收全量数据</b>：代理包/全量店铺包里的商品、仓库、库存、订单都会合并进来， 但权限仍按「代理」处理，挂仓库、建仓、改商品都会被拦下。<br data-v-a11cbb37> · <b data-v-a11cbb37>谁能生成代理</b>：只有自己建的店（mine）和店主交我共管的店（coManaged）能生成/管理代理； 「代理」不能往下再发展代理，共管者也不能把代理提升成共管 —— 提升只有店铺所有人能做。<br data-v-a11cbb37> · <b data-v-a11cbb37>代理和代理之间</b>：A 代卖点导给 B 代卖点，两边都还是代理（不变成共管），数据合并到同一个上级店， 各自拿自己的代理身份卖货；想把某个代卖点变成能改商品的共管，必须由店铺所有人在代理面板生成「授权共管包」。<br data-v-a11cbb37> · 店铺带两种「不是自己建的」标记：<b data-v-a11cbb37>代理</b>（我只是代卖，只能卖货、看不到成本，点它会切到代理身份）和 <b data-v-a11cbb37>共管</b>（店主把店交给我管，能改商品和订单）。两种都不会变成我的店。<br data-v-a11cbb37> · 表格导入的 .xlsx 需要在线加载 SheetJS，断网时请另存为 CSV。<br data-v-a11cbb37> · 抹零、欠货、分装都会如实记进账里，不做美化。 </p>', 1)
           ])])) : createCommentVNode("", true)
         ], 2),
         createBaseVNode("div", _hoisted_255, [
@@ -31247,7 +31284,7 @@ const _sfc_main$1 = {
           ]),
           createBaseVNode("span", _hoisted_256, [
             createBaseVNode("b", null, toDisplayString(unref(brandDomain)), 1),
-            _cache[148] || (_cache[148] = createBaseVNode("span", null, "v3.11.96", -1))
+            _cache[148] || (_cache[148] = createBaseVNode("span", null, "v3.11.97", -1))
           ])
         ]),
         createVNode(_component_var_popup, {
@@ -31640,7 +31677,7 @@ const _sfc_main$1 = {
     };
   }
 };
-const MeView = /* @__PURE__ */ _export_sfc(_sfc_main$1, [["__scopeId", "data-v-f6ee89f5"]]);
+const MeView = /* @__PURE__ */ _export_sfc(_sfc_main$1, [["__scopeId", "data-v-a11cbb37"]]);
 const errBox = reactive({ list: [], count: 0, seen: 0 });
 let installed$1 = false;
 const MAX = 30;
@@ -31793,7 +31830,7 @@ const RAPID_SELECTOR = ".round, .tabs button, .pay-methods button, [data-rapid]"
 const _sfc_main = {
   __name: "App",
   setup(__props) {
-    const DevConsole = defineAsyncComponent(() => __vitePreload(() => import("./DevConsole-DUdY9oGK.js"), true ? __vite__mapDeps([0,1,2,3]) : void 0, import.meta.url));
+    const DevConsole = defineAsyncComponent(() => __vitePreload(() => import("./DevConsole-CBi6Vnmr.js"), true ? __vite__mapDeps([0,1,2,3]) : void 0, import.meta.url));
     watch(devMode, (on) => {
       if (on) __vitePreload(() => Promise.resolve().then(() => devmode), true ? void 0 : void 0, import.meta.url).then((m) => m.installDevTools()).catch(() => {
       });
