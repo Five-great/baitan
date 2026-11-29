@@ -19,6 +19,15 @@ window.addEventListener("message", async (event) => {
     const seed = pack && pack.seed || {};
     const c = seed.collections || {};
     const agent = pack.agent || {};
+    const agentStore = agent.parentStoreId ? (c.stores || []).find((s) => s.id === agent.parentStoreId) : null;
+    if (agentStore) {
+      agentStore.mine = false;
+      agentStore.coManaged = false;
+      agentStore.asAgent = true;
+      agentStore.ownerAgentId = agent.id || "";
+      agentStore.placeholder = false;
+      agentStore.updatedAt = Date.now();
+    }
     const profileName = agent.name ? agent.name + "的店" : "代理店铺";
     const oldPid = findProfileByAgentCode(agent.code, profileName);
     if (oldPid) {
