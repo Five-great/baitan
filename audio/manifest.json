@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "generatedAt": "2026-11-30 10:59:50",
+  "baseUrl": "./audio/",
+  "keys": [
+    "amount_due",
+    "actual_received",
+    "received",
+    "payment",
+    "change",
+    "wechat",
+    "alipay",
+    "cash",
+    "other",
+    "yuan",
+    "point",
+    "zero",
+    "one",
+    "two",
+    "three",
+    "four",
+    "five",
+    "six",
+    "seven",
+    "eight",
+    "nine",
+    "ten",
+    "hundred",
+    "thousand",
+    "ten_thousand",
+    "hundred_million",
+    "total_count",
+    "category",
+    "piece",
+    "product",
+    "pause_short"
+  ],
+  "languages": [
+    {
+      "id": "moren",
+      "label": "默认",
+      "voices": [
+        {
+          "id": "zh_female_vv_uranus_bigtts",
+          "label": "普通话",
+          "dir": "sichuan/zh_female_vv_uranus_bigtts",
+          "v": "d3a090cf",
+          "count": 31,
+          "bytes": 82611,
+          "missing": []
+        }
+      ]
+    },
+    {
+      "id": "sichuan",
+      "label": "四川话",
+      "voices": [
+        {
+          "id": "zh_female_vv_uranus_bigtts",
+          "label": "温柔女声",
+          "dir": "sichuan/zh_female_vv_uranus_bigtts",
+          "v": "d3a090cf",
+          "count": 31,
+          "bytes": 82611,
+          "missing": []
+        }
+      ]
+    },
+    {
+      "id": "yue",
+      "label": "粤语",
+      "voices": [
+        {
+          "id": "zh_female_vv_uranus_bigtts",
+          "label": "呆萌女声",
+          "dir": "yue/zh_female_vv_uranus_bigtts",
+          "v": "d3a090cf",
+          "count": 31,
+          "bytes": 82611,
+          "missing": []
+        }
+      ]
+    }
+  ]
+}

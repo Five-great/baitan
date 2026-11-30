@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>语音包试听 · 83摊盈助手</title>
+<style>
+  :root{
+    --jade:#03b8a6;--jade-deep:#0a7f74;--ink:#0b2d27;--ink-soft:#3a4f49;--mute:#7c8f89;
+    --line:#e4e8e2;--paper:#f8f5e9;--card:#fff;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  body{margin:0;background:var(--paper);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    -webkit-font-smoothing:antialiased;padding:18px 14px 60px}
+  .wrap{max-width:760px;margin:0 auto}
+  h1{font-size:19px;margin:0 0 4px}
+  .sub{font-size:12px;color:var(--mute);line-height:1.7;margin-bottom:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin-bottom:14px}
+  .card h2{font-size:13.5px;margin:0 0 8px}
+  .cap{font-size:11.5px;color:var(--mute);line-height:1.65;margin:0 0 10px}
+  .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+  button{font:inherit;font-size:13px;padding:8px 12px;border-radius:10px;border:1px solid var(--line);
+    background:#fff;color:var(--ink);cursor:pointer;transition:.15s}
+  button:active{transform:scale(.97)}
+  button.primary{background:var(--jade);border-color:var(--jade);color:#fff;font-weight:600}
+  button.ghost{background:#f6f8f5}
+  button.chip{font-size:12px;padding:6px 10px}
+  button.on{border-color:var(--jade);background:rgba(3,184,166,.1);color:var(--jade-deep);font-weight:600}
+  button:disabled{opacity:.45;cursor:not-allowed}
+  .langs{display:flex;gap:8px;flex-wrap:wrap}
+  .voice{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:9px;background:#fcfdfa}
+  .voice.on{border-color:rgba(3,184,166,.5);background:rgba(3,184,166,.05)}
+  .voice .head{display:flex;align-items:center;gap:8px;justify-content:space-between}
+  .voice b{font-size:13px}
+  .voice .meta{font-size:11px;color:var(--mute);margin-top:3px}
+  .voice .ops{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}
+  .bar{height:5px;border-radius:99px;background:rgba(11,45,39,.08);overflow:hidden;margin-top:8px}
+  .bar i{display:block;height:100%;width:0;background:var(--jade);transition:width .2s}
+  .keys{display:flex;flex-wrap:wrap;gap:6px}
+  .keys button{font-size:11px;padding:5px 8px;font-family:ui-monospace,Menlo,monospace}
+  .keys button.miss{opacity:.35;text-decoration:line-through}
+  .log{height:150px;overflow:auto;background:#0e1513;color:#7ef7c8;border-radius:10px;padding:9px;
+    font-family:ui-monospace,Menlo,monospace;font-size:11.5px;line-height:1.7;white-space:pre-wrap}
+  .tag{font-size:10px;padding:1px 6px;border-radius:6px;background:rgba(3,184,166,.12);color:var(--jade-deep)}
+  .tag.warn{background:rgba(232,196,0,.18);color:#7c5409}
+  .tag.err{background:rgba(200,60,40,.12);color:#b4432e}
+  .amt{display:flex;flex-wrap:wrap;gap:7px}
+  .amt button{font-variant-numeric:tabular-nums}
+</style>
+  <script type="module" crossorigin src="./assets/audioTest-BzzfinHv.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-B5Qt9EMX.js">
+</head>
+<body>
+<div class="wrap">
+  <h1>语音包试听台</h1>
+  <div class="sub">
+    这里测的是正式要用的那套引擎（manifest → 按需下载 → IndexedDB 缓存 → 解码 → 队列拼接）。<br>
+    音频换成真文件后，这个页面的听感就是收银台里的听感。
+  </div>
+
+  <div class="card">
+    <h2>① 选方言</h2>
+    <p class="cap" id="manifestCap">正在读清单…</p>
+    <div class="langs" id="langs"></div>
+  </div>
+
+  <div class="card">
+    <h2>② 选音色（每套单独下载）</h2>
+    <p class="cap">点「下载」只拉这一套，下完缓存在本机，下次秒开。</p>
+    <div id="voices"></div>
+    <div class="row" style="margin-top:6px">
+      <button class="ghost chip" id="clearBtn">清空已下载语音包</button>
+      <span class="meta" id="storeCap" style="font-size:11px;color:var(--mute)"></span>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>③ 句式试听</h2>
+    <p class="cap">现金单三段用 pause_short 断开；金额一律以「元」收尾。</p>
+    <div class="row" style="margin-bottom:8px">
+      <button class="primary" id="cashBtn">现金单：应收105 / 收到200 / 找零95</button>
+      <button id="wechatBtn">微信收款 18.5</button>
+      <button id="plainBtn">不带方式：收款 18.5</button>
+      <button class="ghost" id="stopBtn">停</button>
+    </div>
+    <div class="amt" id="amts"></div>
+  </div>
+
+  <div class="card">
+    <h2>④ 单词语音（核对每个词读得对不对）</h2>
+    <p class="cap">点一下听一个词。灰掉=这套缺这个文件，播放时会自动跳过。</p>
+    <div class="keys" id="keys"></div>
+  </div>
+
+  <div class="card">
+    <h2>日志</h2>
+    <div class="log" id="log"></div>
+  </div>
+</div>
+</body>
+</html>
