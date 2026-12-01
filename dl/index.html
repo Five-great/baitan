@@ -45,6 +45,14 @@
     }
     .btn:active { transform: scale(.985); }
     .tip { margin-top: 11px; font-size: 10.5px; color: #7C8A83; line-height: 1.6; }
+    /* 下载完成后给一条明确退路：不用翻浏览历史，点一下回主页 */
+    .home {
+      display: inline-flex; align-items: center; justify-content: center; gap: 4px;
+      margin-top: 14px; padding: 9px 14px; border-radius: 10px;
+      border: 1px solid #DCE4DD; background: #F7FAF8;
+      color: #0B6B62; font-size: 12px; font-weight: 650; text-decoration: none;
+    }
+    .home:active { background: #EDF4F0; }
     .err { border-color: #F6DFD8; background: #fff; }
     .err h1 { color: #B4482E; }
     .err .mark { border-color: #F6DFD8; }
@@ -68,6 +76,7 @@
       <span class="spin" id="spin"></span><span id="openText">正在准备…</span>
     </button>
     <div class="tip" id="tip">如果没有自动开始，点上面的按钮；微信里请复制链接到系统浏览器打开。</div>
+    <a class="home" id="home" href="/">返回 83摊盈助手主页</a>
   </main>
 
   <script>
