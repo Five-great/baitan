@@ -1,6 +1,6 @@
 import "./modulepreload-polyfill-DaKOjhqt.js";
-import { r as ref, w as watch, o as onMounted, p as onBeforeUnmount, b as openBlock, c as createElementBlock, d as createBaseVNode, q as createVNode, f as createTextVNode, t as toDisplayString, h as normalizeClass, j as createStaticVNode, F as Fragment, e as renderList, n as normalizeStyle, i as createCommentVNode, s as withDirectives, v as vModelText, x as createBlock, g as withModifiers, y as nextTick, l as computed, m as createApp } from "./runtime-dom.esm-bundler-BlL2RBib.js";
-import { _ as _export_sfc, I as IMP_COLS, a as _sfc_main$1, B as BrandMark, b as ImageCropSheet, r as readTableFile, d as detectMap, t as templateCSV, i as isBulkImageRef, S as STYLE, c as buildXlsx, g as getBulkImage, e as deleteBulkImages, p as parseCSV, u as uploadToImgHost, f as putBulkImage, h as buildRows, s as stdin_default } from "./bulkImages-DOx_N2p1.js";
+import { r as ref, w as watch, o as onMounted, p as onBeforeUnmount, b as openBlock, c as createElementBlock, d as createBaseVNode, q as createVNode, f as createTextVNode, t as toDisplayString, h as normalizeClass, j as createStaticVNode, n as normalizeStyle, F as Fragment, e as renderList, i as createCommentVNode, g as withModifiers, s as withDirectives, v as vModelText, x as createBlock, y as nextTick, l as computed, m as createApp } from "./runtime-dom.esm-bundler-BlL2RBib.js";
+import { _ as _export_sfc, I as IMP_COLS, a as _sfc_main$1, B as BrandMark, b as ImageCropSheet, r as readTableFile, d as detectMap, t as templateCSV, i as isBulkImageRef, S as STYLE, c as buildXlsx, g as getBulkImage, e as deleteBulkImages, p as parseCSV, u as uploadToImgHost, f as putBulkImage, h as buildRows, s as stdin_default } from "./bulkImages-CoR0_ND0.js";
 const _hoisted_1 = { class: "bulk-page" };
 const _hoisted_2 = { class: "bulk-top" };
 const _hoisted_3 = {
@@ -23,81 +23,83 @@ const _hoisted_15 = { class: "work-head" };
 const _hoisted_16 = { class: "work-title" };
 const _hoisted_17 = { class: "work-actions" };
 const _hoisted_18 = ["disabled"];
-const _hoisted_19 = { class: "grid-hint" };
-const _hoisted_20 = {
+const _hoisted_19 = ["disabled"];
+const _hoisted_20 = { class: "grid-hint" };
+const _hoisted_21 = {
   key: 0,
   class: "bad-hint"
 };
-const _hoisted_21 = {
+const _hoisted_22 = {
   key: 1,
   class: "ok-hint"
 };
-const _hoisted_22 = { class: "grid" };
 const _hoisted_23 = { key: 0 };
-const _hoisted_24 = { class: "name-line" };
-const _hoisted_25 = { class: "rowno" };
-const _hoisted_26 = ["onUpdate:modelValue", "placeholder"];
-const _hoisted_27 = ["onClick"];
-const _hoisted_28 = {
+const _hoisted_24 = ["title", "onPointerdown", "onDblclick"];
+const _hoisted_25 = { class: "name-line" };
+const _hoisted_26 = { class: "rowno" };
+const _hoisted_27 = ["onUpdate:modelValue", "placeholder"];
+const _hoisted_28 = ["onClick"];
+const _hoisted_29 = {
   key: 0,
   class: "row-err"
 };
-const _hoisted_29 = {
+const _hoisted_30 = {
   key: 0,
   class: "img-line"
 };
-const _hoisted_30 = ["value", "placeholder", "onInput"];
-const _hoisted_31 = ["title", "onClick"];
-const _hoisted_32 = ["src"];
-const _hoisted_33 = ["onUpdate:modelValue", "placeholder", "inputmode"];
-const _hoisted_34 = { class: "grid-foot" };
-const _hoisted_35 = { class: "tail-card" };
-const _hoisted_36 = { class: "tail-ico" };
-const _hoisted_37 = { class: "sheet" };
-const _hoisted_38 = { class: "sheet-head" };
-const _hoisted_39 = { class: "sheet-body" };
-const _hoisted_40 = { class: "edit-grid" };
-const _hoisted_41 = { key: 0 };
-const _hoisted_42 = {
+const _hoisted_31 = ["value", "placeholder", "onInput"];
+const _hoisted_32 = ["title", "onClick"];
+const _hoisted_33 = ["src"];
+const _hoisted_34 = ["onUpdate:modelValue", "placeholder", "inputmode"];
+const _hoisted_35 = { class: "grid-foot" };
+const _hoisted_36 = { class: "tail-card" };
+const _hoisted_37 = { class: "tail-ico" };
+const _hoisted_38 = { class: "sheet" };
+const _hoisted_39 = { class: "sheet-head" };
+const _hoisted_40 = { class: "sheet-body" };
+const _hoisted_41 = { class: "edit-grid" };
+const _hoisted_42 = { key: 0 };
+const _hoisted_43 = {
   key: 0,
   class: "img-edit-block"
 };
-const _hoisted_43 = { class: "img-tools" };
-const _hoisted_44 = {
+const _hoisted_44 = { class: "img-tools" };
+const _hoisted_45 = {
   key: 0,
   class: "img-choice"
 };
-const _hoisted_45 = ["src"];
-const _hoisted_46 = {
+const _hoisted_46 = ["src"];
+const _hoisted_47 = {
   key: 1,
   class: "img-choice-item current"
 };
-const _hoisted_47 = ["src"];
-const _hoisted_48 = { key: 1 };
-const _hoisted_49 = { key: 2 };
-const _hoisted_50 = ["onUpdate:modelValue", "placeholder"];
-const _hoisted_51 = ["onUpdate:modelValue", "placeholder", "inputmode"];
-const _hoisted_52 = { key: 2 };
-const _hoisted_53 = { class: "sheet" };
-const _hoisted_54 = { class: "sheet-head" };
-const _hoisted_55 = { class: "sheet-body" };
-const _hoisted_56 = { class: "sheet-foot" };
-const _hoisted_57 = { class: "modal" };
-const _hoisted_58 = { class: "modal-ico" };
-const _hoisted_59 = { class: "modal-actions" };
-const _hoisted_60 = {
+const _hoisted_48 = ["src"];
+const _hoisted_49 = { key: 1 };
+const _hoisted_50 = { key: 2 };
+const _hoisted_51 = ["onUpdate:modelValue", "placeholder"];
+const _hoisted_52 = ["onUpdate:modelValue", "placeholder", "inputmode"];
+const _hoisted_53 = { key: 2 };
+const _hoisted_54 = { class: "sheet" };
+const _hoisted_55 = { class: "sheet-head" };
+const _hoisted_56 = { class: "sheet-body" };
+const _hoisted_57 = { class: "sheet-foot" };
+const _hoisted_58 = { class: "modal" };
+const _hoisted_59 = { class: "modal-ico" };
+const _hoisted_60 = { class: "modal-actions" };
+const _hoisted_61 = {
   key: 3,
   class: "toast"
 };
 const DRAFT_KEY = "bz83_bulk_import_draft_v1";
 const HANDOFF_KEY = "bz83_bulk_import_handoff";
 const IMG_ASPECT = 4 / 3;
+const COL_WIDTH_KEY = "bz83_bulk_import_col_widths_v1";
 const _sfc_main = {
   __name: "ImportToolApp",
   setup(__props) {
     const HOST_ENABLED = new URLSearchParams(location.search).get("host") === "1";
     const COLS = [
-      { i: 0, k: "name", label: "商品名称", w: 184, ph: "如 街景胶带整卷", req: true, hint: "导入时靠名称认商品，同名会按「更新 / 跳过 / 另建」处理" },
+      { i: 0, k: "name", label: "商品名称", w: 140, ph: "如 街景胶带整卷", req: true, hint: "导入时靠名称认商品，同名会按「更新 / 跳过 / 另建」处理" },
       { i: 1, k: "price", label: "售价", w: 82, ph: "0.00", req: true, type: "number", hint: "必须大于 0" },
       { i: 2, k: "cost", label: "商品成本", w: 88, ph: "0.00", type: "number", hint: "进价，用来算毛利" },
       { i: 3, k: "other", label: "其他成本", w: 88, ph: "0.00", type: "number", hint: "包装、耗材等" },
@@ -115,6 +117,9 @@ const _sfc_main = {
     ];
     const rows = ref([]);
     const gridEl = ref(null);
+    const widths = ref(COLS.map((c) => c.w));
+    const gridWidth = computed(() => widths.value.reduce((a, b) => a + b, 0));
+    let colDrag = null;
     const saveState = ref("本机草稿");
     const toast = ref("");
     let toastTimer = null;
@@ -183,6 +188,53 @@ const _sfc_main = {
         });
       }
     }
+    function saveColWidths() {
+      try {
+        localStorage.setItem(COL_WIDTH_KEY, JSON.stringify(widths.value));
+      } catch (e) {
+      }
+    }
+    function restoreColWidths() {
+      try {
+        const raw = localStorage.getItem(COL_WIDTH_KEY);
+        const arr = raw ? JSON.parse(raw) : null;
+        if (!Array.isArray(arr) || arr.length !== COLS.length) return;
+        widths.value = arr.map((v, i) => {
+          const n = Number(v);
+          const min = i === 0 ? 104 : 44;
+          return Number.isFinite(n) ? Math.max(min, Math.min(520, Math.round(n))) : COLS[i].w;
+        });
+      } catch (e) {
+      }
+    }
+    function resetColWidth(ci) {
+      widths.value[ci] = COLS[ci].w;
+      saveColWidths();
+    }
+    function startColResize(e, ci) {
+      if (e.button != null && e.button !== 0) return;
+      e.preventDefault();
+      colDrag = { ci, startX: e.clientX, startW: widths.value[ci] };
+      window.addEventListener("pointermove", onColResize);
+      window.addEventListener("pointerup", stopColResize);
+      window.addEventListener("pointercancel", stopColResize);
+      document.body.classList.add("col-resizing");
+    }
+    function onColResize(e) {
+      if (!colDrag) return;
+      const min = colDrag.ci === 0 ? 104 : 44;
+      const next = Math.round(colDrag.startW + (e.clientX - colDrag.startX));
+      widths.value[colDrag.ci] = Math.max(min, Math.min(520, next));
+    }
+    function stopColResize() {
+      if (!colDrag) return;
+      colDrag = null;
+      window.removeEventListener("pointermove", onColResize);
+      window.removeEventListener("pointerup", stopColResize);
+      window.removeEventListener("pointercancel", stopColResize);
+      document.body.classList.remove("col-resizing");
+      saveColWidths();
+    }
     function dropEmpty() {
       const kept = rows.value.filter(rowHasContent);
       rows.value = kept.length ? kept : [emptyRow()];
@@ -231,8 +283,11 @@ const _sfc_main = {
       const v = String(r && r[12] || "").trim();
       return isBulkImageRef(v) || /^data:image\//i.test(v) ? "" : v;
     }
+    function rowHasImg(r) {
+      return !!imgPreview(r) || isBulkImageRef(r && r[12]);
+    }
     function statsImgCount() {
-      return dataRows.value.filter((r) => !!imgPreview(r)).length;
+      return dataRows.value.filter((r) => rowHasImg(r)).length;
     }
     function imgBroken(e) {
       e.target.style.display = "none";
@@ -246,6 +301,8 @@ const _sfc_main = {
     const cropSrc = ref("");
     const cropBusy = ref(false);
     const fileEl = ref(null);
+    const batchFileEl = ref(null);
+    const batchBusy = ref(false);
     let fileTarget = null;
     let cropTarget = null;
     function pickImageFor(target) {
@@ -368,6 +425,129 @@ const _sfc_main = {
         cropOpen.value = false;
         cropTarget = null;
         cropSrc.value = "";
+      }
+    }
+    function pickBatchImages() {
+      if (batchBusy.value) return;
+      if (batchFileEl.value) {
+        batchFileEl.value.value = "";
+        batchFileEl.value.click();
+      }
+    }
+    function batchTargets(count) {
+      const picked = [];
+      rows.value.forEach((r, i) => {
+        if (rowHasContent(r) && !rowHasImg(r)) picked.push(i);
+      });
+      rows.value.forEach((r, i) => {
+        if (!rowHasContent(r) && !rowHasImg(r) && !picked.includes(i)) picked.push(i);
+      });
+      while (picked.length < count) {
+        rows.value.push(emptyRow());
+        picked.push(rows.value.length - 1);
+      }
+      return picked.slice(0, count);
+    }
+    function loadImage(src) {
+      return new Promise((resolve, reject) => {
+        const im = new Image();
+        im.onload = () => resolve(im);
+        im.onerror = () => reject(new Error("image-load-failed"));
+        im.src = src;
+      });
+    }
+    function canvasToBlob(cv) {
+      return new Promise((resolve, reject) => {
+        cv.toBlob((b) => b ? resolve(b) : reject(new Error("blob-failed")), "image/jpeg", 0.84);
+      });
+    }
+    async function centerCropImage(src) {
+      const img = await loadImage(src);
+      const nw = img.naturalWidth || 1;
+      const nh = img.naturalHeight || 1;
+      let sw = nw;
+      let sh = Math.round(sw / IMG_ASPECT);
+      if (sh > nh) {
+        sh = nh;
+        sw = Math.round(sh * IMG_ASPECT);
+      }
+      const sx = Math.round((nw - sw) / 2);
+      const sy = Math.round((nh - sh) / 2);
+      const cv = document.createElement("canvas");
+      cv.width = 600;
+      cv.height = 450;
+      const ctx = cv.getContext("2d");
+      ctx.imageSmoothingEnabled = true;
+      ctx.imageSmoothingQuality = "high";
+      ctx.drawImage(img, sx, sy, sw, sh, 0, 0, cv.width, cv.height);
+      return {
+        blob: await canvasToBlob(cv),
+        dataUrl: cv.toDataURL("image/jpeg", 0.84),
+        width: cv.width,
+        height: cv.height
+      };
+    }
+    async function assignBatchImage(row, original, out) {
+      const meta = metaOf(row);
+      if (HOST_ENABLED) {
+        try {
+          const url = await uploadToImgHost(out.blob);
+          row[12] = url;
+          meta.original = original;
+          meta.preview = url;
+          meta.localRef = "";
+          return "host";
+        } catch (e) {
+        }
+      }
+      const saved = await putBulkImage({
+        dataUrl: out.dataUrl,
+        original,
+        width: out.width,
+        height: out.height
+      });
+      row[12] = saved.ref;
+      meta.original = original;
+      meta.preview = out.dataUrl;
+      meta.localRef = saved.ref;
+      return "local";
+    }
+    async function onBatchFiles(e) {
+      const list = Array.from(e.target.files || []).filter((f) => /^image\//.test(f.type || ""));
+      e.target.value = "";
+      if (!list.length) {
+        say("这次没选到图片");
+        return;
+      }
+      if (batchBusy.value) return;
+      list.sort((a, b) => String(a.name || "").localeCompare(String(b.name || ""), "zh-CN", { numeric: true }));
+      const targets = batchTargets(list.length);
+      batchBusy.value = true;
+      let ok = 0;
+      let failed = 0;
+      let localCount = 0;
+      let cursor = 0;
+      try {
+        for (let i = 0; i < list.length; i++) {
+          say("正在按顺序配图 " + (i + 1) + "/" + list.length + "…");
+          try {
+            const original = await readFileAsDataUrl(list[i]);
+            const out = await centerCropImage(original);
+            const mode = await assignBatchImage(rows.value[targets[cursor]], original, out);
+            if (mode === "local") localCount++;
+            cursor++;
+            ok++;
+          } catch (err) {
+            failed++;
+          }
+        }
+        saveDraft();
+        const bits = ["已按顺序配好 " + ok + " 张"];
+        if (localCount) bits.push(localCount + " 张暂存在本机");
+        if (failed) bits.push(failed + " 张没读出来");
+        say(bits.join("，") + "；点行首「⋯」可逐张重裁");
+      } finally {
+        batchBusy.value = false;
       }
     }
     function cropDraftFrom(src) {
@@ -652,12 +832,14 @@ const _sfc_main = {
       }
     }
     onMounted(async () => {
+      restoreColWidths();
       restoreDraft();
       await hydrateLocalImages();
       document.addEventListener("keydown", onKey);
     });
     onBeforeUnmount(() => {
       document.removeEventListener("keydown", onKey);
+      stopColResize();
       clearTimeout(saveTimer);
       clearTimeout(toastTimer);
     });
@@ -761,7 +943,7 @@ const _sfc_main = {
               ])
             ])
           ]),
-          _cache[32] || (_cache[32] = createStaticVNode('<section class="steps" aria-label="使用步骤" data-v-382cf58b><div class="step" data-v-382cf58b><em data-v-382cf58b>1</em><span data-v-382cf58b><b data-v-382cf58b>粘贴或导入</b><small data-v-382cf58b>从 Excel 选一整块复制，粘进来自动分列</small></span></div><div class="step" data-v-382cf58b><em data-v-382cf58b>2</em><span data-v-382cf58b><b data-v-382cf58b>补名称和售价</b><small data-v-382cf58b>红框行点「⋯」单独改，图片链接可预览</small></span></div><div class="step" data-v-382cf58b><em data-v-382cf58b>3</em><span data-v-382cf58b><b data-v-382cf58b>送回账本导入</b><small data-v-382cf58b>自动打开「导入商品」，预览后确认</small></span></div></section>', 1)),
+          _cache[32] || (_cache[32] = createStaticVNode('<section class="steps" aria-label="使用步骤" data-v-b30b3261><div class="step" data-v-b30b3261><em data-v-b30b3261>1</em><span data-v-b30b3261><b data-v-b30b3261>粘贴或导入</b><small data-v-b30b3261>从 Excel 选一整块复制，粘进来自动分列</small></span></div><div class="step" data-v-b30b3261><em data-v-b30b3261>2</em><span data-v-b30b3261><b data-v-b30b3261>补名称和售价</b><small data-v-b30b3261>红框行点「⋯」单独改，图片链接可预览</small></span></div><div class="step" data-v-b30b3261><em data-v-b30b3261>3</em><span data-v-b30b3261><b data-v-b30b3261>送回账本导入</b><small data-v-b30b3261>自动打开「导入商品」，预览后确认</small></span></div></section>', 1)),
           createBaseVNode("section", _hoisted_14, [
             createBaseVNode("div", _hoisted_15, [
               createBaseVNode("div", _hoisted_16, [
@@ -769,6 +951,18 @@ const _sfc_main = {
                 createBaseVNode("span", null, toDisplayString(saveState.value) + " · 空行不会导出", 1)
               ]),
               createBaseVNode("div", _hoisted_17, [
+                createBaseVNode("button", {
+                  class: "btn sm",
+                  type: "button",
+                  disabled: batchBusy.value,
+                  onClick: pickBatchImages
+                }, [
+                  createVNode(_sfc_main$1, {
+                    name: "upload",
+                    size: 13
+                  }),
+                  createTextVNode(toDisplayString(batchBusy.value ? "正在配图…" : "批量传图"), 1)
+                ], 8, _hoisted_18),
                 createBaseVNode("button", {
                   class: "btn sm",
                   type: "button",
@@ -784,18 +978,18 @@ const _sfc_main = {
                   type: "button",
                   disabled: sending.value,
                   onClick: sendToLedger
-                }, toDisplayString(sending.value ? "正在送回…" : "送去账本导入"), 9, _hoisted_18)
+                }, toDisplayString(sending.value ? "正在送回…" : "送去账本导入"), 9, _hoisted_19)
               ])
             ]),
-            createBaseVNode("div", _hoisted_19, [
+            createBaseVNode("div", _hoisted_20, [
               _cache[30] || (_cache[30] = createBaseVNode("span", null, [
                 createBaseVNode("i", { class: "dot jade" }),
-                createTextVNode("横向滑动看后面几列；名称列固定在左边")
+                createTextVNode("横向滑动看后面几列；拖表头右边调列宽，双击复位")
               ], -1)),
-              stats.value.bad ? (openBlock(), createElementBlock("span", _hoisted_20, [
+              stats.value.bad ? (openBlock(), createElementBlock("span", _hoisted_21, [
                 _cache[28] || (_cache[28] = createBaseVNode("i", { class: "dot clay" }, null, -1)),
                 createTextVNode(toDisplayString(stats.value.bad) + " 行待补，点行首「⋯」改", 1)
-              ])) : (openBlock(), createElementBlock("span", _hoisted_21, [..._cache[29] || (_cache[29] = [
+              ])) : (openBlock(), createElementBlock("span", _hoisted_22, [..._cache[29] || (_cache[29] = [
                 createBaseVNode("i", { class: "dot jade" }, null, -1),
                 createTextVNode("当前行都填对了", -1)
               ])]))
@@ -805,12 +999,15 @@ const _sfc_main = {
               ref: gridEl,
               class: "grid-wrap"
             }, [
-              createBaseVNode("table", _hoisted_22, [
+              createBaseVNode("table", {
+                class: "grid",
+                style: normalizeStyle({ width: gridWidth.value + "px" })
+              }, [
                 createBaseVNode("colgroup", null, [
-                  (openBlock(), createElementBlock(Fragment, null, renderList(COLS, (c) => {
+                  (openBlock(), createElementBlock(Fragment, null, renderList(COLS, (c, ci) => {
                     return createBaseVNode("col", {
                       key: c.k,
-                      style: normalizeStyle({ width: c.w + "px" })
+                      style: normalizeStyle({ width: widths.value[ci] + "px" })
                     }, null, 4);
                   }), 64))
                 ]),
@@ -825,7 +1022,13 @@ const _sfc_main = {
                         createBaseVNode("span", null, [
                           createTextVNode(toDisplayString(c.label), 1),
                           c.req ? (openBlock(), createElementBlock("em", _hoisted_23, "*")) : createCommentVNode("", true)
-                        ])
+                        ]),
+                        createBaseVNode("i", {
+                          class: "col-grip",
+                          title: "拖动调整列宽，双击复位：" + c.label,
+                          onPointerdown: withModifiers(($event) => startColResize($event, ci), ["stop", "prevent"]),
+                          onDblclick: withModifiers(($event) => resetColWidth(ci), ["stop", "prevent"])
+                        }, null, 40, _hoisted_24)
                       ], 6);
                     }), 64))
                   ])
@@ -839,13 +1042,13 @@ const _sfc_main = {
                       createBaseVNode("td", {
                         class: normalizeClass(["name-cell", { "name-th": true }])
                       }, [
-                        createBaseVNode("div", _hoisted_24, [
-                          createBaseVNode("span", _hoisted_25, toDisplayString(ri + 1), 1),
+                        createBaseVNode("div", _hoisted_25, [
+                          createBaseVNode("span", _hoisted_26, toDisplayString(ri + 1), 1),
                           withDirectives(createBaseVNode("input", {
                             "onUpdate:modelValue": ($event) => r[0] = $event,
                             placeholder: COLS[0].ph,
                             autocomplete: "off"
-                          }, null, 8, _hoisted_26), [
+                          }, null, 8, _hoisted_27), [
                             [vModelText, r[0]]
                           ]),
                           createBaseVNode("button", {
@@ -858,22 +1061,22 @@ const _sfc_main = {
                               name: "dots",
                               size: 15
                             })
-                          ], 8, _hoisted_27)
+                          ], 8, _hoisted_28)
                         ]),
-                        rowHasContent(r) && rowError(r) ? (openBlock(), createElementBlock("span", _hoisted_28, toDisplayString(rowError(r)), 1)) : createCommentVNode("", true)
+                        rowHasContent(r) && rowError(r) ? (openBlock(), createElementBlock("span", _hoisted_29, toDisplayString(rowError(r)), 1)) : createCommentVNode("", true)
                       ]),
                       (openBlock(true), createElementBlock(Fragment, null, renderList(COLS.slice(1), (c) => {
                         return openBlock(), createElementBlock("td", {
                           key: c.k,
                           class: normalizeClass({ "img-td": c.k === "img" })
                         }, [
-                          c.k === "img" ? (openBlock(), createElementBlock("div", _hoisted_29, [
+                          c.k === "img" ? (openBlock(), createElementBlock("div", _hoisted_30, [
                             createBaseVNode("input", {
                               value: imgText(r),
                               placeholder: c.ph,
                               autocomplete: "off",
                               onInput: ($event) => onImgInput($event, r, metaOf(r))
-                            }, null, 40, _hoisted_30),
+                            }, null, 40, _hoisted_31),
                             createBaseVNode("button", {
                               class: normalizeClass(["thumb", { empty: !imgPreview(r) }]),
                               type: "button",
@@ -886,19 +1089,19 @@ const _sfc_main = {
                                 alt: "",
                                 loading: "lazy",
                                 onError: imgBroken
-                              }, null, 40, _hoisted_32)) : (openBlock(), createBlock(_sfc_main$1, {
+                              }, null, 40, _hoisted_33)) : (openBlock(), createBlock(_sfc_main$1, {
                                 key: 1,
                                 name: "upload",
                                 size: 13
                               }))
-                            ], 10, _hoisted_31)
+                            ], 10, _hoisted_32)
                           ])) : withDirectives((openBlock(), createElementBlock("input", {
                             key: 1,
                             "onUpdate:modelValue": ($event) => r[c.i] = $event,
                             placeholder: c.ph,
                             inputmode: c.type === "number" ? "decimal" : "text",
                             autocomplete: "off"
-                          }, null, 8, _hoisted_33)), [
+                          }, null, 8, _hoisted_34)), [
                             [vModelText, r[c.i]]
                           ])
                         ], 2);
@@ -906,9 +1109,9 @@ const _sfc_main = {
                     ], 2);
                   }), 128))
                 ])
-              ])
+              ], 4)
             ], 512),
-            createBaseVNode("div", _hoisted_34, [
+            createBaseVNode("div", _hoisted_35, [
               createBaseVNode("div", null, [
                 createBaseVNode("button", {
                   class: "btn sm",
@@ -929,8 +1132,8 @@ const _sfc_main = {
               createBaseVNode("span", null, toDisplayString(stats.value.rows) + " 行 · " + toDisplayString(stats.value.split) + " 个分装 · 导出为 15 列 xlsx", 1)
             ])
           ]),
-          createBaseVNode("section", _hoisted_35, [
-            createBaseVNode("div", _hoisted_36, [
+          createBaseVNode("section", _hoisted_36, [
+            createBaseVNode("div", _hoisted_37, [
               createVNode(_sfc_main$1, {
                 name: "box",
                 size: 18
@@ -947,8 +1150,8 @@ const _sfc_main = {
           class: "mask",
           onClick: withModifiers(saveEditor, ["self"])
         }, [
-          createBaseVNode("div", _hoisted_37, [
-            createBaseVNode("header", _hoisted_38, [
+          createBaseVNode("div", _hoisted_38, [
+            createBaseVNode("header", _hoisted_39, [
               createBaseVNode("div", null, [
                 createBaseVNode("b", null, "第 " + toDisplayString(editIndex.value + 1) + " 行 · 商品详情", 1),
                 createBaseVNode("span", null, toDisplayString(draftErrors.value.length ? draftErrors.value.join(" / ") : "这一行已经填对了"), 1)
@@ -965,8 +1168,8 @@ const _sfc_main = {
                 })
               ])
             ]),
-            createBaseVNode("div", _hoisted_39, [
-              createBaseVNode("div", _hoisted_40, [
+            createBaseVNode("div", _hoisted_40, [
+              createBaseVNode("div", _hoisted_41, [
                 (openBlock(), createElementBlock(Fragment, null, renderList(COLS, (c) => {
                   return createBaseVNode("div", {
                     key: c.k,
@@ -974,9 +1177,9 @@ const _sfc_main = {
                   }, [
                     createBaseVNode("label", null, [
                       createTextVNode(toDisplayString(c.label), 1),
-                      c.req ? (openBlock(), createElementBlock("em", _hoisted_41, "*")) : createCommentVNode("", true)
+                      c.req ? (openBlock(), createElementBlock("em", _hoisted_42, "*")) : createCommentVNode("", true)
                     ]),
-                    c.k === "img" ? (openBlock(), createElementBlock("div", _hoisted_42, [
+                    c.k === "img" ? (openBlock(), createElementBlock("div", _hoisted_43, [
                       withDirectives(createBaseVNode("input", {
                         "onUpdate:modelValue": _cache[5] || (_cache[5] = ($event) => draftImgText.value = $event),
                         class: "img-url-in",
@@ -985,7 +1188,7 @@ const _sfc_main = {
                       }, null, 512), [
                         [vModelText, draftImgText.value]
                       ]),
-                      createBaseVNode("div", _hoisted_43, [
+                      createBaseVNode("div", _hoisted_44, [
                         createBaseVNode("button", {
                           class: "btn sm",
                           type: "button",
@@ -1016,7 +1219,7 @@ const _sfc_main = {
                           onClick: clearDraftImage
                         }, "删除")) : createCommentVNode("", true)
                       ]),
-                      editMeta.value.original || draftPreview.value ? (openBlock(), createElementBlock("div", _hoisted_44, [
+                      editMeta.value.original || draftPreview.value ? (openBlock(), createElementBlock("div", _hoisted_45, [
                         editMeta.value.original ? (openBlock(), createElementBlock("button", {
                           key: 0,
                           class: "img-choice-item",
@@ -1027,25 +1230,25 @@ const _sfc_main = {
                           createBaseVNode("img", {
                             src: editMeta.value.original,
                             alt: "原图"
-                          }, null, 8, _hoisted_45),
+                          }, null, 8, _hoisted_46),
                           _cache[34] || (_cache[34] = createBaseVNode("span", null, "原图 · 重裁", -1))
                         ])) : createCommentVNode("", true),
-                        draftPreview.value ? (openBlock(), createElementBlock("div", _hoisted_46, [
+                        draftPreview.value ? (openBlock(), createElementBlock("div", _hoisted_47, [
                           createBaseVNode("img", {
                             src: draftPreview.value,
                             alt: "当前主图"
-                          }, null, 8, _hoisted_47),
+                          }, null, 8, _hoisted_48),
                           createBaseVNode("span", null, toDisplayString(editMeta.value.original ? "4:3 主图" : "链接预览"), 1)
                         ])) : createCommentVNode("", true)
                       ])) : createCommentVNode("", true),
-                      !editMeta.value.original && draftPreview.value && !draftPreview.value.startsWith("data:") ? (openBlock(), createElementBlock("small", _hoisted_48, "已填图片链接，商品和表格里都会直接预览；想统一成 4:3，点「换一张」上传本地图。")) : (openBlock(), createElementBlock("small", _hoisted_49, toDisplayString(c.hint) + "。上传后自动压成 600×450、4:3，比例不对会默认居中裁剪。", 1))
+                      !editMeta.value.original && draftPreview.value && !draftPreview.value.startsWith("data:") ? (openBlock(), createElementBlock("small", _hoisted_49, "已填图片链接，商品和表格里都会直接预览；想统一成 4:3，点「换一张」上传本地图。")) : (openBlock(), createElementBlock("small", _hoisted_50, toDisplayString(c.hint) + "。上传后自动压成 600×450、4:3，比例不对会默认居中裁剪。", 1))
                     ])) : (openBlock(), createElementBlock(Fragment, { key: 1 }, [
                       c.k === "desc" ? withDirectives((openBlock(), createElementBlock("textarea", {
                         key: 0,
                         "onUpdate:modelValue": ($event) => draft.value[c.i] = $event,
                         rows: "3",
                         placeholder: c.ph
-                      }, null, 8, _hoisted_50)), [
+                      }, null, 8, _hoisted_51)), [
                         [vModelText, draft.value[c.i]]
                       ]) : withDirectives((openBlock(), createElementBlock("input", {
                         key: 1,
@@ -1053,10 +1256,10 @@ const _sfc_main = {
                         placeholder: c.ph,
                         inputmode: c.type === "number" ? "decimal" : "text",
                         autocomplete: "off"
-                      }, null, 8, _hoisted_51)), [
+                      }, null, 8, _hoisted_52)), [
                         [vModelText, draft.value[c.i]]
                       ]),
-                      c.hint ? (openBlock(), createElementBlock("small", _hoisted_52, toDisplayString(c.hint), 1)) : createCommentVNode("", true)
+                      c.hint ? (openBlock(), createElementBlock("small", _hoisted_53, toDisplayString(c.hint), 1)) : createCommentVNode("", true)
                     ], 64))
                   ], 2);
                 }), 64))
@@ -1086,8 +1289,8 @@ const _sfc_main = {
           class: "mask",
           onClick: _cache[10] || (_cache[10] = withModifiers(($event) => pasteOpen.value = false, ["self"]))
         }, [
-          createBaseVNode("div", _hoisted_53, [
-            createBaseVNode("header", _hoisted_54, [
+          createBaseVNode("div", _hoisted_54, [
+            createBaseVNode("header", _hoisted_55, [
               _cache[35] || (_cache[35] = createBaseVNode("div", null, [
                 createBaseVNode("b", null, "从 Excel 粘贴"),
                 createBaseVNode("span", null, "整块选中复制，直接粘；第一行有表头也能认")
@@ -1104,7 +1307,7 @@ const _sfc_main = {
                 })
               ])
             ]),
-            createBaseVNode("div", _hoisted_55, [
+            createBaseVNode("div", _hoisted_56, [
               withDirectives(createBaseVNode("textarea", {
                 "onUpdate:modelValue": _cache[8] || (_cache[8] = ($event) => pasteText.value = $event),
                 class: "paste-box",
@@ -1122,7 +1325,7 @@ const _sfc_main = {
                 }, "读剪贴板")
               ])
             ]),
-            createBaseVNode("footer", _hoisted_56, [
+            createBaseVNode("footer", _hoisted_57, [
               createBaseVNode("button", {
                 class: "btn",
                 type: "button",
@@ -1141,8 +1344,8 @@ const _sfc_main = {
           class: "mask",
           onClick: _cache[12] || (_cache[12] = withModifiers(($event) => handoffOpen.value = false, ["self"]))
         }, [
-          createBaseVNode("div", _hoisted_57, [
-            createBaseVNode("div", _hoisted_58, [
+          createBaseVNode("div", _hoisted_58, [
+            createBaseVNode("div", _hoisted_59, [
               createVNode(_sfc_main$1, {
                 name: "check",
                 size: 26
@@ -1164,7 +1367,7 @@ const _sfc_main = {
                 createTextVNode("点「确认导入」才落库")
               ])
             ], -1)),
-            createBaseVNode("div", _hoisted_59, [
+            createBaseVNode("div", _hoisted_60, [
               _cache[37] || (_cache[37] = createBaseVNode("a", {
                 class: "btn primary",
                 href: "./?open=import"
@@ -1185,6 +1388,15 @@ const _sfc_main = {
           accept: "image/*",
           onChange: onImageFile
         }, null, 544),
+        createBaseVNode("input", {
+          ref_key: "batchFileEl",
+          ref: batchFileEl,
+          class: "file-el",
+          type: "file",
+          accept: "image/*",
+          multiple: "",
+          onChange: onBatchFiles
+        }, null, 544),
         createVNode(ImageCropSheet, {
           show: cropOpen.value,
           "onUpdate:show": _cache[13] || (_cache[13] = ($event) => cropOpen.value = $event),
@@ -1192,12 +1404,12 @@ const _sfc_main = {
           aspect: IMG_ASPECT,
           onConfirm: onCropConfirm
         }, null, 8, ["show", "src"]),
-        toast.value ? (openBlock(), createElementBlock("div", _hoisted_60, toDisplayString(toast.value), 1)) : createCommentVNode("", true)
+        toast.value ? (openBlock(), createElementBlock("div", _hoisted_61, toDisplayString(toast.value), 1)) : createCommentVNode("", true)
       ]);
     };
   }
 };
-const ImportToolApp = /* @__PURE__ */ _export_sfc(_sfc_main, [["__scopeId", "data-v-382cf58b"]]);
+const ImportToolApp = /* @__PURE__ */ _export_sfc(_sfc_main, [["__scopeId", "data-v-b30b3261"]]);
 const app = createApp(ImportToolApp);
 app.component("VarPopup", stdin_default);
 app.mount("#bulk");

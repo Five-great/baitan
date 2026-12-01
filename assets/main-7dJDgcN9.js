@@ -1,6 +1,6 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./DevConsole-B_eWstxq.js","./bulkImages-DOx_N2p1.js","./runtime-dom.esm-bundler-BlL2RBib.js","./bulkImages-8friDWBv.css","./schema-BAUmwjn1.js","./voice-pack-Ci9rgdA7.js","./DevConsole-q3zGm_6y.css"])))=>i.map(i=>d[i]);
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./DevConsole-ByDpCPSN.js","./bulkImages-CoR0_ND0.js","./runtime-dom.esm-bundler-BlL2RBib.js","./bulkImages-8friDWBv.css","./schema-BAUmwjn1.js","./voice-pack-Ci9rgdA7.js","./DevConsole-q3zGm_6y.css"])))=>i.map(i=>d[i]);
 import { r as ref, z as inject, A as provide, B as defineComponent, b as openBlock, c as createElementBlock, n as normalizeStyle, h as normalizeClass, w as watch, y as nextTick, x as createBlock, C as resolveDynamicComponent, D as withCtx, d as createBaseVNode, q as createVNode, T as Transition, t as toDisplayString, i as createCommentVNode, E as renderSlot, G as getCurrentInstance, H as onUpdated, l as computed, I as resolveComponent, F as Fragment, J as Teleport, K as createSlots, L as normalizeProps, M as guardReactiveProps, e as renderList, f as createTextVNode, N as resolveDirective, s as withDirectives, O as mergeProps, P as reactive, p as onBeforeUnmount, Q as TransitionGroup, u as unref, g as withModifiers, o as onMounted, k as withKeys, v as vModelText, j as createStaticVNode, R as vModelCheckbox, S as defineAsyncComponent, m as createApp } from "./runtime-dom.esm-bundler-BlL2RBib.js";
-import { j as assert$1, k as hasOwn, l as keyInProvides, m as createNamespace, n as stdin_default$l, o as supportTouch, q as getRect, v as getStyle$1, w as isFunction, x as inMobile, y as camelize, z as withInstall, A as withPropsDefaultsSetter, C as isNumeric, D as inBrowser, E as isString, F as toNumber, G as isNumber, H as getScrollTop, J as getScrollLeft, K as kebabCase, L as isObject, M as isWindow, N as defineListenerProp, O as useParent, P as useChildren, Q as usePopup, R as onWindowResize, T as useResizeObserver, U as onSmartMounted, V as call$1, W as isEmpty, X as doubleRaf, Y as raf, Z as pickProps, $ as useClientId, a0 as useValidation, a1 as preventDefault, a2 as formatElevation, a3 as normalizeToArray, a4 as props$9, s as stdin_default$m, a5 as useVModel, a6 as mountInstance, a7 as useEventListener, _ as _export_sfc, B as BrandMark, a8 as downloadText, r as readTableFile, a9 as findHeader, h as buildRows, aa as downloadBytes, u as uploadToImgHost, ab as dataUrlToBlob, a as _sfc_main$s, b as ImageCropSheet, I as IMP_COLS, d as detectMap, e as deleteBulkImages, t as templateCSV, ac as productsToTable, S as STYLE, c as buildXlsx, i as isBulkImageRef, g as getBulkImage, ad as toCSV, ae as splitCatPath, af as compressImageFile, ag as brandMarkRaw } from "./bulkImages-DOx_N2p1.js";
+import { j as assert$1, k as hasOwn, l as keyInProvides, m as createNamespace, n as stdin_default$l, o as supportTouch, q as getRect, v as getStyle$1, w as isFunction, x as inMobile, y as camelize, z as withInstall, A as withPropsDefaultsSetter, C as isNumeric, D as inBrowser, E as isString, F as toNumber, G as isNumber, H as getScrollTop, J as getScrollLeft, K as kebabCase, L as isObject, M as isWindow, N as defineListenerProp, O as useParent, P as useChildren, Q as usePopup, R as onWindowResize, T as useResizeObserver, U as onSmartMounted, V as call$1, W as isEmpty, X as doubleRaf, Y as raf, Z as pickProps, $ as useClientId, a0 as useValidation, a1 as preventDefault, a2 as formatElevation, a3 as normalizeToArray, a4 as props$9, s as stdin_default$m, a5 as useVModel, a6 as mountInstance, a7 as useEventListener, _ as _export_sfc, B as BrandMark, a8 as downloadText, r as readTableFile, a9 as findHeader, h as buildRows, aa as downloadBytes, u as uploadToImgHost, ab as dataUrlToBlob, a as _sfc_main$s, b as ImageCropSheet, I as IMP_COLS, d as detectMap, e as deleteBulkImages, t as templateCSV, ac as productsToTable, S as STYLE, c as buildXlsx, i as isBulkImageRef, g as getBulkImage, ad as toCSV, ae as splitCatPath, af as compressImageFile, ag as brandMarkRaw } from "./bulkImages-CoR0_ND0.js";
 import { e as createIndexedDBAdapter, n as newStoreId, C as COLLECTIONS, R as ROLE, h as defaultMeta, j as defaultSettings, k as newId, c as storage, l as currentDbName, D as DB_NAME, f as findProfileWithAgentStore, g as getOrCreateProfile, s as switchProfile, i as initStorage, m as storageErrors, o as dbBreakdown, p as baseDbName, q as setDbOverride, r as dropOtherDbs, U as UNITS, F as FONT_STEPS, T as THEME_COLORS, t as storageUsage } from "./schema-BAUmwjn1.js";
 import { t as textToTokens, j as prepareFromCache, a as playTokens, m as moneyToTokens, n as numberToTokens, l as loadManifest, k as cachedKeySet, d as cachedSummary, i as isReady, p as preparePack, b as paidSentence, c as clearCache } from "./voice-pack-Ci9rgdA7.js";
 function assert(condition, source, message) {
@@ -13523,11 +13523,11 @@ const _hoisted_33$a = {
 const _hoisted_34$a = ["data-on"];
 const _hoisted_35$a = ["data-on", "onClick"];
 const _hoisted_36$a = ["data-on"];
-const _hoisted_37$a = {
+const _hoisted_37$a = { class: "rr-l" };
+const _hoisted_38$9 = {
   class: "rr-icon",
   "aria-hidden": "true"
 };
-const _hoisted_38$9 = { class: "rr-note" };
 const _hoisted_39$8 = { class: "pay-total" };
 const _hoisted_40$8 = { class: "tnum" };
 const _hoisted_41$7 = {
@@ -14281,15 +14281,17 @@ const _sfc_main$j = {
                   "data-on": roundOffOn.value,
                   onClick: toggleRoundOff
                 }, [
-                  _cache[22] || (_cache[22] = createBaseVNode("span", { class: "rr-label" }, "抹零", -1)),
                   createBaseVNode("span", _hoisted_37$a, [
+                    _cache[22] || (_cache[22] = createBaseVNode("b", null, "抹零", -1)),
+                    createBaseVNode("small", null, "抹掉 " + toDisplayString(unref(money$2)(tail.value)) + " 零头，实收 " + toDisplayString(unref(money$2)(Math.floor(total.value))), 1)
+                  ]),
+                  createBaseVNode("span", _hoisted_38$9, [
                     createVNode(_sfc_main$s, {
                       name: "eraser",
-                      size: 17
+                      size: 18
                     })
                   ]),
-                  createBaseVNode("em", null, toDisplayString(roundOffOn.value ? "已抹掉" : "抹掉"), 1),
-                  createBaseVNode("small", _hoisted_38$9, "抹掉 " + toDisplayString(unref(money$2)(tail.value)) + " 零头，实收 " + toDisplayString(unref(money$2)(Math.floor(total.value))), 1)
+                  createBaseVNode("em", null, toDisplayString(roundOffOn.value ? "已抹掉" : "抹掉"), 1)
                 ], 8, _hoisted_36$a)) : createCommentVNode("", true),
                 withDirectives(createBaseVNode("input", {
                   "onUpdate:modelValue": _cache[8] || (_cache[8] = ($event) => remarkInput.value = $event),
@@ -14591,7 +14593,7 @@ const _sfc_main$j = {
     };
   }
 };
-const SellSheet = /* @__PURE__ */ _export_sfc(_sfc_main$j, [["__scopeId", "data-v-0a4c5fbc"]]);
+const SellSheet = /* @__PURE__ */ _export_sfc(_sfc_main$j, [["__scopeId", "data-v-95ba1f9b"]]);
 const _hoisted_1$i = {
   key: 0,
   class: "sheet"
@@ -26021,7 +26023,7 @@ const _sfc_main$4 = {
               _cache[9] || (_cache[9] = createBaseVNode("p", {
                 class: "hint",
                 style: { "margin": "14px 0 calc(18px + env(safe-area-inset-bottom))", "line-height": "1.9" }
-              }, " 说明随功能更新（当前 v3.14.1）；入口在「我的 → 功能使用说明」。遇到没写到的情况，先把当前页截图记下来再看日志。 ", -1))
+              }, " 说明随功能更新（当前 v3.15.0）；入口在「我的 → 功能使用说明」。遇到没写到的情况，先把当前页截图记下来再看日志。 ", -1))
             ])
           ])
         ]),
@@ -26030,7 +26032,7 @@ const _sfc_main$4 = {
     };
   }
 };
-const HelpSheet = /* @__PURE__ */ _export_sfc(_sfc_main$4, [["__scopeId", "data-v-be3b14bf"]]);
+const HelpSheet = /* @__PURE__ */ _export_sfc(_sfc_main$4, [["__scopeId", "data-v-0a716ba9"]]);
 const _hoisted_1$3 = { class: "sheet login-sheet" };
 const _hoisted_2$3 = { class: "auth-head" };
 const _hoisted_3$3 = { class: "auth-brand" };
@@ -31574,7 +31576,7 @@ const _sfc_main$1 = {
                   "onUpdate:modelValue": _cache[31] || (_cache[31] = (v) => unref(setSetting)("reportPro", !!v))
                 }, null, 8, ["model-value"])
               ]),
-              _cache[162] || (_cache[162] = createStaticVNode('<ul class="rep-list" data-v-a49e47ae><li data-v-a49e47ae><b data-v-a49e47ae>看板</b><span data-v-a49e47ae>6 个大数字 + 一句话结论 + 钱去哪了 + 亮点 / 质量 / 提醒</span></li><li data-v-a49e47ae><b data-v-a49e47ae>每日走势</b><span data-v-a49e47ae>每天带日环比和走势条，掉得厉害一眼看见</span></li><li data-v-a49e47ae><b data-v-a49e47ae>商品排行</b><span data-v-a49e47ae>带占比条和累计占比（帕累托）</span></li><li data-v-a49e47ae><b data-v-a49e47ae>分类 / 时段 / 收款方式</b><span data-v-a49e47ae>占比条横向对比</span></li><li data-v-a49e47ae><b data-v-a49e47ae>明细表</b><span data-v-a49e47ae>每日（日环比）、商品（件均价）、杂费、代理四张</span></li></ul><p class="rep-note" data-v-a49e47ae> 开启后，统计页多出两个按钮：<b data-v-a49e47ae>导出 Excel</b>（10 张表：看板、汇总、每日、商品排行、分类、时段、收款方式、杂费、代理、使用说明） 和 <b data-v-a49e47ae>导出 PDF</b>（点一下直接生成 .pdf 下载到本地，图表和表格原样带上）。 每日明细带星期、日环比和走势条；商品排行加了件均价、累计占比；收款方式多了笔均。 表头都能筛选，打印时首行自动重复。原来那八段 CSV 还在——关掉这个开关就用回 CSV。 </p>', 2)),
+              _cache[162] || (_cache[162] = createStaticVNode('<ul class="rep-list" data-v-8f0a87c8><li data-v-8f0a87c8><b data-v-8f0a87c8>看板</b><span data-v-8f0a87c8>6 个大数字 + 一句话结论 + 钱去哪了 + 亮点 / 质量 / 提醒</span></li><li data-v-8f0a87c8><b data-v-8f0a87c8>每日走势</b><span data-v-8f0a87c8>每天带日环比和走势条，掉得厉害一眼看见</span></li><li data-v-8f0a87c8><b data-v-8f0a87c8>商品排行</b><span data-v-8f0a87c8>带占比条和累计占比（帕累托）</span></li><li data-v-8f0a87c8><b data-v-8f0a87c8>分类 / 时段 / 收款方式</b><span data-v-8f0a87c8>占比条横向对比</span></li><li data-v-8f0a87c8><b data-v-8f0a87c8>明细表</b><span data-v-8f0a87c8>每日（日环比）、商品（件均价）、杂费、代理四张</span></li></ul><p class="rep-note" data-v-8f0a87c8> 开启后，统计页多出两个按钮：<b data-v-8f0a87c8>导出 Excel</b>（10 张表：看板、汇总、每日、商品排行、分类、时段、收款方式、杂费、代理、使用说明） 和 <b data-v-8f0a87c8>导出 PDF</b>（点一下直接生成 .pdf 下载到本地，图表和表格原样带上）。 每日明细带星期、日环比和走势条；商品排行加了件均价、累计占比；收款方式多了笔均。 表头都能筛选，打印时首行自动重复。原来那八段 CSV 还在——关掉这个开关就用回 CSV。 </p>', 2)),
               createBaseVNode("button", {
                 class: "hc-btn",
                 style: { "margin-top": "10px" },
@@ -32019,7 +32021,7 @@ const _sfc_main$1 = {
           ]),
           createBaseVNode("span", _hoisted_309, [
             createBaseVNode("b", null, toDisplayString(unref(brandDomain)), 1),
-            _cache[193] || (_cache[193] = createBaseVNode("span", null, "v3.14.1", -1))
+            _cache[193] || (_cache[193] = createBaseVNode("span", null, "v3.15.0", -1))
           ])
         ]),
         createVNode(_component_var_popup, {
@@ -32561,7 +32563,7 @@ const _sfc_main$1 = {
     };
   }
 };
-const MeView = /* @__PURE__ */ _export_sfc(_sfc_main$1, [["__scopeId", "data-v-a49e47ae"]]);
+const MeView = /* @__PURE__ */ _export_sfc(_sfc_main$1, [["__scopeId", "data-v-8f0a87c8"]]);
 const errBox = reactive({ list: [], count: 0, seen: 0 });
 let installed$1 = false;
 const MAX = 30;
@@ -32714,7 +32716,7 @@ const RAPID_SELECTOR = ".round, .tabs button, .pay-methods button, [data-rapid]"
 const _sfc_main = {
   __name: "App",
   setup(__props) {
-    const DevConsole = defineAsyncComponent(() => __vitePreload(() => import("./DevConsole-B_eWstxq.js"), true ? __vite__mapDeps([0,1,2,3,4,5,6]) : void 0, import.meta.url));
+    const DevConsole = defineAsyncComponent(() => __vitePreload(() => import("./DevConsole-ByDpCPSN.js"), true ? __vite__mapDeps([0,1,2,3,4,5,6]) : void 0, import.meta.url));
     watch(devMode, (on) => {
       if (on) __vitePreload(() => Promise.resolve().then(() => devmode), true ? void 0 : void 0, import.meta.url).then((m) => m.installDevTools()).catch(() => {
       });
