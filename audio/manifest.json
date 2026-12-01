@@ -1,0 +1,184 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-01 01:55:18",
+  "baseUrl": "assets.fivecc.cn/83/audio/",
+  "keys": [
+    "amount_due",
+    "actual_received",
+    "received",
+    "payment",
+    "change",
+    "wechat",
+    "alipay",
+    "cash",
+    "other",
+    "yuan",
+    "point",
+    "zero",
+    "one",
+    "two",
+    "three",
+    "four",
+    "five",
+    "six",
+    "seven",
+    "eight",
+    "nine",
+    "ten",
+    "hundred",
+    "thousand",
+    "ten_thousand",
+    "hundred_million",
+    "total_count",
+    "category",
+    "piece",
+    "product"
+  ],
+  "languages": [
+    {
+      "id": "moren",
+      "label": "默认（普通话）",
+      "voices": [
+        {
+          "id": "zh_female_vv_uranus_bigtts",
+          "label": "温柔女声",
+          "dir": "moren/zh_female_vv_uranus_bigtts",
+          "v": "9591816c",
+          "count": 30,
+          "bytes": 192006,
+          "missing": [],
+          "missingCore": []
+        }
+      ],
+      "bundled": true
+    },
+    {
+      "id": "beijing",
+      "label": "北京话",
+      "voices": [
+        {
+          "id": "zh_female_vv_uranus_bigtts",
+          "label": "温柔女声",
+          "dir": "beijing/zh_female_vv_uranus_bigtts",
+          "v": "3a3eb313",
+          "count": 30,
+          "bytes": 181062,
+          "missing": [],
+          "missingCore": []
+        }
+      ]
+    },
+    {
+      "id": "dongbei",
+      "label": "东北话",
+      "voices": [
+        {
+          "id": "zh_female_vv_uranus_bigtts",
+          "label": "温柔女声",
+          "dir": "dongbei/zh_female_vv_uranus_bigtts",
+          "v": "d313f732",
+          "count": 30,
+          "bytes": 206022,
+          "missing": [],
+          "missingCore": []
+        }
+      ]
+    },
+    {
+      "id": "henan",
+      "label": "河南话",
+      "voices": [
+        {
+          "id": "zh_female_vv_uranus_bigtts",
+          "label": "温柔女声",
+          "dir": "henan/zh_female_vv_uranus_bigtts",
+          "v": "7fe7099b",
+          "count": 30,
+          "bytes": 221958,
+          "missing": [],
+          "missingCore": []
+        }
+      ]
+    },
+    {
+      "id": "shaanxi",
+      "label": "陕西话",
+      "voices": [
+        {
+          "id": "zh_female_vv_uranus_bigtts",
+          "label": "温柔女声",
+          "dir": "shaanxi/zh_female_vv_uranus_bigtts",
+          "v": "8ed28482",
+          "count": 30,
+          "bytes": 202182,
+          "missing": [],
+          "missingCore": []
+        }
+      ]
+    },
+    {
+      "id": "shanghai",
+      "label": "上海话",
+      "voices": [
+        {
+          "id": "zh_female_vv_uranus_bigtts",
+          "label": "温柔女声",
+          "dir": "shanghai/zh_female_vv_uranus_bigtts",
+          "v": "7e828f66",
+          "count": 30,
+          "bytes": 180294,
+          "missing": [],
+          "missingCore": []
+        }
+      ]
+    },
+    {
+      "id": "sichuan",
+      "label": "四川话",
+      "voices": [
+        {
+          "id": "zh_female_vv_uranus_bigtts",
+          "label": "温柔女声",
+          "dir": "sichuan/zh_female_vv_uranus_bigtts",
+          "v": "8892f52a",
+          "count": 30,
+          "bytes": 234054,
+          "missing": [],
+          "missingCore": []
+        }
+      ]
+    },
+    {
+      "id": "tianjin",
+      "label": "天津话",
+      "voices": [
+        {
+          "id": "zh_female_vv_uranus_bigtts",
+          "label": "温柔女声",
+          "dir": "tianjin/zh_female_vv_uranus_bigtts",
+          "v": "853fe0af",
+          "count": 30,
+          "bytes": 224070,
+          "missing": [],
+          "missingCore": []
+        }
+      ]
+    },
+    {
+      "id": "yue",
+      "label": "粤语",
+      "voices": [
+        {
+          "id": "zh_female_vv_uranus_bigtts",
+          "label": "温柔女声",
+          "dir": "yue/zh_female_vv_uranus_bigtts",
+          "v": "3b566d5e",
+          "count": 30,
+          "bytes": 250950,
+          "missing": [],
+          "missingCore": []
+        }
+      ]
+    }
+  ]
+}
