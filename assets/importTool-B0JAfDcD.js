@@ -1,6 +1,6 @@
 import "./modulepreload-polyfill-DaKOjhqt.js";
-import { r as ref, w as watch, o as onMounted, p as onBeforeUnmount, b as openBlock, c as createElementBlock, d as createBaseVNode, q as createVNode, f as createTextVNode, t as toDisplayString, h as normalizeClass, j as createStaticVNode, F as Fragment, e as renderList, n as normalizeStyle, i as createCommentVNode, s as withDirectives, v as vModelText, g as withModifiers, x as nextTick, l as computed, m as createApp } from "./runtime-dom.esm-bundler-opgYjLaP.js";
-import { _ as _export_sfc, I as IMP_COLS, a as _sfc_main$1, B as BrandMark, r as readTableFile, d as detectMap, t as templateCSV, S as STYLE, b as buildXlsx, p as parseCSV, c as buildRows } from "./xlsx-lite-vr9QMcYt.js";
+import { r as ref, w as watch, o as onMounted, p as onBeforeUnmount, b as openBlock, c as createElementBlock, d as createBaseVNode, q as createVNode, f as createTextVNode, t as toDisplayString, h as normalizeClass, j as createStaticVNode, F as Fragment, e as renderList, n as normalizeStyle, i as createCommentVNode, s as withDirectives, v as vModelText, x as createBlock, g as withModifiers, y as nextTick, l as computed, m as createApp } from "./runtime-dom.esm-bundler-BlL2RBib.js";
+import { _ as _export_sfc, I as IMP_COLS, a as _sfc_main$1, B as BrandMark, b as ImageCropSheet, r as readTableFile, d as detectMap, t as templateCSV, i as isBulkImageRef, S as STYLE, c as buildXlsx, g as getBulkImage, e as deleteBulkImages, p as parseCSV, u as uploadToImgHost, f as putBulkImage, h as buildRows, s as stdin_default } from "./bulkImages-DOx_N2p1.js";
 const _hoisted_1 = { class: "bulk-page" };
 const _hoisted_2 = { class: "bulk-top" };
 const _hoisted_3 = {
@@ -46,49 +46,56 @@ const _hoisted_29 = {
   key: 0,
   class: "img-line"
 };
-const _hoisted_30 = ["onUpdate:modelValue", "placeholder"];
-const _hoisted_31 = {
-  key: 0,
-  class: "thumb"
-};
+const _hoisted_30 = ["value", "placeholder", "onInput"];
+const _hoisted_31 = ["title", "onClick"];
 const _hoisted_32 = ["src"];
-const _hoisted_33 = {
-  key: 1,
-  class: "thumb empty"
+const _hoisted_33 = ["onUpdate:modelValue", "placeholder", "inputmode"];
+const _hoisted_34 = { class: "grid-foot" };
+const _hoisted_35 = { class: "tail-card" };
+const _hoisted_36 = { class: "tail-ico" };
+const _hoisted_37 = { class: "sheet" };
+const _hoisted_38 = { class: "sheet-head" };
+const _hoisted_39 = { class: "sheet-body" };
+const _hoisted_40 = { class: "edit-grid" };
+const _hoisted_41 = { key: 0 };
+const _hoisted_42 = {
+  key: 0,
+  class: "img-edit-block"
 };
-const _hoisted_34 = ["onUpdate:modelValue", "placeholder", "inputmode"];
-const _hoisted_35 = { class: "grid-foot" };
-const _hoisted_36 = { class: "tail-card" };
-const _hoisted_37 = { class: "tail-ico" };
-const _hoisted_38 = { class: "sheet" };
-const _hoisted_39 = { class: "sheet-head" };
-const _hoisted_40 = { class: "sheet-body" };
-const _hoisted_41 = { class: "edit-grid" };
-const _hoisted_42 = { key: 0 };
-const _hoisted_43 = ["onUpdate:modelValue", "placeholder"];
-const _hoisted_44 = ["onUpdate:modelValue", "placeholder", "inputmode"];
-const _hoisted_45 = { key: 2 };
+const _hoisted_43 = { class: "img-tools" };
+const _hoisted_44 = {
+  key: 0,
+  class: "img-choice"
+};
+const _hoisted_45 = ["src"];
 const _hoisted_46 = {
-  key: 3,
-  class: "edit-thumb"
+  key: 1,
+  class: "img-choice-item current"
 };
 const _hoisted_47 = ["src"];
-const _hoisted_48 = { class: "sheet" };
-const _hoisted_49 = { class: "sheet-head" };
-const _hoisted_50 = { class: "sheet-body" };
-const _hoisted_51 = { class: "sheet-foot" };
-const _hoisted_52 = { class: "modal" };
-const _hoisted_53 = { class: "modal-ico" };
-const _hoisted_54 = { class: "modal-actions" };
-const _hoisted_55 = {
+const _hoisted_48 = { key: 1 };
+const _hoisted_49 = { key: 2 };
+const _hoisted_50 = ["onUpdate:modelValue", "placeholder"];
+const _hoisted_51 = ["onUpdate:modelValue", "placeholder", "inputmode"];
+const _hoisted_52 = { key: 2 };
+const _hoisted_53 = { class: "sheet" };
+const _hoisted_54 = { class: "sheet-head" };
+const _hoisted_55 = { class: "sheet-body" };
+const _hoisted_56 = { class: "sheet-foot" };
+const _hoisted_57 = { class: "modal" };
+const _hoisted_58 = { class: "modal-ico" };
+const _hoisted_59 = { class: "modal-actions" };
+const _hoisted_60 = {
   key: 3,
   class: "toast"
 };
 const DRAFT_KEY = "bz83_bulk_import_draft_v1";
 const HANDOFF_KEY = "bz83_bulk_import_handoff";
+const IMG_ASPECT = 4 / 3;
 const _sfc_main = {
   __name: "ImportToolApp",
   setup(__props) {
+    const HOST_ENABLED = new URLSearchParams(location.search).get("host") === "1";
     const COLS = [
       { i: 0, k: "name", label: "商品名称", w: 184, ph: "如 街景胶带整卷", req: true, hint: "导入时靠名称认商品，同名会按「更新 / 跳过 / 另建」处理" },
       { i: 1, k: "price", label: "售价", w: 82, ph: "0.00", req: true, type: "number", hint: "必须大于 0" },
@@ -102,7 +109,7 @@ const _sfc_main = {
       { i: 9, k: "step", label: "步长", w: 62, ph: "1", type: "number", hint: "称重填 0.01" },
       { i: 10, k: "low", label: "低库存阈值", w: 86, ph: "5", type: "number", hint: "0 表示不提醒" },
       { i: 11, k: "desc", label: "商品描述", w: 220, ph: "一句话说明，可空", long: true },
-      { i: 12, k: "img", label: "图片链接", w: 208, ph: "https://…", hint: "只收 http(s) 链接，右边可预览" },
+      { i: 12, k: "img", label: "图片链接 / 主图", w: 208, ph: "https://… 或点右侧上传", hint: "对应商品主图；可贴链接，也可上传" },
       { i: 13, k: "split", label: "分装来源", w: 136, ph: "母商品名", hint: "从整卷拆出来时填" },
       { i: 14, k: "per", label: "每卷可拆", w: 78, ph: "份数", type: "number" }
     ];
@@ -114,6 +121,7 @@ const _sfc_main = {
     const editorOpen = ref(false);
     const editIndex = ref(-1);
     const draft = ref(emptyRow());
+    const editMeta = ref({});
     const pasteOpen = ref(false);
     const pasteText = ref("");
     const handoffOpen = ref(false);
@@ -124,7 +132,12 @@ const _sfc_main = {
     function padRow(r) {
       const out = emptyRow();
       for (let i = 0; i < out.length; i++) out[i] = r && r[i] != null ? String(r[i]) : "";
+      if (r && r.__imgMeta) out.__imgMeta = { ...r.__imgMeta };
       return out;
+    }
+    function metaOf(r) {
+      if (!r.__imgMeta) r.__imgMeta = { original: "", preview: "", localRef: "" };
+      return r.__imgMeta;
     }
     function rowHasContent(r) {
       return (r || []).some((v) => String(v == null ? "" : v).trim() !== "");
@@ -199,7 +212,7 @@ const _sfc_main = {
     const stats = computed(() => ({
       rows: dataRows.value.length,
       bad: errorRows.value.length,
-      img: dataRows.value.filter((r) => /^https?:\/\//i.test(String(r[12] || "").trim())).length,
+      img: statsImgCount(),
       split: dataRows.value.filter((r) => String(r[13] || "").trim()).length
     }));
     function rowError(r) {
@@ -207,31 +220,211 @@ const _sfc_main = {
     }
     function imgUrl(v) {
       const s = String(v || "").trim();
-      return /^https?:\/\//i.test(s) ? s : "";
+      return /^(https?:\/\/|data:image\/)/i.test(s) ? s : "";
+    }
+    function imgPreview(r) {
+      const meta = r && r.__imgMeta;
+      if (meta && meta.preview) return meta.preview;
+      return imgUrl(r && r[12]);
+    }
+    function imgText(r) {
+      const v = String(r && r[12] || "").trim();
+      return isBulkImageRef(v) || /^data:image\//i.test(v) ? "" : v;
+    }
+    function statsImgCount() {
+      return dataRows.value.filter((r) => !!imgPreview(r)).length;
     }
     function imgBroken(e) {
       e.target.style.display = "none";
     }
+    function imgActionTitle(r) {
+      if (!imgPreview(r)) return "上传一张商品主图";
+      const meta = r && r.__imgMeta;
+      return meta && meta.original || String(r[12] || "").startsWith("data:image") ? "重新裁剪这张主图" : "换一张商品主图";
+    }
+    const cropOpen = ref(false);
+    const cropSrc = ref("");
+    const cropBusy = ref(false);
+    const fileEl = ref(null);
+    let fileTarget = null;
+    let cropTarget = null;
+    function pickImageFor(target) {
+      if (cropBusy.value) return;
+      fileTarget = target;
+      if (fileEl.value) {
+        fileEl.value.value = "";
+        fileEl.value.click();
+      }
+    }
+    function readFileAsDataUrl(file) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onerror = () => reject(new Error("read-failed"));
+        reader.onload = (ev) => resolve(ev.target.result);
+        reader.readAsDataURL(file);
+      });
+    }
+    async function onImageFile(e) {
+      const f = e.target.files && e.target.files[0];
+      e.target.value = "";
+      if (!f || !fileTarget) return;
+      if (!/^image\//.test(f.type)) {
+        say("请选择图片文件");
+        return;
+      }
+      try {
+        const dataUrl = await readFileAsDataUrl(f);
+        const target = fileTarget;
+        target.meta.original = dataUrl;
+        cropTarget = target;
+        cropSrc.value = dataUrl;
+        cropOpen.value = true;
+      } catch (err) {
+        say("这张图读不出来，换一张试试");
+      } finally {
+        fileTarget = null;
+      }
+    }
+    function pickForRow(r) {
+      pickImageFor({ row: r, meta: metaOf(r) });
+    }
+    function pickForDraft() {
+      pickImageFor({ row: draft.value, meta: editMeta.value });
+    }
+    async function cropCurrentForRow(r) {
+      const meta = metaOf(r);
+      const preview = imgPreview(r);
+      let src = meta.original || (preview.startsWith("data:image") ? preview : "");
+      if (!src && isBulkImageRef(r[12])) {
+        const rec = await getBulkImage(r[12]);
+        if (rec) {
+          src = rec.original || rec.dataUrl;
+          meta.original = src;
+        }
+      }
+      if (!src) {
+        pickForRow(r);
+        return;
+      }
+      cropTarget = { row: r, meta };
+      cropSrc.value = src;
+      cropOpen.value = true;
+    }
+    async function cropCurrentForDraft() {
+      if (!draftCanRecrop.value) {
+        pickForDraft();
+        return;
+      }
+      const meta = editMeta.value;
+      let src = meta.original || draftPreview.value || imgUrl(draft.value[12]);
+      if (!src && isBulkImageRef(draft.value[12])) {
+        const rec = await getBulkImage(draft.value[12]);
+        if (rec) {
+          src = rec.original || rec.dataUrl;
+          meta.original = src;
+        }
+      }
+      if (!src) {
+        pickForDraft();
+        return;
+      }
+      cropTarget = { row: draft.value, meta };
+      cropSrc.value = src;
+      cropOpen.value = true;
+    }
+    async function onCropConfirm(r) {
+      const target = cropTarget;
+      if (!target) {
+        cropOpen.value = false;
+        return;
+      }
+      const meta = target.meta;
+      const original = meta.original || cropSrc.value || r.dataUrl;
+      meta.original = original;
+      meta.preview = r.dataUrl;
+      cropBusy.value = true;
+      try {
+        if (HOST_ENABLED) {
+          try {
+            const url = await uploadToImgHost(r.blob);
+            target.row[12] = url;
+            meta.preview = url;
+            meta.localRef = "";
+            say("已裁剪 " + r.width + "×" + r.height + "，已传图床");
+            return;
+          } catch (err) {
+            say("图床没传上，先存本机 4:3 图");
+          }
+        }
+        const saved = await putBulkImage({ dataUrl: r.dataUrl, original, width: r.width, height: r.height });
+        target.row[12] = saved.ref;
+        meta.localRef = saved.ref;
+        meta.preview = r.dataUrl;
+        if (!HOST_ENABLED) say("已裁剪 " + r.width + "×" + r.height + "，图片暂存在本机");
+      } catch (err) {
+        say("图片暂存失败，换一张或先导出 Excel");
+      } finally {
+        cropBusy.value = false;
+        cropOpen.value = false;
+        cropTarget = null;
+        cropSrc.value = "";
+      }
+    }
+    function cropDraftFrom(src) {
+      if (!src) return;
+      cropTarget = { row: draft.value, meta: editMeta.value };
+      cropSrc.value = src;
+      cropOpen.value = true;
+    }
+    function clearDraftImage() {
+      draft.value[12] = "";
+      editMeta.value = { original: "", preview: "", localRef: "" };
+    }
+    function onImgInput(e, r, meta) {
+      const v = String(e.target.value || "").trim();
+      r[12] = v;
+      meta.original = "";
+      meta.localRef = "";
+      meta.preview = imgUrl(v);
+    }
+    async function hydrateLocalImages() {
+      for (const r of rows.value) {
+        if (!isBulkImageRef(r[12])) continue;
+        const rec = await getBulkImage(r[12]);
+        if (!rec) continue;
+        const meta = metaOf(r);
+        meta.preview = rec.dataUrl;
+        meta.original = rec.original || rec.dataUrl;
+        meta.localRef = r[12];
+      }
+    }
     function editRow(i) {
       editIndex.value = i;
       draft.value = [...rows.value[i]];
+      editMeta.value = { ...metaOf(rows.value[i]) };
       editorOpen.value = true;
     }
     function saveEditor() {
       if (editIndex.value < 0) return;
-      rows.value[editIndex.value] = padRow(draft.value);
+      const next = padRow(draft.value);
+      next.__imgMeta = { ...editMeta.value };
+      rows.value[editIndex.value] = next;
+      editMeta.value = {};
       editorOpen.value = false;
       editIndex.value = -1;
     }
     function duplicateRow() {
       if (editIndex.value < 0) return;
       const copy = padRow(rows.value[editIndex.value]);
+      copy.__imgMeta = { ...metaOf(rows.value[editIndex.value]) };
       rows.value.splice(editIndex.value + 1, 0, copy);
       editorOpen.value = false;
       say("已复制一行，接着改");
     }
     function deleteRow() {
       if (editIndex.value < 0) return;
+      const gone = rows.value[editIndex.value];
+      if (gone && isBulkImageRef(gone[12])) deleteBulkImages([gone[12]]);
       rows.value.splice(editIndex.value, 1);
       if (!rows.value.length) addRows(4, false);
       editorOpen.value = false;
@@ -239,6 +432,19 @@ const _sfc_main = {
       say("这一行已删除");
     }
     const draftErrors = computed(() => errorsOf(draft.value));
+    const draftPreview = computed(() => editMeta.value && editMeta.value.preview || imgUrl(draft.value[12]));
+    const draftCanRecrop = computed(() => !!(editMeta.value.original || (draftPreview.value || "").startsWith("data:image")));
+    const draftImgText = computed({
+      get: () => imgText(draft.value),
+      set: (v) => {
+        const t = String(v || "").trim();
+        draft.value[12] = t;
+        const m = editMeta.value;
+        m.original = "";
+        m.localRef = "";
+        m.preview = imgUrl(t);
+      }
+    });
     function pasteFromClipboard() {
       if (!navigator.clipboard || !navigator.clipboard.readText) {
         say("浏览器不让读剪贴板，点输入框长按粘贴也一样");
@@ -350,7 +556,15 @@ const _sfc_main = {
       ]);
     }
     function exportXlsx(silent) {
-      const data = dataRows.value.map(trimRow);
+      let localImgs = 0;
+      const data = dataRows.value.map((r) => {
+        const row = trimRow(r);
+        if (isBulkImageRef(row[12])) {
+          row[12] = "";
+          localImgs++;
+        }
+        return row;
+      });
       if (!data.length) {
         say("先填至少一款商品");
         return false;
@@ -389,7 +603,7 @@ const _sfc_main = {
       }]);
       const name = "83摊盈助手-商品导入-批量录入-" + (/* @__PURE__ */ new Date()).toISOString().slice(0, 10) + ".xlsx";
       downloadBlob(name, bytes, "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet");
-      if (!silent) say("已导出 " + data.length + " 行 Excel，回账本「导入商品」选它");
+      if (!silent) say("已导出 " + data.length + " 行 Excel" + (localImgs ? "；" + localImgs + " 张本机图没写进表格，送回账本才会带上" : "，回账本「导入商品」选它"));
       return true;
     }
     function sendToLedger() {
@@ -416,7 +630,7 @@ const _sfc_main = {
       sending.value = true;
       if (window.opener && !window.opener.closed) {
         try {
-          window.opener.postMessage({ type: "83-bulk-import" }, location.origin);
+          window.opener.postMessage({ type: "83-bulk-import", rows: data, at: payload.at, host: HOST_ENABLED }, location.origin);
         } catch (e) {
         }
         try {
@@ -437,8 +651,9 @@ const _sfc_main = {
         location.href = "./?open=import";
       }
     }
-    onMounted(() => {
+    onMounted(async () => {
       restoreDraft();
+      await hydrateLocalImages();
       document.addEventListener("keydown", onKey);
     });
     onBeforeUnmount(() => {
@@ -461,30 +676,30 @@ const _sfc_main = {
               name: "back",
               size: 15
             }),
-            _cache[11] || (_cache[11] = createBaseVNode("span", null, "返回账本", -1))
+            _cache[14] || (_cache[14] = createBaseVNode("span", null, "返回账本", -1))
           ]),
           createBaseVNode("div", _hoisted_4, [
             createVNode(BrandMark, { size: 30 }),
-            _cache[12] || (_cache[12] = createBaseVNode("span", null, [
+            _cache[15] || (_cache[15] = createBaseVNode("span", null, [
               createBaseVNode("b", null, "批量录入商品"),
               createBaseVNode("small", null, "83摊盈助手 · 商品导入前置页")
             ], -1))
           ]),
-          _cache[13] || (_cache[13] = createBaseVNode("span", { class: "col-badge" }, "15 列对齐", -1))
+          _cache[16] || (_cache[16] = createBaseVNode("span", { class: "col-badge" }, "15 列对齐", -1))
         ]),
         createBaseVNode("main", _hoisted_5, [
           createBaseVNode("section", _hoisted_6, [
             createBaseVNode("div", _hoisted_7, [
-              _cache[17] || (_cache[17] = createBaseVNode("span", { class: "eyebrow" }, [
+              _cache[20] || (_cache[20] = createBaseVNode("span", { class: "eyebrow" }, [
                 createBaseVNode("i"),
                 createTextVNode("商品多的时候，别再一款一款点新增")
               ], -1)),
-              _cache[18] || (_cache[18] = createBaseVNode("h1", null, [
+              _cache[21] || (_cache[21] = createBaseVNode("h1", null, [
                 createTextVNode("在表里一次填几十款，"),
                 createBaseVNode("br", { class: "br-pc" }),
                 createTextVNode("填完直接送回账本。")
               ], -1)),
-              _cache[19] || (_cache[19] = createBaseVNode("p", null, "列名、顺序和「商品导入」一模一样，不用记字段。能从 Excel 粘贴，也能导入现成表格；图片链接填上就能预览。", -1)),
+              _cache[22] || (_cache[22] = createBaseVNode("p", null, "列名、顺序和「商品导入」一模一样，不用记字段。能从 Excel 粘贴，也能导入现成表格；图片链接填上就能预览。", -1)),
               createBaseVNode("div", _hoisted_8, [
                 createBaseVNode("button", {
                   class: "btn primary",
@@ -495,7 +710,7 @@ const _sfc_main = {
                     name: "plus",
                     size: 15
                   }),
-                  _cache[14] || (_cache[14] = createTextVNode("一次加 10 行 ", -1))
+                  _cache[17] || (_cache[17] = createTextVNode("一次加 10 行 ", -1))
                 ]),
                 createBaseVNode("button", {
                   class: "btn",
@@ -506,14 +721,14 @@ const _sfc_main = {
                     name: "list",
                     size: 15
                   }),
-                  _cache[15] || (_cache[15] = createTextVNode("从 Excel 粘贴 ", -1))
+                  _cache[18] || (_cache[18] = createTextVNode("从 Excel 粘贴 ", -1))
                 ]),
                 createBaseVNode("label", _hoisted_9, [
                   createVNode(_sfc_main$1, {
                     name: "upload",
                     size: 15
                   }),
-                  _cache[16] || (_cache[16] = createTextVNode("导入表格 ", -1)),
+                  _cache[19] || (_cache[19] = createTextVNode("导入表格 ", -1)),
                   createBaseVNode("input", {
                     type: "file",
                     accept: ".xlsx,.xls,.csv,text/csv",
@@ -525,32 +740,32 @@ const _sfc_main = {
             createBaseVNode("div", _hoisted_10, [
               createBaseVNode("div", _hoisted_11, [
                 createBaseVNode("b", null, toDisplayString(stats.value.rows), 1),
-                _cache[20] || (_cache[20] = createBaseVNode("span", null, "行有内容", -1))
+                _cache[23] || (_cache[23] = createBaseVNode("span", null, "行有内容", -1))
               ]),
               createBaseVNode("div", {
                 class: normalizeClass(["stat", { warn: stats.value.bad }])
               }, [
                 createBaseVNode("b", null, toDisplayString(stats.value.bad), 1),
-                _cache[21] || (_cache[21] = createBaseVNode("span", null, "行待补", -1))
+                _cache[24] || (_cache[24] = createBaseVNode("span", null, "行待补", -1))
               ], 2),
               createBaseVNode("div", _hoisted_12, [
                 createBaseVNode("b", null, toDisplayString(stats.value.img), 1),
-                _cache[22] || (_cache[22] = createBaseVNode("span", null, "张图有链接", -1))
+                _cache[25] || (_cache[25] = createBaseVNode("span", null, "张有主图", -1))
               ]),
               createBaseVNode("div", _hoisted_13, [
                 createVNode(_sfc_main$1, {
                   name: "box",
                   size: 13
                 }),
-                _cache[23] || (_cache[23] = createTextVNode("数据只在这台设备的浏览器里，不上传", -1))
+                _cache[26] || (_cache[26] = createTextVNode("数据只在这台设备的浏览器里，不上传", -1))
               ])
             ])
           ]),
-          _cache[29] || (_cache[29] = createStaticVNode('<section class="steps" aria-label="使用步骤" data-v-7cdbd8b4><div class="step" data-v-7cdbd8b4><em data-v-7cdbd8b4>1</em><span data-v-7cdbd8b4><b data-v-7cdbd8b4>粘贴或导入</b><small data-v-7cdbd8b4>从 Excel 选一整块复制，粘进来自动分列</small></span></div><div class="step" data-v-7cdbd8b4><em data-v-7cdbd8b4>2</em><span data-v-7cdbd8b4><b data-v-7cdbd8b4>补名称和售价</b><small data-v-7cdbd8b4>红框行点「⋯」单独改，图片链接可预览</small></span></div><div class="step" data-v-7cdbd8b4><em data-v-7cdbd8b4>3</em><span data-v-7cdbd8b4><b data-v-7cdbd8b4>送回账本导入</b><small data-v-7cdbd8b4>自动打开「导入商品」，预览后确认</small></span></div></section>', 1)),
+          _cache[32] || (_cache[32] = createStaticVNode('<section class="steps" aria-label="使用步骤" data-v-382cf58b><div class="step" data-v-382cf58b><em data-v-382cf58b>1</em><span data-v-382cf58b><b data-v-382cf58b>粘贴或导入</b><small data-v-382cf58b>从 Excel 选一整块复制，粘进来自动分列</small></span></div><div class="step" data-v-382cf58b><em data-v-382cf58b>2</em><span data-v-382cf58b><b data-v-382cf58b>补名称和售价</b><small data-v-382cf58b>红框行点「⋯」单独改，图片链接可预览</small></span></div><div class="step" data-v-382cf58b><em data-v-382cf58b>3</em><span data-v-382cf58b><b data-v-382cf58b>送回账本导入</b><small data-v-382cf58b>自动打开「导入商品」，预览后确认</small></span></div></section>', 1)),
           createBaseVNode("section", _hoisted_14, [
             createBaseVNode("div", _hoisted_15, [
               createBaseVNode("div", _hoisted_16, [
-                _cache[24] || (_cache[24] = createBaseVNode("b", null, "商品清单", -1)),
+                _cache[27] || (_cache[27] = createBaseVNode("b", null, "商品清单", -1)),
                 createBaseVNode("span", null, toDisplayString(saveState.value) + " · 空行不会导出", 1)
               ]),
               createBaseVNode("div", _hoisted_17, [
@@ -573,14 +788,14 @@ const _sfc_main = {
               ])
             ]),
             createBaseVNode("div", _hoisted_19, [
-              _cache[27] || (_cache[27] = createBaseVNode("span", null, [
+              _cache[30] || (_cache[30] = createBaseVNode("span", null, [
                 createBaseVNode("i", { class: "dot jade" }),
                 createTextVNode("横向滑动看后面几列；名称列固定在左边")
               ], -1)),
               stats.value.bad ? (openBlock(), createElementBlock("span", _hoisted_20, [
-                _cache[25] || (_cache[25] = createBaseVNode("i", { class: "dot clay" }, null, -1)),
+                _cache[28] || (_cache[28] = createBaseVNode("i", { class: "dot clay" }, null, -1)),
                 createTextVNode(toDisplayString(stats.value.bad) + " 行待补，点行首「⋯」改", 1)
-              ])) : (openBlock(), createElementBlock("span", _hoisted_21, [..._cache[26] || (_cache[26] = [
+              ])) : (openBlock(), createElementBlock("span", _hoisted_21, [..._cache[29] || (_cache[29] = [
                 createBaseVNode("i", { class: "dot jade" }, null, -1),
                 createTextVNode("当前行都填对了", -1)
               ])]))
@@ -653,33 +868,37 @@ const _sfc_main = {
                           class: normalizeClass({ "img-td": c.k === "img" })
                         }, [
                           c.k === "img" ? (openBlock(), createElementBlock("div", _hoisted_29, [
-                            withDirectives(createBaseVNode("input", {
-                              "onUpdate:modelValue": ($event) => r[c.i] = $event,
+                            createBaseVNode("input", {
+                              value: imgText(r),
                               placeholder: c.ph,
-                              autocomplete: "off"
-                            }, null, 8, _hoisted_30), [
-                              [vModelText, r[c.i]]
-                            ]),
-                            imgUrl(r[c.i]) ? (openBlock(), createElementBlock("span", _hoisted_31, [
-                              createBaseVNode("img", {
-                                src: imgUrl(r[c.i]),
+                              autocomplete: "off",
+                              onInput: ($event) => onImgInput($event, r, metaOf(r))
+                            }, null, 40, _hoisted_30),
+                            createBaseVNode("button", {
+                              class: normalizeClass(["thumb", { empty: !imgPreview(r) }]),
+                              type: "button",
+                              title: imgActionTitle(r),
+                              onClick: ($event) => cropCurrentForRow(r)
+                            }, [
+                              imgPreview(r) ? (openBlock(), createElementBlock("img", {
+                                key: 0,
+                                src: imgPreview(r),
                                 alt: "",
                                 loading: "lazy",
                                 onError: imgBroken
-                              }, null, 40, _hoisted_32)
-                            ])) : (openBlock(), createElementBlock("span", _hoisted_33, [
-                              createVNode(_sfc_main$1, {
-                                name: "link",
+                              }, null, 40, _hoisted_32)) : (openBlock(), createBlock(_sfc_main$1, {
+                                key: 1,
+                                name: "upload",
                                 size: 13
-                              })
-                            ]))
+                              }))
+                            ], 10, _hoisted_31)
                           ])) : withDirectives((openBlock(), createElementBlock("input", {
                             key: 1,
                             "onUpdate:modelValue": ($event) => r[c.i] = $event,
                             placeholder: c.ph,
                             inputmode: c.type === "number" ? "decimal" : "text",
                             autocomplete: "off"
-                          }, null, 8, _hoisted_34)), [
+                          }, null, 8, _hoisted_33)), [
                             [vModelText, r[c.i]]
                           ])
                         ], 2);
@@ -689,7 +908,7 @@ const _sfc_main = {
                 ])
               ])
             ], 512),
-            createBaseVNode("div", _hoisted_35, [
+            createBaseVNode("div", _hoisted_34, [
               createBaseVNode("div", null, [
                 createBaseVNode("button", {
                   class: "btn sm",
@@ -710,14 +929,14 @@ const _sfc_main = {
               createBaseVNode("span", null, toDisplayString(stats.value.rows) + " 行 · " + toDisplayString(stats.value.split) + " 个分装 · 导出为 15 列 xlsx", 1)
             ])
           ]),
-          createBaseVNode("section", _hoisted_36, [
-            createBaseVNode("div", _hoisted_37, [
+          createBaseVNode("section", _hoisted_35, [
+            createBaseVNode("div", _hoisted_36, [
               createVNode(_sfc_main$1, {
                 name: "box",
                 size: 18
               })
             ]),
-            _cache[28] || (_cache[28] = createBaseVNode("div", null, [
+            _cache[31] || (_cache[31] = createBaseVNode("div", null, [
               createBaseVNode("b", null, "填完为什么还要回账本点一次「导入」？"),
               createBaseVNode("p", null, "这里只负责填表，不直接改商品库。送回账本后，导入页会先给你看预览：多少行会新增、多少行同名、会不会新建分类，确认后才落库，填错了还能退。")
             ], -1))
@@ -728,8 +947,8 @@ const _sfc_main = {
           class: "mask",
           onClick: withModifiers(saveEditor, ["self"])
         }, [
-          createBaseVNode("div", _hoisted_38, [
-            createBaseVNode("header", _hoisted_39, [
+          createBaseVNode("div", _hoisted_37, [
+            createBaseVNode("header", _hoisted_38, [
               createBaseVNode("div", null, [
                 createBaseVNode("b", null, "第 " + toDisplayString(editIndex.value + 1) + " 行 · 商品详情", 1),
                 createBaseVNode("span", null, toDisplayString(draftErrors.value.length ? draftErrors.value.join(" / ") : "这一行已经填对了"), 1)
@@ -746,8 +965,8 @@ const _sfc_main = {
                 })
               ])
             ]),
-            createBaseVNode("div", _hoisted_40, [
-              createBaseVNode("div", _hoisted_41, [
+            createBaseVNode("div", _hoisted_39, [
+              createBaseVNode("div", _hoisted_40, [
                 (openBlock(), createElementBlock(Fragment, null, renderList(COLS, (c) => {
                   return createBaseVNode("div", {
                     key: c.k,
@@ -755,32 +974,90 @@ const _sfc_main = {
                   }, [
                     createBaseVNode("label", null, [
                       createTextVNode(toDisplayString(c.label), 1),
-                      c.req ? (openBlock(), createElementBlock("em", _hoisted_42, "*")) : createCommentVNode("", true)
+                      c.req ? (openBlock(), createElementBlock("em", _hoisted_41, "*")) : createCommentVNode("", true)
                     ]),
-                    c.k === "desc" ? withDirectives((openBlock(), createElementBlock("textarea", {
-                      key: 0,
-                      "onUpdate:modelValue": ($event) => draft.value[c.i] = $event,
-                      rows: "3",
-                      placeholder: c.ph
-                    }, null, 8, _hoisted_43)), [
-                      [vModelText, draft.value[c.i]]
-                    ]) : withDirectives((openBlock(), createElementBlock("input", {
-                      key: 1,
-                      "onUpdate:modelValue": ($event) => draft.value[c.i] = $event,
-                      placeholder: c.ph,
-                      inputmode: c.type === "number" ? "decimal" : "text",
-                      autocomplete: "off"
-                    }, null, 8, _hoisted_44)), [
-                      [vModelText, draft.value[c.i]]
-                    ]),
-                    c.hint ? (openBlock(), createElementBlock("small", _hoisted_45, toDisplayString(c.hint), 1)) : createCommentVNode("", true),
-                    c.k === "img" && imgUrl(draft.value[c.i]) ? (openBlock(), createElementBlock("span", _hoisted_46, [
-                      createBaseVNode("img", {
-                        src: imgUrl(draft.value[c.i]),
-                        alt: "图片预览",
-                        loading: "lazy"
-                      }, null, 8, _hoisted_47)
-                    ])) : createCommentVNode("", true)
+                    c.k === "img" ? (openBlock(), createElementBlock("div", _hoisted_42, [
+                      withDirectives(createBaseVNode("input", {
+                        "onUpdate:modelValue": _cache[5] || (_cache[5] = ($event) => draftImgText.value = $event),
+                        class: "img-url-in",
+                        placeholder: "粘贴图片链接，或点「换一张」上传",
+                        autocomplete: "off"
+                      }, null, 512), [
+                        [vModelText, draftImgText.value]
+                      ]),
+                      createBaseVNode("div", _hoisted_43, [
+                        createBaseVNode("button", {
+                          class: "btn sm",
+                          type: "button",
+                          onClick: pickForDraft
+                        }, [
+                          createVNode(_sfc_main$1, {
+                            name: "upload",
+                            size: 13
+                          }),
+                          createTextVNode(toDisplayString(draftPreview.value ? "换一张" : "上传主图"), 1)
+                        ]),
+                        draftCanRecrop.value ? (openBlock(), createElementBlock("button", {
+                          key: 0,
+                          class: "btn sm",
+                          type: "button",
+                          onClick: cropCurrentForDraft
+                        }, [
+                          createVNode(_sfc_main$1, {
+                            name: "edit",
+                            size: 13
+                          }),
+                          _cache[33] || (_cache[33] = createTextVNode("重新裁剪 ", -1))
+                        ])) : createCommentVNode("", true),
+                        draft.value[12] ? (openBlock(), createElementBlock("button", {
+                          key: 1,
+                          class: "btn sm danger-ghost",
+                          type: "button",
+                          onClick: clearDraftImage
+                        }, "删除")) : createCommentVNode("", true)
+                      ]),
+                      editMeta.value.original || draftPreview.value ? (openBlock(), createElementBlock("div", _hoisted_44, [
+                        editMeta.value.original ? (openBlock(), createElementBlock("button", {
+                          key: 0,
+                          class: "img-choice-item",
+                          type: "button",
+                          title: "用原图重新裁剪",
+                          onClick: _cache[6] || (_cache[6] = ($event) => cropDraftFrom(editMeta.value.original))
+                        }, [
+                          createBaseVNode("img", {
+                            src: editMeta.value.original,
+                            alt: "原图"
+                          }, null, 8, _hoisted_45),
+                          _cache[34] || (_cache[34] = createBaseVNode("span", null, "原图 · 重裁", -1))
+                        ])) : createCommentVNode("", true),
+                        draftPreview.value ? (openBlock(), createElementBlock("div", _hoisted_46, [
+                          createBaseVNode("img", {
+                            src: draftPreview.value,
+                            alt: "当前主图"
+                          }, null, 8, _hoisted_47),
+                          createBaseVNode("span", null, toDisplayString(editMeta.value.original ? "4:3 主图" : "链接预览"), 1)
+                        ])) : createCommentVNode("", true)
+                      ])) : createCommentVNode("", true),
+                      !editMeta.value.original && draftPreview.value && !draftPreview.value.startsWith("data:") ? (openBlock(), createElementBlock("small", _hoisted_48, "已填图片链接，商品和表格里都会直接预览；想统一成 4:3，点「换一张」上传本地图。")) : (openBlock(), createElementBlock("small", _hoisted_49, toDisplayString(c.hint) + "。上传后自动压成 600×450、4:3，比例不对会默认居中裁剪。", 1))
+                    ])) : (openBlock(), createElementBlock(Fragment, { key: 1 }, [
+                      c.k === "desc" ? withDirectives((openBlock(), createElementBlock("textarea", {
+                        key: 0,
+                        "onUpdate:modelValue": ($event) => draft.value[c.i] = $event,
+                        rows: "3",
+                        placeholder: c.ph
+                      }, null, 8, _hoisted_50)), [
+                        [vModelText, draft.value[c.i]]
+                      ]) : withDirectives((openBlock(), createElementBlock("input", {
+                        key: 1,
+                        "onUpdate:modelValue": ($event) => draft.value[c.i] = $event,
+                        placeholder: c.ph,
+                        inputmode: c.type === "number" ? "decimal" : "text",
+                        autocomplete: "off"
+                      }, null, 8, _hoisted_51)), [
+                        [vModelText, draft.value[c.i]]
+                      ]),
+                      c.hint ? (openBlock(), createElementBlock("small", _hoisted_52, toDisplayString(c.hint), 1)) : createCommentVNode("", true)
+                    ], 64))
                   ], 2);
                 }), 64))
               ])
@@ -807,11 +1084,11 @@ const _sfc_main = {
         pasteOpen.value ? (openBlock(), createElementBlock("div", {
           key: 1,
           class: "mask",
-          onClick: _cache[8] || (_cache[8] = withModifiers(($event) => pasteOpen.value = false, ["self"]))
+          onClick: _cache[10] || (_cache[10] = withModifiers(($event) => pasteOpen.value = false, ["self"]))
         }, [
-          createBaseVNode("div", _hoisted_48, [
-            createBaseVNode("header", _hoisted_49, [
-              _cache[30] || (_cache[30] = createBaseVNode("div", null, [
+          createBaseVNode("div", _hoisted_53, [
+            createBaseVNode("header", _hoisted_54, [
+              _cache[35] || (_cache[35] = createBaseVNode("div", null, [
                 createBaseVNode("b", null, "从 Excel 粘贴"),
                 createBaseVNode("span", null, "整块选中复制，直接粘；第一行有表头也能认")
               ], -1)),
@@ -819,7 +1096,7 @@ const _sfc_main = {
                 class: "icon-btn",
                 type: "button",
                 "aria-label": "关闭",
-                onClick: _cache[5] || (_cache[5] = ($event) => pasteOpen.value = false)
+                onClick: _cache[7] || (_cache[7] = ($event) => pasteOpen.value = false)
               }, [
                 createVNode(_sfc_main$1, {
                   name: "close",
@@ -827,9 +1104,9 @@ const _sfc_main = {
                 })
               ])
             ]),
-            createBaseVNode("div", _hoisted_50, [
+            createBaseVNode("div", _hoisted_55, [
               withDirectives(createBaseVNode("textarea", {
-                "onUpdate:modelValue": _cache[6] || (_cache[6] = ($event) => pasteText.value = $event),
+                "onUpdate:modelValue": _cache[8] || (_cache[8] = ($event) => pasteText.value = $event),
                 class: "paste-box",
                 rows: "9",
                 placeholder: "商品名称	售价	商品成本	其他成本	库存	分类	条形码…\n街景胶带整卷	16.80	8.00	0.40	3	胶带	690000000001…"
@@ -837,7 +1114,7 @@ const _sfc_main = {
                 [vModelText, pasteText.value]
               ]),
               createBaseVNode("div", { class: "paste-tip" }, [
-                _cache[31] || (_cache[31] = createBaseVNode("span", null, "没有表头时，按 15 列顺序读；只有名称和售价两列也能先粘进来。", -1)),
+                _cache[36] || (_cache[36] = createBaseVNode("span", null, "没有表头时，按 15 列顺序读；只有名称和售价两列也能先粘进来。", -1)),
                 createBaseVNode("button", {
                   class: "btn sm",
                   type: "button",
@@ -845,11 +1122,11 @@ const _sfc_main = {
                 }, "读剪贴板")
               ])
             ]),
-            createBaseVNode("footer", _hoisted_51, [
+            createBaseVNode("footer", _hoisted_56, [
               createBaseVNode("button", {
                 class: "btn",
                 type: "button",
-                onClick: _cache[7] || (_cache[7] = ($event) => pasteOpen.value = false)
+                onClick: _cache[9] || (_cache[9] = ($event) => pasteOpen.value = false)
               }, "算了"),
               createBaseVNode("button", {
                 class: "btn primary",
@@ -862,18 +1139,18 @@ const _sfc_main = {
         handoffOpen.value ? (openBlock(), createElementBlock("div", {
           key: 2,
           class: "mask",
-          onClick: _cache[10] || (_cache[10] = withModifiers(($event) => handoffOpen.value = false, ["self"]))
+          onClick: _cache[12] || (_cache[12] = withModifiers(($event) => handoffOpen.value = false, ["self"]))
         }, [
-          createBaseVNode("div", _hoisted_52, [
-            createBaseVNode("div", _hoisted_53, [
+          createBaseVNode("div", _hoisted_57, [
+            createBaseVNode("div", _hoisted_58, [
               createVNode(_sfc_main$1, {
                 name: "check",
                 size: 26
               })
             ]),
-            _cache[33] || (_cache[33] = createBaseVNode("b", null, "已送回账本", -1)),
+            _cache[38] || (_cache[38] = createBaseVNode("b", null, "已送回账本", -1)),
             createBaseVNode("p", null, toDisplayString(stats.value.rows) + " 行商品已经交给「导入商品」，账本那边会自动打开预览。", 1),
-            _cache[34] || (_cache[34] = createBaseVNode("div", { class: "modal-steps" }, [
+            _cache[39] || (_cache[39] = createBaseVNode("div", { class: "modal-steps" }, [
               createBaseVNode("span", null, [
                 createBaseVNode("em", null, "1"),
                 createTextVNode("看预览：新增 / 同名 / 新分类")
@@ -887,23 +1164,40 @@ const _sfc_main = {
                 createTextVNode("点「确认导入」才落库")
               ])
             ], -1)),
-            createBaseVNode("div", _hoisted_54, [
-              _cache[32] || (_cache[32] = createBaseVNode("a", {
+            createBaseVNode("div", _hoisted_59, [
+              _cache[37] || (_cache[37] = createBaseVNode("a", {
                 class: "btn primary",
                 href: "./?open=import"
               }, "没跳过去？点这里", -1)),
               createBaseVNode("button", {
                 class: "btn",
                 type: "button",
-                onClick: _cache[9] || (_cache[9] = ($event) => handoffOpen.value = false)
+                onClick: _cache[11] || (_cache[11] = ($event) => handoffOpen.value = false)
               }, "留在这页")
             ])
           ])
         ])) : createCommentVNode("", true),
-        toast.value ? (openBlock(), createElementBlock("div", _hoisted_55, toDisplayString(toast.value), 1)) : createCommentVNode("", true)
+        createBaseVNode("input", {
+          ref_key: "fileEl",
+          ref: fileEl,
+          class: "file-el",
+          type: "file",
+          accept: "image/*",
+          onChange: onImageFile
+        }, null, 544),
+        createVNode(ImageCropSheet, {
+          show: cropOpen.value,
+          "onUpdate:show": _cache[13] || (_cache[13] = ($event) => cropOpen.value = $event),
+          src: cropSrc.value,
+          aspect: IMG_ASPECT,
+          onConfirm: onCropConfirm
+        }, null, 8, ["show", "src"]),
+        toast.value ? (openBlock(), createElementBlock("div", _hoisted_60, toDisplayString(toast.value), 1)) : createCommentVNode("", true)
       ]);
     };
   }
 };
-const ImportToolApp = /* @__PURE__ */ _export_sfc(_sfc_main, [["__scopeId", "data-v-7cdbd8b4"]]);
-createApp(ImportToolApp).mount("#bulk");
+const ImportToolApp = /* @__PURE__ */ _export_sfc(_sfc_main, [["__scopeId", "data-v-382cf58b"]]);
+const app = createApp(ImportToolApp);
+app.component("VarPopup", stdin_default);
+app.mount("#bulk");
