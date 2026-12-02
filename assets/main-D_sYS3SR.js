@@ -1,4 +1,4 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./DevConsole-DwJ80HpF.js","./bulkImages-BLo3a_95.js","./runtime-dom.esm-bundler-BBLmUcZ2.js","./bulkImages-DVHYpXPF.css","./index-DKdvLXV1.js","./schema-crWRrPkh.js","./voice-pack-CvA7uJsy.js","./DevConsole-DsyqOPFb.css"])))=>i.map(i=>d[i]);
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./DevConsole-BhuDE-01.js","./bulkImages-BLo3a_95.js","./runtime-dom.esm-bundler-BBLmUcZ2.js","./bulkImages-DVHYpXPF.css","./index-DKdvLXV1.js","./schema-crWRrPkh.js","./voice-pack-CvA7uJsy.js","./DevConsole-DsyqOPFb.css"])))=>i.map(i=>d[i]);
 import { r as ref, E as inject, G as provide, H as defineComponent, b as openBlock, c as createElementBlock, n as normalizeStyle, h as normalizeClass, w as watch, D as nextTick, z as createBlock, I as resolveDynamicComponent, J as withCtx, d as createBaseVNode, l as createVNode, T as Transition, t as toDisplayString, i as createCommentVNode, K as renderSlot, L as getCurrentInstance, M as onUpdated, m as computed, p as resolveComponent, F as Fragment, N as Teleport, O as createSlots, P as normalizeProps, Q as guardReactiveProps, e as renderList, f as createTextVNode, R as resolveDirective, v as withDirectives, S as mergeProps, U as reactive, s as onBeforeUnmount, V as TransitionGroup, u as unref, g as withModifiers, o as onMounted, k as withKeys, y as vModelText, j as createStaticVNode, B as vModelCheckbox, W as defineAsyncComponent, q as createApp } from "./runtime-dom.esm-bundler-BBLmUcZ2.js";
 import { o as assert$1, q as hasOwn, v as keyInProvides, w as createNamespace, x as stdin_default$l, y as supportTouch, z as getRect, A as getStyle$1, C as isFunction, D as inMobile, E as camelize, F as withInstall, G as withPropsDefaultsSetter, H as isNumeric, J as inBrowser, K as isString, L as toNumber, M as isNumber, N as getScrollTop, O as getScrollLeft, P as kebabCase, Q as isObject, R as isWindow, T as defineListenerProp, U as useParent, V as useChildren, W as usePopup, X as onWindowResize, Y as useResizeObserver, Z as onSmartMounted, $ as call$1, a0 as isEmpty, a1 as doubleRaf, a2 as raf, a3 as pickProps, a4 as useClientId, a5 as useValidation, a6 as preventDefault, a7 as formatElevation, a8 as normalizeToArray, a9 as props$9, s as stdin_default$m, aa as useVModel, ab as mountInstance, ac as useEventListener, _ as _export_sfc, B as BrandMark, ad as downloadText, r as readTableFile, ae as findHeader, l as buildRows, af as downloadBytes, u as uploadToImgHost, ag as dataUrlToBlob, a as _sfc_main$t, b as ImageCropSheet, I as IMP_COLS, d as detectMap, j as deleteBulkImages, c as buildImportTemplateXlsx, e as IMPORT_TEMPLATE_XLSX_NAME, t as templateCSV, ah as productsToTable, S as STYLE, f as buildXlsx, i as isBulkImageRef, h as getBulkImage, ai as toCSV, aj as splitCatPath, ak as compressImageFile, al as brandMarkRaw } from "./bulkImages-BLo3a_95.js";
 import { e as createIndexedDBAdapter, c as storage, h as currentDbName, f as findProfileWithAgentStore, g as getOrCreateProfile, s as switchProfile, i as initStorage, j as storageErrors, k as dbBreakdown, l as baseDbName, m as setDbOverride, n as dropOtherDbs, o as storageUsage } from "./index-DKdvLXV1.js";
@@ -26455,7 +26455,7 @@ const _sfc_main$4 = {
               _cache[8] || (_cache[8] = createBaseVNode("p", {
                 class: "hint",
                 style: { "margin": "14px 0 calc(18px + env(safe-area-inset-bottom))", "line-height": "1.9" }
-              }, " 说明随功能更新（当前 v3.18.7）；入口在「我的 → 功能使用说明」。遇到没写到的情况，先把当前页截图记下来再看日志。 ", -1))
+              }, " 说明随功能更新（当前 v3.18.8）；入口在「我的 → 功能使用说明」。遇到没写到的情况，先把当前页截图记下来再看日志。 ", -1))
             ])
           ])
         ]),
@@ -26464,7 +26464,7 @@ const _sfc_main$4 = {
     };
   }
 };
-const HelpSheet = /* @__PURE__ */ _export_sfc(_sfc_main$4, [["__scopeId", "data-v-f91ce45c"]]);
+const HelpSheet = /* @__PURE__ */ _export_sfc(_sfc_main$4, [["__scopeId", "data-v-b283d933"]]);
 const _hoisted_1$3 = { class: "sheet login-sheet" };
 const _hoisted_2$3 = { class: "auth-head" };
 const _hoisted_3$3 = { class: "auth-brand" };
@@ -28614,10 +28614,20 @@ const _sfc_main$1 = {
       const last = new Date(now2.getFullYear(), now2.getMonth() + 1, 0, 23, 59, 59, 999).getTime();
       return expensesInRange(expenses.value, first, last);
     });
-    function toggle(k) {
+    async function toggle(k, ev) {
       const wasOpen = !!sec.value[k];
+      const headEl = ev && ev.currentTarget ? ev.currentTarget : null;
+      const beforeTop = headEl ? headEl.getBoundingClientRect().top : null;
       for (const key of Object.keys(sec.value)) sec.value[key] = false;
       sec.value[k] = !wasOpen;
+      if (beforeTop === null) return;
+      await nextTick();
+      const afterTop = headEl.getBoundingClientRect().top;
+      const dy = afterTop - beforeTop;
+      if (Math.abs(dy) > 1) window.scrollTo({ top: Math.max(0, window.scrollY + dy), behavior: "auto" });
+      if (!sec.value[k]) return;
+      const gap = window.innerHeight - headEl.getBoundingClientRect().top;
+      if (gap < 150) window.scrollBy({ top: 150 - gap, behavior: "smooth" });
     }
     const menu = ref({ show: false, title: "", sub: "", items: [] });
     function openMenu(title, sub, items) {
@@ -30839,7 +30849,7 @@ const _sfc_main$1 = {
         }, [
           createBaseVNode("button", {
             class: "fold-head",
-            onClick: _cache[2] || (_cache[2] = ($event) => toggle("stores"))
+            onClick: _cache[2] || (_cache[2] = ($event) => toggle("stores", $event))
           }, [
             createBaseVNode("span", _hoisted_18$1, [
               createVNode(_sfc_main$t, {
@@ -30968,7 +30978,7 @@ const _sfc_main$1 = {
         }, [
           createBaseVNode("button", {
             class: "fold-head",
-            onClick: _cache[4] || (_cache[4] = ($event) => toggle("data"))
+            onClick: _cache[4] || (_cache[4] = ($event) => toggle("data", $event))
           }, [
             createBaseVNode("span", _hoisted_41, [
               createVNode(_sfc_main$t, {
@@ -31735,7 +31745,7 @@ const _sfc_main$1 = {
         }, [
           createBaseVNode("button", {
             class: "fold-head",
-            onClick: _cache[15] || (_cache[15] = ($event) => toggle("team"))
+            onClick: _cache[15] || (_cache[15] = ($event) => toggle("team", $event))
           }, [
             createBaseVNode("span", _hoisted_167, [
               createVNode(_sfc_main$t, {
@@ -31802,7 +31812,7 @@ const _sfc_main$1 = {
         }, [
           createBaseVNode("button", {
             class: "fold-head",
-            onClick: _cache[16] || (_cache[16] = ($event) => toggle("cash"))
+            onClick: _cache[16] || (_cache[16] = ($event) => toggle("cash", $event))
           }, [
             createBaseVNode("span", _hoisted_173, [
               createVNode(BrandMark, { size: 18 }),
@@ -32354,7 +32364,7 @@ const _sfc_main$1 = {
         }, [
           createBaseVNode("button", {
             class: "fold-head",
-            onClick: _cache[33] || (_cache[33] = ($event) => toggle("cost"))
+            onClick: _cache[33] || (_cache[33] = ($event) => toggle("cost", $event))
           }, [
             createBaseVNode("span", _hoisted_266, [
               createVNode(_sfc_main$t, {
@@ -32453,7 +32463,7 @@ const _sfc_main$1 = {
         }, [
           createBaseVNode("button", {
             class: "fold-head",
-            onClick: _cache[34] || (_cache[34] = ($event) => toggle("report"))
+            onClick: _cache[34] || (_cache[34] = ($event) => toggle("report", $event))
           }, [
             createBaseVNode("span", _hoisted_277, [
               createVNode(_sfc_main$t, {
@@ -32493,7 +32503,7 @@ const _sfc_main$1 = {
                   "onUpdate:modelValue": _cache[35] || (_cache[35] = (v) => unref(setSetting)("reportPro", !!v))
                 }, null, 8, ["model-value"])
               ]),
-              _cache[188] || (_cache[188] = createStaticVNode('<ul class="rep-list" data-v-ac5f3a13><li data-v-ac5f3a13><b data-v-ac5f3a13>看板</b><span data-v-ac5f3a13>6 个大数字 + 一句话结论 + 钱去哪了 + 亮点 / 质量 / 提醒</span></li><li data-v-ac5f3a13><b data-v-ac5f3a13>每日走势</b><span data-v-ac5f3a13>每天带日环比和走势条，掉得厉害一眼看见</span></li><li data-v-ac5f3a13><b data-v-ac5f3a13>商品排行</b><span data-v-ac5f3a13>带占比条和累计占比（帕累托）</span></li><li data-v-ac5f3a13><b data-v-ac5f3a13>分类 / 时段 / 收款方式</b><span data-v-ac5f3a13>占比条横向对比</span></li><li data-v-ac5f3a13><b data-v-ac5f3a13>明细表</b><span data-v-ac5f3a13>每日（日环比）、商品（件均价）、杂费、代理四张</span></li></ul><p class="rep-note" data-v-ac5f3a13> 开启后，统计页多出两个按钮：<b data-v-ac5f3a13>导出 Excel</b>（10 张表：看板、汇总、每日、商品排行、分类、时段、收款方式、杂费、代理、使用说明） 和 <b data-v-ac5f3a13>导出 PDF</b>（点一下直接生成 .pdf 下载到本地，图表和表格原样带上）。 每日明细带星期、日环比和走势条；商品排行加了件均价、累计占比；收款方式多了笔均。 表头都能筛选，打印时首行自动重复。原来那八段 CSV 还在——关掉这个开关就用回 CSV。 </p>', 2)),
+              _cache[188] || (_cache[188] = createStaticVNode('<ul class="rep-list" data-v-f3ae95e1><li data-v-f3ae95e1><b data-v-f3ae95e1>看板</b><span data-v-f3ae95e1>6 个大数字 + 一句话结论 + 钱去哪了 + 亮点 / 质量 / 提醒</span></li><li data-v-f3ae95e1><b data-v-f3ae95e1>每日走势</b><span data-v-f3ae95e1>每天带日环比和走势条，掉得厉害一眼看见</span></li><li data-v-f3ae95e1><b data-v-f3ae95e1>商品排行</b><span data-v-f3ae95e1>带占比条和累计占比（帕累托）</span></li><li data-v-f3ae95e1><b data-v-f3ae95e1>分类 / 时段 / 收款方式</b><span data-v-f3ae95e1>占比条横向对比</span></li><li data-v-f3ae95e1><b data-v-f3ae95e1>明细表</b><span data-v-f3ae95e1>每日（日环比）、商品（件均价）、杂费、代理四张</span></li></ul><p class="rep-note" data-v-f3ae95e1> 开启后，统计页多出两个按钮：<b data-v-f3ae95e1>导出 Excel</b>（10 张表：看板、汇总、每日、商品排行、分类、时段、收款方式、杂费、代理、使用说明） 和 <b data-v-f3ae95e1>导出 PDF</b>（点一下直接生成 .pdf 下载到本地，图表和表格原样带上）。 每日明细带星期、日环比和走势条；商品排行加了件均价、累计占比；收款方式多了笔均。 表头都能筛选，打印时首行自动重复。原来那八段 CSV 还在——关掉这个开关就用回 CSV。 </p>', 2)),
               createBaseVNode("button", {
                 class: "hc-btn",
                 style: { "margin-top": "10px" },
@@ -32514,7 +32524,7 @@ const _sfc_main$1 = {
         }, [
           createBaseVNode("button", {
             class: "fold-head",
-            onClick: _cache[37] || (_cache[37] = ($event) => toggle("member"))
+            onClick: _cache[37] || (_cache[37] = ($event) => toggle("member", $event))
           }, [
             createBaseVNode("span", _hoisted_283, [
               createVNode(_sfc_main$t, {
@@ -32592,7 +32602,7 @@ const _sfc_main$1 = {
         }, [
           createBaseVNode("button", {
             class: "fold-head",
-            onClick: _cache[38] || (_cache[38] = ($event) => toggle("look"))
+            onClick: _cache[38] || (_cache[38] = ($event) => toggle("look", $event))
           }, [
             createBaseVNode("span", _hoisted_291, [
               createVNode(_sfc_main$t, {
@@ -32648,7 +32658,7 @@ const _sfc_main$1 = {
         }, [
           createBaseVNode("button", {
             class: "fold-head",
-            onClick: _cache[39] || (_cache[39] = ($event) => toggle("local"))
+            onClick: _cache[39] || (_cache[39] = ($event) => toggle("local", $event))
           }, [
             createBaseVNode("span", _hoisted_299, [
               createVNode(_sfc_main$t, {
@@ -32945,7 +32955,7 @@ const _sfc_main$1 = {
           ]),
           createBaseVNode("span", _hoisted_340, [
             createBaseVNode("b", null, toDisplayString(unref(brandDomain)), 1),
-            _cache[219] || (_cache[219] = createBaseVNode("span", null, "v3.18.7", -1))
+            _cache[219] || (_cache[219] = createBaseVNode("span", null, "v3.18.8", -1))
           ])
         ]),
         createVNode(_component_var_popup, {
@@ -33521,7 +33531,7 @@ const _sfc_main$1 = {
     };
   }
 };
-const MeView = /* @__PURE__ */ _export_sfc(_sfc_main$1, [["__scopeId", "data-v-ac5f3a13"]]);
+const MeView = /* @__PURE__ */ _export_sfc(_sfc_main$1, [["__scopeId", "data-v-f3ae95e1"]]);
 const errBox = reactive({ list: [], count: 0, seen: 0 });
 let installed$1 = false;
 const MAX = 30;
@@ -33692,7 +33702,7 @@ const RAPID_SELECTOR = ".round, .tabs button, .pay-methods button, [data-rapid]"
 const _sfc_main = {
   __name: "App",
   setup(__props) {
-    const DevConsole = defineAsyncComponent(() => __vitePreload(() => import("./DevConsole-DwJ80HpF.js"), true ? __vite__mapDeps([0,1,2,3,4,5,6,7]) : void 0, import.meta.url));
+    const DevConsole = defineAsyncComponent(() => __vitePreload(() => import("./DevConsole-BhuDE-01.js"), true ? __vite__mapDeps([0,1,2,3,4,5,6,7]) : void 0, import.meta.url));
     watch(devMode, (on) => {
       if (on) __vitePreload(() => Promise.resolve().then(() => devmode), true ? void 0 : void 0, import.meta.url).then((m) => m.installDevTools()).catch(() => {
       });
