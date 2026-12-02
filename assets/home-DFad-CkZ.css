@@ -927,30 +927,36 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .gm-done > span { font-size: 11px; color: var(--muted); }
 
 /* ---------- 注意事项 ---------- */
+.notes .section-kicker { color: #b44f28; }
+.notes .section-kicker::before { background: #d96a3f; }
+/* 【重点突出】最关键三句做成警示横幅：实底暖橙 + 左侧粗条，一眼先看到它 */
 .notes-lead {
   display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px;
-  margin-top: 30px; padding: 14px 16px;
-  border: 1px dashed rgba(11, 45, 39, .18);
+  margin-top: 30px; padding: 16px 18px;
+  border: 1px solid rgba(217, 106, 63, .38);
+  border-left: 5px solid #d96a3f;
   border-radius: 16px;
-  background: rgba(244, 239, 227, .55);
+  background: linear-gradient(120deg, rgba(255, 240, 231, .95), rgba(255, 247, 242, .8));
+  box-shadow: 0 10px 26px rgba(217, 106, 63, .12);
 }
 .nl-key {
-  font-size: 11px; font-weight: 900; letter-spacing: .1em;
-  color: var(--jade-deep); text-transform: none;
+  display: inline-flex; align-items: center; gap: 6px;
+  font-size: 12.5px; font-weight: 900; letter-spacing: .08em;
+  color: #b44f28; text-transform: none;
 }
 .nl-pill {
   position: relative;
-  padding: 5px 11px 5px 22px;
+  padding: 6px 12px 6px 23px;
   border-radius: 999px;
   background: #fff;
-  border: 1px solid var(--line);
-  font-size: 11.5px; font-weight: 700; color: var(--ink);
+  border: 1px solid rgba(217, 106, 63, .34);
+  font-size: 12px; font-weight: 800; color: #8a3d1f;
 }
 .nl-pill::before {
   content: '';
   position: absolute; left: 9px; top: 50%; transform: translateY(-50%);
-  width: 5px; height: 5px; border-radius: 50%;
-  background: var(--jade);
+  width: 6px; height: 6px; border-radius: 50%;
+  background: #d96a3f;
 }
 .notes-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 20px; }
 .note-card {
@@ -970,10 +976,12 @@ button, a { -webkit-tap-highlight-color: transparent; }
 }
 .note-card:hover { transform: translateY(-2px); box-shadow: 0 16px 34px rgba(11, 45, 39, .09); }
 .note-card.danger {
-  border-color: rgba(212, 108, 74, .28);
-  background: linear-gradient(180deg, rgba(255, 247, 242, .95), rgba(255, 253, 247, .92));
+  border-color: rgba(212, 108, 74, .45);
+  background: linear-gradient(180deg, rgba(255, 244, 237, .98), rgba(255, 253, 247, .94));
+  box-shadow: 0 12px 30px rgba(217, 106, 63, .12);
 }
-.note-card.danger::before { background: #d96a3f; }
+.note-card.danger::before { background: #d96a3f; width: 4px; }
+.note-card.danger h3 { color: #a03d1c; }
 .nc-head { display: flex; align-items: center; gap: 8px; }
 .nc-badge {
   display: inline-grid; place-items: center;

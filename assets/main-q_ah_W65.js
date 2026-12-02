@@ -1,8 +1,8 @@
-const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./DevConsole-DDcdJHVD.js","./bulkImages-6g6DcmAQ.js","./runtime-dom.esm-bundler-nCZpA0I4.js","./bulkImages-DVHYpXPF.css","./index-DKdvLXV1.js","./schema-bTvutXbW.js","./voice-pack-CvA7uJsy.js","./DevConsole-DsyqOPFb.css"])))=>i.map(i=>d[i]);
-import { r as ref, D as inject, E as provide, G as defineComponent, b as openBlock, c as createElementBlock, n as normalizeStyle, h as normalizeClass, w as watch, C as nextTick, y as createBlock, H as resolveDynamicComponent, I as withCtx, d as createBaseVNode, q as createVNode, T as Transition, t as toDisplayString, i as createCommentVNode, J as renderSlot, K as getCurrentInstance, L as onUpdated, l as computed, M as resolveComponent, F as Fragment, N as Teleport, O as createSlots, P as normalizeProps, Q as guardReactiveProps, e as renderList, f as createTextVNode, R as resolveDirective, s as withDirectives, S as mergeProps, U as reactive, p as onBeforeUnmount, V as TransitionGroup, u as unref, g as withModifiers, o as onMounted, k as withKeys, x as vModelText, j as createStaticVNode, A as vModelCheckbox, W as defineAsyncComponent, m as createApp } from "./runtime-dom.esm-bundler-nCZpA0I4.js";
-import { o as assert$1, q as hasOwn, v as keyInProvides, w as createNamespace, x as stdin_default$l, y as supportTouch, z as getRect, A as getStyle$1, C as isFunction, D as inMobile, E as camelize, F as withInstall, G as withPropsDefaultsSetter, H as isNumeric, J as inBrowser, K as isString, L as toNumber, M as isNumber, N as getScrollTop, O as getScrollLeft, P as kebabCase, Q as isObject, R as isWindow, T as defineListenerProp, U as useParent, V as useChildren, W as usePopup, X as onWindowResize, Y as useResizeObserver, Z as onSmartMounted, $ as call$1, a0 as isEmpty, a1 as doubleRaf, a2 as raf, a3 as pickProps, a4 as useClientId, a5 as useValidation, a6 as preventDefault, a7 as formatElevation, a8 as normalizeToArray, a9 as props$9, s as stdin_default$m, aa as useVModel, ab as mountInstance, ac as useEventListener, _ as _export_sfc, B as BrandMark, ad as downloadText, r as readTableFile, ae as findHeader, l as buildRows, af as downloadBytes, u as uploadToImgHost, ag as dataUrlToBlob, a as _sfc_main$t, b as ImageCropSheet, I as IMP_COLS, d as detectMap, j as deleteBulkImages, c as buildImportTemplateXlsx, e as IMPORT_TEMPLATE_XLSX_NAME, t as templateCSV, ah as productsToTable, S as STYLE, f as buildXlsx, i as isBulkImageRef, h as getBulkImage, ai as toCSV, aj as splitCatPath, ak as compressImageFile, al as brandMarkRaw } from "./bulkImages-6g6DcmAQ.js";
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./DevConsole-DP1JQOGH.js","./bulkImages-BLo3a_95.js","./runtime-dom.esm-bundler-BBLmUcZ2.js","./bulkImages-DVHYpXPF.css","./index-DKdvLXV1.js","./schema-PlTsvhTL.js","./voice-pack-CvA7uJsy.js","./DevConsole-DsyqOPFb.css"])))=>i.map(i=>d[i]);
+import { r as ref, E as inject, G as provide, H as defineComponent, b as openBlock, c as createElementBlock, n as normalizeStyle, h as normalizeClass, w as watch, D as nextTick, z as createBlock, I as resolveDynamicComponent, J as withCtx, d as createBaseVNode, l as createVNode, T as Transition, t as toDisplayString, i as createCommentVNode, K as renderSlot, L as getCurrentInstance, M as onUpdated, m as computed, p as resolveComponent, F as Fragment, N as Teleport, O as createSlots, P as normalizeProps, Q as guardReactiveProps, e as renderList, f as createTextVNode, R as resolveDirective, v as withDirectives, S as mergeProps, U as reactive, s as onBeforeUnmount, V as TransitionGroup, u as unref, g as withModifiers, o as onMounted, k as withKeys, y as vModelText, j as createStaticVNode, B as vModelCheckbox, W as defineAsyncComponent, q as createApp } from "./runtime-dom.esm-bundler-BBLmUcZ2.js";
+import { o as assert$1, q as hasOwn, v as keyInProvides, w as createNamespace, x as stdin_default$l, y as supportTouch, z as getRect, A as getStyle$1, C as isFunction, D as inMobile, E as camelize, F as withInstall, G as withPropsDefaultsSetter, H as isNumeric, J as inBrowser, K as isString, L as toNumber, M as isNumber, N as getScrollTop, O as getScrollLeft, P as kebabCase, Q as isObject, R as isWindow, T as defineListenerProp, U as useParent, V as useChildren, W as usePopup, X as onWindowResize, Y as useResizeObserver, Z as onSmartMounted, $ as call$1, a0 as isEmpty, a1 as doubleRaf, a2 as raf, a3 as pickProps, a4 as useClientId, a5 as useValidation, a6 as preventDefault, a7 as formatElevation, a8 as normalizeToArray, a9 as props$9, s as stdin_default$m, aa as useVModel, ab as mountInstance, ac as useEventListener, _ as _export_sfc, B as BrandMark, ad as downloadText, r as readTableFile, ae as findHeader, l as buildRows, af as downloadBytes, u as uploadToImgHost, ag as dataUrlToBlob, a as _sfc_main$t, b as ImageCropSheet, I as IMP_COLS, d as detectMap, j as deleteBulkImages, c as buildImportTemplateXlsx, e as IMPORT_TEMPLATE_XLSX_NAME, t as templateCSV, ah as productsToTable, S as STYLE, f as buildXlsx, i as isBulkImageRef, h as getBulkImage, ai as toCSV, aj as splitCatPath, ak as compressImageFile, al as brandMarkRaw } from "./bulkImages-BLo3a_95.js";
 import { e as createIndexedDBAdapter, c as storage, h as currentDbName, f as findProfileWithAgentStore, g as getOrCreateProfile, s as switchProfile, i as initStorage, j as storageErrors, k as dbBreakdown, l as baseDbName, m as setDbOverride, n as dropOtherDbs, o as storageUsage } from "./index-DKdvLXV1.js";
-import { n as newStoreId, C as COLLECTIONS, R as ROLE, d as defaultMeta, a as defaultSettings, b as newId, D as DB_NAME, U as UNITS, F as FONT_STEPS, T as THEME_COLORS } from "./schema-bTvutXbW.js";
+import { n as newStoreId, C as COLLECTIONS, R as ROLE, d as defaultMeta, a as defaultSettings, b as newId, D as DB_NAME, U as UNITS, F as FONT_STEPS, T as THEME_COLORS } from "./schema-PlTsvhTL.js";
 import { t as textToTokens, j as prepareFromCache, a as playTokens, m as moneyToTokens, n as numberToTokens, l as loadManifest, k as cachedKeySet, d as cachedSummary, i as isReady, p as preparePack, b as paidSentence, c as clearCache } from "./voice-pack-CvA7uJsy.js";
 function assert(condition, source, message) {
   return assert$1(condition, `Varlet [${source}]: ${message}`);
@@ -6101,7 +6101,7 @@ async function codecSelfTest() {
     bytes: text.length
   };
 }
-const HANDSHAKE_MS = 8e3;
+const HANDSHAKE_MS = 15e3;
 const MAX_BOOT_FAILS = 3;
 const BROKEN_COOLDOWN_MS = 60 * 1e3;
 const PING_MS = 6e3;
@@ -6146,7 +6146,7 @@ function boot$1() {
   try {
     w = new Worker(new URL(
       /* @vite-ignore */
-      "" + new URL("auto-sync.worker-Dy1dwbcs.js", import.meta.url).href,
+      "" + new URL("auto-sync.worker-C5dpvaMk.js", import.meta.url).href,
       import.meta.url
     ), { type: "module" });
   } catch (e) {
@@ -6198,7 +6198,10 @@ function boot$1() {
       pending.delete(m.id);
       clearTimeout(p.timer);
       if (m.error) p.reject(new Error(m.error));
-      else p.resolve(m.result);
+      else {
+        bootFails = 0;
+        p.resolve(m.result);
+      }
     };
     try {
       w.addEventListener("message", onMsg);
@@ -6241,17 +6244,10 @@ function call(op, payload) {
     if (!w) return null;
     const id = ++seq$1;
     return new Promise((resolve, reject) => {
-      const timer2 = setTimeout(async () => {
+      const timer2 = setTimeout(() => {
         pending.delete(id);
         lastError = "任务超时（" + op + "）";
-        const alive = await probeAlive(w);
-        if (!alive) drop("任务超时且线程无响应（" + op + "）");
-        else {
-          try {
-            console.warn("[同步Worker] " + lastError + "，线程仍活着，仅本次退回主线程");
-          } catch (e) {
-          }
-        }
+        drop("任务超时，重建线程（" + op + "）");
         reject(new Error("同步 Worker 超时"));
       }, jobTimeout(op, payload));
       pending.set(id, { resolve, reject, timer: timer2 });
@@ -8012,12 +8008,13 @@ async function speak(text, force, presetTokens) {
       console.warn("[voice] 拼接播报失败，改用系统语音", e && e.message);
     }
   }
-  speakBySystem(text);
+  speakBySystem(text, state.settings.voiceMode === "pack");
 }
-function speakBySystem(text) {
+function speakBySystem(text, silent) {
   try {
     if (!("speechSynthesis" in window)) {
-      tip("这台设备不支持语音播报");
+      if (silent) console.warn("[voice] 设备无系统语音，拼接包未就绪，静默跳过");
+      else tip("这台设备不支持语音播报");
       return;
     }
     window.speechSynthesis.cancel();
@@ -14198,6 +14195,16 @@ const _sfc_main$j = {
       const tail2 = goodsSpeech(cart.value);
       speak(base.text + tail2.text, true, [...base.tokens, ...tail2.tokens]);
     }
+    function speakAtCheckout() {
+      if (!state.settings.voice) return;
+      if ((state.settings.voiceWhen || "paid") !== "checkout") return;
+      const base = payMethod.value === "cash" ? cashSpeech(payable.value, received.value) : paymentSpeech(payable.value);
+      const tail2 = goodsSpeech(cart.value);
+      speak(base.text + tail2.text, false, [...base.tokens, ...tail2.tokens]);
+    }
+    watch(step, (v) => {
+      if (v === "pay") speakAtCheckout();
+    });
     async function settle() {
       if (paying.value || paid.value) return;
       paying.value = true;
@@ -14228,7 +14235,9 @@ const _sfc_main$j = {
       if (!res) return false;
       const tail2 = goodsSpeech(cart.value);
       const base = payMethod.value === "cash" ? cashSpeech(res.total, res.cashTendered || res.total) : paymentSpeech(res.received);
-      speak(base.text + tail2.text, false, [...base.tokens, ...tail2.tokens]);
+      if ((state.settings.voiceWhen || "paid") !== "checkout") {
+        speak(base.text + tail2.text, false, [...base.tokens, ...tail2.tokens]);
+      }
       if (res.shortages.length) {
         tip("含欠货：" + res.shortages.map((s) => s.name + " 缺 " + fmtQty(s.need - s.have, "")).join("，"));
       } else {
@@ -14289,7 +14298,7 @@ const _sfc_main$j = {
                   }),
                   _cache[20] || (_cache[20] = createBaseVNode("span", { class: "sa-tip" }, "扫码", -1))
                 ])) : createCommentVNode("", true),
-                step.value === "pay" ? (openBlock(), createElementBlock("button", {
+                step.value === "pay" && unref(state).settings.voice ? (openBlock(), createElementBlock("button", {
                   key: 1,
                   class: "icon-btn",
                   "aria-label": "语音播报",
@@ -14847,7 +14856,7 @@ const _sfc_main$j = {
     };
   }
 };
-const SellSheet = /* @__PURE__ */ _export_sfc(_sfc_main$j, [["__scopeId", "data-v-64a3adcc"]]);
+const SellSheet = /* @__PURE__ */ _export_sfc(_sfc_main$j, [["__scopeId", "data-v-866577a3"]]);
 const _hoisted_1$i = {
   key: 0,
   class: "sheet"
@@ -26441,7 +26450,7 @@ const _sfc_main$4 = {
               _cache[8] || (_cache[8] = createBaseVNode("p", {
                 class: "hint",
                 style: { "margin": "14px 0 calc(18px + env(safe-area-inset-bottom))", "line-height": "1.9" }
-              }, " 说明随功能更新（当前 v3.18.2）；入口在「我的 → 功能使用说明」。遇到没写到的情况，先把当前页截图记下来再看日志。 ", -1))
+              }, " 说明随功能更新（当前 v3.18.3）；入口在「我的 → 功能使用说明」。遇到没写到的情况，先把当前页截图记下来再看日志。 ", -1))
             ])
           ])
         ]),
@@ -26450,7 +26459,7 @@ const _sfc_main$4 = {
     };
   }
 };
-const HelpSheet = /* @__PURE__ */ _export_sfc(_sfc_main$4, [["__scopeId", "data-v-ebbfd71d"]]);
+const HelpSheet = /* @__PURE__ */ _export_sfc(_sfc_main$4, [["__scopeId", "data-v-990460af"]]);
 const _hoisted_1$3 = { class: "sheet login-sheet" };
 const _hoisted_2$3 = { class: "auth-head" };
 const _hoisted_3$3 = { class: "auth-brand" };
@@ -27792,325 +27801,327 @@ const _hoisted_183 = {
 const _hoisted_184 = { class: "vp-row" };
 const _hoisted_185 = { class: "vp-seg" };
 const _hoisted_186 = { class: "vp-row" };
-const _hoisted_187 = { class: "vp-row" };
+const _hoisted_187 = { class: "vp-seg" };
 const _hoisted_188 = { class: "vp-row" };
-const _hoisted_189 = { class: "vp-demo" };
-const _hoisted_190 = {
+const _hoisted_189 = { class: "vp-row" };
+const _hoisted_190 = { class: "vp-row" };
+const _hoisted_191 = { class: "vp-demo" };
+const _hoisted_192 = {
   key: 0,
   class: "vp-empty"
 };
-const _hoisted_191 = { class: "vp-row" };
-const _hoisted_192 = { class: "vp-seg" };
-const _hoisted_193 = ["onClick"];
-const _hoisted_194 = ["onClick"];
-const _hoisted_195 = { class: "vpv-top" };
-const _hoisted_196 = {
+const _hoisted_193 = { class: "vp-row" };
+const _hoisted_194 = { class: "vp-seg" };
+const _hoisted_195 = ["onClick"];
+const _hoisted_196 = ["onClick"];
+const _hoisted_197 = { class: "vpv-top" };
+const _hoisted_198 = {
   key: 0,
   class: "vpv-state"
 };
-const _hoisted_197 = {
+const _hoisted_199 = {
   key: 1,
   class: "vpv-state ok"
 };
-const _hoisted_198 = {
+const _hoisted_200 = {
   key: 2,
   class: "vpv-state ok"
 };
-const _hoisted_199 = {
+const _hoisted_201 = {
   key: 3,
   class: "vpv-state"
 };
-const _hoisted_200 = { class: "vpv-ops" };
-const _hoisted_201 = ["disabled", "onClick"];
-const _hoisted_202 = ["disabled", "onClick"];
-const _hoisted_203 = {
+const _hoisted_202 = { class: "vpv-ops" };
+const _hoisted_203 = ["disabled", "onClick"];
+const _hoisted_204 = ["disabled", "onClick"];
+const _hoisted_205 = {
   key: 1,
   class: "vpv-miss"
 };
-const _hoisted_204 = {
+const _hoisted_206 = {
   key: 0,
   class: "vpv-bar"
 };
-const _hoisted_205 = { class: "vp-row" };
-const _hoisted_206 = { class: "vp-seg" };
-const _hoisted_207 = ["onClick"];
-const _hoisted_208 = { class: "vp-foot" };
-const _hoisted_209 = { class: "cash-block" };
-const _hoisted_210 = { class: "cb-head" };
-const _hoisted_211 = { class: "cb-ico" };
-const _hoisted_212 = { class: "layout-pick" };
-const _hoisted_213 = ["data-on"];
-const _hoisted_214 = { class: "lp-check" };
+const _hoisted_207 = { class: "vp-row" };
+const _hoisted_208 = { class: "vp-seg" };
+const _hoisted_209 = ["onClick"];
+const _hoisted_210 = { class: "vp-foot" };
+const _hoisted_211 = { class: "cash-block" };
+const _hoisted_212 = { class: "cb-head" };
+const _hoisted_213 = { class: "cb-ico" };
+const _hoisted_214 = { class: "layout-pick" };
 const _hoisted_215 = ["data-on"];
 const _hoisted_216 = { class: "lp-check" };
-const _hoisted_217 = { class: "cash-block" };
-const _hoisted_218 = { class: "cb-head" };
-const _hoisted_219 = { class: "cb-ico" };
-const _hoisted_220 = { class: "discount-readout" };
-const _hoisted_221 = { class: "dr-num" };
-const _hoisted_222 = { class: "dr-txt" };
-const _hoisted_223 = { class: "discount-scale" };
-const _hoisted_224 = { class: "ds-track" };
-const _hoisted_225 = { class: "ds-steps" };
-const _hoisted_226 = ["disabled", "data-on", "onClick"];
-const _hoisted_227 = { class: "cb-note" };
-const _hoisted_228 = { class: "cash-block" };
-const _hoisted_229 = { class: "cb-head" };
-const _hoisted_230 = { class: "cb-ico" };
-const _hoisted_231 = {
+const _hoisted_217 = ["data-on"];
+const _hoisted_218 = { class: "lp-check" };
+const _hoisted_219 = { class: "cash-block" };
+const _hoisted_220 = { class: "cb-head" };
+const _hoisted_221 = { class: "cb-ico" };
+const _hoisted_222 = { class: "discount-readout" };
+const _hoisted_223 = { class: "dr-num" };
+const _hoisted_224 = { class: "dr-txt" };
+const _hoisted_225 = { class: "discount-scale" };
+const _hoisted_226 = { class: "ds-track" };
+const _hoisted_227 = { class: "ds-steps" };
+const _hoisted_228 = ["disabled", "data-on", "onClick"];
+const _hoisted_229 = { class: "cb-note" };
+const _hoisted_230 = { class: "cash-block" };
+const _hoisted_231 = { class: "cb-head" };
+const _hoisted_232 = { class: "cb-ico" };
+const _hoisted_233 = {
   class: "cash-switch-list",
   style: { "margin-top": "8px" }
 };
-const _hoisted_232 = { class: "cash-switch" };
-const _hoisted_233 = { class: "cs-ico" };
 const _hoisted_234 = { class: "cash-switch" };
 const _hoisted_235 = { class: "cs-ico" };
-const _hoisted_236 = { class: "qr-entry-ico" };
-const _hoisted_237 = { class: "qr-entry-right" };
-const _hoisted_238 = { class: "qr-thumbs" };
-const _hoisted_239 = ["src"];
-const _hoisted_240 = {
+const _hoisted_236 = { class: "cash-switch" };
+const _hoisted_237 = { class: "cs-ico" };
+const _hoisted_238 = { class: "qr-entry-ico" };
+const _hoisted_239 = { class: "qr-entry-right" };
+const _hoisted_240 = { class: "qr-thumbs" };
+const _hoisted_241 = ["src"];
+const _hoisted_242 = {
   key: 1,
   class: "qr-thumb-empty"
 };
-const _hoisted_241 = ["src"];
-const _hoisted_242 = {
+const _hoisted_243 = ["src"];
+const _hoisted_244 = {
   key: 3,
   class: "qr-thumb-empty"
 };
-const _hoisted_243 = { class: "qr-go" };
-const _hoisted_244 = { class: "fh-l" };
-const _hoisted_245 = { class: "fh-r" };
-const _hoisted_246 = {
+const _hoisted_245 = { class: "qr-go" };
+const _hoisted_246 = { class: "fh-l" };
+const _hoisted_247 = { class: "fh-r" };
+const _hoisted_248 = {
   key: 0,
   class: "fold-body"
 };
-const _hoisted_247 = { class: "exp-main" };
-const _hoisted_248 = { class: "hint" };
-const _hoisted_249 = { class: "exp-right" };
-const _hoisted_250 = { class: "tnum" };
-const _hoisted_251 = { class: "exp-btns" };
-const _hoisted_252 = ["onClick"];
-const _hoisted_253 = ["onClick"];
-const _hoisted_254 = {
+const _hoisted_249 = { class: "exp-main" };
+const _hoisted_250 = { class: "hint" };
+const _hoisted_251 = { class: "exp-right" };
+const _hoisted_252 = { class: "tnum" };
+const _hoisted_253 = { class: "exp-btns" };
+const _hoisted_254 = ["onClick"];
+const _hoisted_255 = ["onClick"];
+const _hoisted_256 = {
   key: 0,
   class: "empty"
 };
-const _hoisted_255 = { class: "fh-l" };
-const _hoisted_256 = { class: "fh-r" };
-const _hoisted_257 = {
+const _hoisted_257 = { class: "fh-l" };
+const _hoisted_258 = { class: "fh-r" };
+const _hoisted_259 = {
   key: 0,
   class: "fold-body"
 };
-const _hoisted_258 = { class: "rep-top" };
-const _hoisted_259 = { class: "rep-ico" };
-const _hoisted_260 = { class: "rep-txt" };
-const _hoisted_261 = { class: "fh-l" };
-const _hoisted_262 = { class: "fh-r" };
-const _hoisted_263 = {
+const _hoisted_260 = { class: "rep-top" };
+const _hoisted_261 = { class: "rep-ico" };
+const _hoisted_262 = { class: "rep-txt" };
+const _hoisted_263 = { class: "fh-l" };
+const _hoisted_264 = { class: "fh-r" };
+const _hoisted_265 = {
   key: 0,
   class: "fold-body"
 };
-const _hoisted_264 = { class: "mem-top" };
-const _hoisted_265 = { class: "mem-badge" };
-const _hoisted_266 = { class: "mem-mail" };
-const _hoisted_267 = { class: "mem-perks" };
-const _hoisted_268 = { class: "mem-ladder" };
-const _hoisted_269 = { class: "fh-l" };
-const _hoisted_270 = { class: "fh-r" };
-const _hoisted_271 = {
+const _hoisted_266 = { class: "mem-top" };
+const _hoisted_267 = { class: "mem-badge" };
+const _hoisted_268 = { class: "mem-mail" };
+const _hoisted_269 = { class: "mem-perks" };
+const _hoisted_270 = { class: "mem-ladder" };
+const _hoisted_271 = { class: "fh-l" };
+const _hoisted_272 = { class: "fh-r" };
+const _hoisted_273 = {
   key: 0,
   class: "fold-body"
 };
-const _hoisted_272 = { class: "chips" };
-const _hoisted_273 = ["data-on", "onClick"];
-const _hoisted_274 = {
+const _hoisted_274 = { class: "chips" };
+const _hoisted_275 = ["data-on", "onClick"];
+const _hoisted_276 = {
   class: "kv-row",
   style: { "margin-top": "8px" }
 };
-const _hoisted_275 = { class: "chips" };
-const _hoisted_276 = ["data-on", "onClick"];
-const _hoisted_277 = { class: "fh-l" };
-const _hoisted_278 = { class: "fh-r" };
-const _hoisted_279 = {
+const _hoisted_277 = { class: "chips" };
+const _hoisted_278 = ["data-on", "onClick"];
+const _hoisted_279 = { class: "fh-l" };
+const _hoisted_280 = { class: "fh-r" };
+const _hoisted_281 = {
   key: 0,
   class: "fold-body"
 };
-const _hoisted_280 = { class: "kv-row" };
-const _hoisted_281 = { class: "kv-row" };
-const _hoisted_282 = {
-  class: "hint",
-  style: { "margin-left": "4px" }
-};
+const _hoisted_282 = { class: "kv-row" };
 const _hoisted_283 = { class: "kv-row" };
 const _hoisted_284 = {
   class: "hint",
   style: { "margin-left": "4px" }
 };
 const _hoisted_285 = { class: "kv-row" };
-const _hoisted_286 = { class: "mono" };
-const _hoisted_287 = {
+const _hoisted_286 = {
+  class: "hint",
+  style: { "margin-left": "4px" }
+};
+const _hoisted_287 = { class: "kv-row" };
+const _hoisted_288 = { class: "mono" };
+const _hoisted_289 = {
   class: "kv-row",
   style: { "border-bottom": "0" }
 };
-const _hoisted_288 = {
+const _hoisted_290 = {
   key: 0,
   class: "hint",
   style: { "color": "var(--clay)", "margin-top": "6px" }
 };
-const _hoisted_289 = {
+const _hoisted_291 = {
   class: "chips",
   style: { "margin-top": "10px" }
 };
-const _hoisted_290 = { class: "hc-top" };
-const _hoisted_291 = { class: "hc-ico" };
-const _hoisted_292 = { class: "hc-txt" };
-const _hoisted_293 = { class: "hc-state" };
-const _hoisted_294 = { key: 0 };
-const _hoisted_295 = { class: "hc-note" };
-const _hoisted_296 = { class: "chips" };
-const _hoisted_297 = ["onClick"];
-const _hoisted_298 = { class: "lt" };
-const _hoisted_299 = { class: "lb" };
-const _hoisted_300 = { class: "lx" };
-const _hoisted_301 = { class: "lwho" };
-const _hoisted_302 = {
+const _hoisted_292 = { class: "hc-top" };
+const _hoisted_293 = { class: "hc-ico" };
+const _hoisted_294 = { class: "hc-txt" };
+const _hoisted_295 = { class: "hc-state" };
+const _hoisted_296 = { key: 0 };
+const _hoisted_297 = { class: "hc-note" };
+const _hoisted_298 = { class: "chips" };
+const _hoisted_299 = ["onClick"];
+const _hoisted_300 = { class: "lt" };
+const _hoisted_301 = { class: "lb" };
+const _hoisted_302 = { class: "lx" };
+const _hoisted_303 = { class: "lwho" };
+const _hoisted_304 = {
   key: 1,
   class: "hint",
   style: { "padding": "10px 0" }
 };
-const _hoisted_303 = {
+const _hoisted_305 = {
   class: "card",
   style: { "margin-top": "0", "padding": "2px 12px" }
 };
-const _hoisted_304 = { class: "fh-l" };
-const _hoisted_305 = { class: "fh-r" };
-const _hoisted_306 = ["href"];
-const _hoisted_307 = { class: "fh-l" };
-const _hoisted_308 = { class: "fh-r" };
-const _hoisted_309 = {
+const _hoisted_306 = { class: "fh-l" };
+const _hoisted_307 = { class: "fh-r" };
+const _hoisted_308 = ["href"];
+const _hoisted_309 = { class: "fh-l" };
+const _hoisted_310 = { class: "fh-r" };
+const _hoisted_311 = {
   class: "card",
   style: { "margin-top": "10px", "padding": "2px 12px" }
 };
-const _hoisted_310 = { class: "fh-l" };
-const _hoisted_311 = { class: "fh-r" };
 const _hoisted_312 = { class: "fh-l" };
 const _hoisted_313 = { class: "fh-r" };
-const _hoisted_314 = {
+const _hoisted_314 = { class: "fh-l" };
+const _hoisted_315 = { class: "fh-r" };
+const _hoisted_316 = {
   class: "menu-row",
   style: { "width": "100%", "border-top": "1px solid #E4E8E2" },
   href: "mailto:fivecc@qq.com?subject=83%E6%91%8A%E7%9B%88%E5%8A%A9%E6%89%8B%E4%BD%BF%E7%94%A8%E5%8F%8D%E9%A6%88"
 };
-const _hoisted_315 = { class: "fh-l" };
-const _hoisted_316 = { class: "fh-r" };
-const _hoisted_317 = { class: "brand-strip brand-footer" };
-const _hoisted_318 = { class: "brand-site mono" };
-const _hoisted_319 = { class: "sheet" };
-const _hoisted_320 = { class: "sheet-head" };
-const _hoisted_321 = { class: "hint" };
-const _hoisted_322 = { class: "sheet-body" };
-const _hoisted_323 = ["onClick"];
-const _hoisted_324 = { class: "lt" };
-const _hoisted_325 = { class: "lb" };
-const _hoisted_326 = { class: "lx" };
-const _hoisted_327 = { class: "lwho" };
-const _hoisted_328 = {
+const _hoisted_317 = { class: "fh-l" };
+const _hoisted_318 = { class: "fh-r" };
+const _hoisted_319 = { class: "brand-strip brand-footer" };
+const _hoisted_320 = { class: "brand-site mono" };
+const _hoisted_321 = { class: "sheet" };
+const _hoisted_322 = { class: "sheet-head" };
+const _hoisted_323 = { class: "hint" };
+const _hoisted_324 = { class: "sheet-body" };
+const _hoisted_325 = ["onClick"];
+const _hoisted_326 = { class: "lt" };
+const _hoisted_327 = { class: "lb" };
+const _hoisted_328 = { class: "lx" };
+const _hoisted_329 = { class: "lwho" };
+const _hoisted_330 = {
   key: 0,
   class: "empty"
 };
-const _hoisted_329 = { class: "lm-main" };
-const _hoisted_330 = { class: "sheet support-sheet" };
-const _hoisted_331 = { class: "sheet-head" };
-const _hoisted_332 = { class: "hint" };
-const _hoisted_333 = { class: "sheet-body" };
-const _hoisted_334 = { class: "sup-qr big" };
-const _hoisted_335 = { class: "qr-frame community" };
-const _hoisted_336 = { class: "sup-qrs" };
-const _hoisted_337 = { class: "qr-frame" };
-const _hoisted_338 = { class: "qr-frame" };
-const _hoisted_339 = { class: "sheet avatar-sheet" };
-const _hoisted_340 = { class: "sheet-head" };
-const _hoisted_341 = { class: "sheet-body" };
-const _hoisted_342 = { class: "avatar-preview" };
-const _hoisted_343 = ["src"];
-const _hoisted_344 = {
+const _hoisted_331 = { class: "lm-main" };
+const _hoisted_332 = { class: "sheet support-sheet" };
+const _hoisted_333 = { class: "sheet-head" };
+const _hoisted_334 = { class: "hint" };
+const _hoisted_335 = { class: "sheet-body" };
+const _hoisted_336 = { class: "sup-qr big" };
+const _hoisted_337 = { class: "qr-frame community" };
+const _hoisted_338 = { class: "sup-qrs" };
+const _hoisted_339 = { class: "qr-frame" };
+const _hoisted_340 = { class: "qr-frame" };
+const _hoisted_341 = { class: "sheet avatar-sheet" };
+const _hoisted_342 = { class: "sheet-head" };
+const _hoisted_343 = { class: "sheet-body" };
+const _hoisted_344 = { class: "avatar-preview" };
+const _hoisted_345 = ["src"];
+const _hoisted_346 = {
   key: 2,
   class: "avatar-up"
 };
-const _hoisted_345 = {
+const _hoisted_347 = {
   class: "q-btn jade",
   style: { "width": "100%", "margin-top": "12px", "cursor": "pointer" }
 };
-const _hoisted_346 = {
+const _hoisted_348 = {
   class: "row-2",
   style: { "display": "grid", "grid-template-columns": "1fr auto", "gap": "8px" }
 };
-const _hoisted_347 = { class: "menu-sheet" };
-const _hoisted_348 = { class: "menu-head" };
-const _hoisted_349 = { class: "hint" };
-const _hoisted_350 = ["onClick"];
-const _hoisted_351 = { class: "menu-txt" };
-const _hoisted_352 = { class: "sheet exp-sheet exp-all-sheet" };
-const _hoisted_353 = { class: "sheet-head" };
-const _hoisted_354 = { class: "hint" };
-const _hoisted_355 = { class: "sheet-body" };
-const _hoisted_356 = { class: "exp-main" };
-const _hoisted_357 = { class: "hint" };
-const _hoisted_358 = { class: "exp-right" };
-const _hoisted_359 = { class: "tnum" };
-const _hoisted_360 = { class: "exp-btns" };
-const _hoisted_361 = ["onClick"];
-const _hoisted_362 = ["onClick"];
-const _hoisted_363 = {
+const _hoisted_349 = { class: "menu-sheet" };
+const _hoisted_350 = { class: "menu-head" };
+const _hoisted_351 = { class: "hint" };
+const _hoisted_352 = ["onClick"];
+const _hoisted_353 = { class: "menu-txt" };
+const _hoisted_354 = { class: "sheet exp-sheet exp-all-sheet" };
+const _hoisted_355 = { class: "sheet-head" };
+const _hoisted_356 = { class: "hint" };
+const _hoisted_357 = { class: "sheet-body" };
+const _hoisted_358 = { class: "exp-main" };
+const _hoisted_359 = { class: "hint" };
+const _hoisted_360 = { class: "exp-right" };
+const _hoisted_361 = { class: "tnum" };
+const _hoisted_362 = { class: "exp-btns" };
+const _hoisted_363 = ["onClick"];
+const _hoisted_364 = ["onClick"];
+const _hoisted_365 = {
   key: 0,
   class: "empty"
 };
-const _hoisted_364 = { class: "sheet-foot" };
-const _hoisted_365 = { class: "sheet exp-sheet" };
-const _hoisted_366 = { class: "sheet-head" };
-const _hoisted_367 = {
+const _hoisted_366 = { class: "sheet-foot" };
+const _hoisted_367 = { class: "sheet exp-sheet" };
+const _hoisted_368 = { class: "sheet-head" };
+const _hoisted_369 = {
   key: 0,
   class: "hint"
 };
-const _hoisted_368 = {
+const _hoisted_370 = {
   key: 1,
   class: "hint"
 };
-const _hoisted_369 = { class: "sheet-body" };
-const _hoisted_370 = { class: "chips wrap" };
-const _hoisted_371 = ["data-on", "onClick"];
-const _hoisted_372 = {
+const _hoisted_371 = { class: "sheet-body" };
+const _hoisted_372 = { class: "chips wrap" };
+const _hoisted_373 = ["data-on", "onClick"];
+const _hoisted_374 = {
   class: "hint",
   style: { "padding": "6px 2px 0" }
 };
-const _hoisted_373 = ["placeholder"];
-const _hoisted_374 = {
+const _hoisted_375 = ["placeholder"];
+const _hoisted_376 = {
   class: "chips wrap",
   style: { "margin-top": "8px" }
 };
-const _hoisted_375 = ["onClick"];
-const _hoisted_376 = { class: "chips wrap" };
-const _hoisted_377 = ["data-on", "onClick"];
-const _hoisted_378 = {
+const _hoisted_377 = ["onClick"];
+const _hoisted_378 = { class: "chips wrap" };
+const _hoisted_379 = ["data-on", "onClick"];
+const _hoisted_380 = {
   class: "chips",
   style: { "margin-top": "8px" }
 };
-const _hoisted_379 = { class: "date-row" };
-const _hoisted_380 = { key: 0 };
-const _hoisted_381 = { class: "exp-hint" };
-const _hoisted_382 = { class: "sheet-foot" };
-const _hoisted_383 = {
+const _hoisted_381 = { class: "date-row" };
+const _hoisted_382 = { key: 0 };
+const _hoisted_383 = { class: "exp-hint" };
+const _hoisted_384 = { class: "sheet-foot" };
+const _hoisted_385 = {
   key: 2,
   class: "busy-mask",
   role: "status",
   "aria-live": "assertive"
 };
-const _hoisted_384 = { class: "busy-card" };
-const _hoisted_385 = { class: "busy-head" };
-const _hoisted_386 = { class: "busy-title" };
-const _hoisted_387 = { class: "busy-text" };
-const _hoisted_388 = { class: "busy-bar" };
-const _hoisted_389 = { class: "busy-hint" };
+const _hoisted_386 = { class: "busy-card" };
+const _hoisted_387 = { class: "busy-head" };
+const _hoisted_388 = { class: "busy-title" };
+const _hoisted_389 = { class: "busy-text" };
+const _hoisted_390 = { class: "busy-bar" };
+const _hoisted_391 = { class: "busy-hint" };
 const COMMUNITY_QR = "https://assets.fivecc.cn/83/community.jpg";
 const REWARD_WECHAT = "https://assets.fivecc.cn/wexincode.png";
 const REWARD_ALIPAY = "https://assets.fivecc.cn/zfbcode.png";
@@ -30652,7 +30663,7 @@ const _sfc_main$1 = {
               createVNode(BrandMark, { size: 26 })
             ]),
             createBaseVNode("div", null, [
-              _cache[73] || (_cache[73] = createBaseVNode("div", { class: "title" }, "我的", -1)),
+              _cache[75] || (_cache[75] = createBaseVNode("div", { class: "title" }, "我的", -1)),
               createBaseVNode("div", _hoisted_5$1, toDisplayString(unref(isAgent) ? "代理 · " + (unref(agentProfile) ? unref(agentProfile).name : "") : "店主") + " · 83摊盈助手", 1)
             ])
           ]),
@@ -30717,7 +30728,7 @@ const _sfc_main$1 = {
                   class: normalizeClass(["pill", unref(isAgent) ? "agent" : "owner"])
                 }, toDisplayString(unref(isAgent) ? "代理身份" : isSharedOwner.value ? "共享店主" : "店主身份"), 3),
                 createBaseVNode("span", _hoisted_14$1, [
-                  _cache[74] || (_cache[74] = createBaseVNode("i", { class: "store-dot" }, null, -1)),
+                  _cache[76] || (_cache[76] = createBaseVNode("i", { class: "store-dot" }, null, -1)),
                   createTextVNode(toDisplayString(tf.value ? "已接云群组" : "数据存本机"), 1)
                 ])
               ])
@@ -30726,15 +30737,15 @@ const _sfc_main$1 = {
           createBaseVNode("div", _hoisted_15$1, [
             createBaseVNode("span", null, [
               createBaseVNode("b", null, toDisplayString(heroStats.value.products), 1),
-              _cache[75] || (_cache[75] = createBaseVNode("small", null, "商品", -1))
+              _cache[77] || (_cache[77] = createBaseVNode("small", null, "商品", -1))
             ]),
             createBaseVNode("span", null, [
               createBaseVNode("b", null, toDisplayString(heroStats.value.orders), 1),
-              _cache[76] || (_cache[76] = createBaseVNode("small", null, "订单", -1))
+              _cache[78] || (_cache[78] = createBaseVNode("small", null, "订单", -1))
             ]),
             createBaseVNode("span", null, [
               createBaseVNode("b", null, toDisplayString(unref(stores).length), 1),
-              _cache[77] || (_cache[77] = createBaseVNode("small", null, "家店", -1))
+              _cache[79] || (_cache[79] = createBaseVNode("small", null, "家店", -1))
             ])
           ]),
           createBaseVNode("div", _hoisted_16$1, [
@@ -30749,11 +30760,11 @@ const _sfc_main$1 = {
                 name: "link",
                 size: 13
               }),
-              _cache[78] || (_cache[78] = createBaseVNode("span", null, "分享给摊友", -1))
+              _cache[80] || (_cache[80] = createBaseVNode("span", null, "分享给摊友", -1))
             ])
           ])
         ]),
-        _cache[228] || (_cache[228] = createBaseVNode("div", { class: "me-zone" }, [
+        _cache[231] || (_cache[231] = createBaseVNode("div", { class: "me-zone" }, [
           createBaseVNode("span", null, "店铺"),
           createBaseVNode("i", null, "认店、对账、拉人一起干")
         ], -1)),
@@ -30769,7 +30780,7 @@ const _sfc_main$1 = {
                 name: "shop",
                 size: 17
               }),
-              _cache[79] || (_cache[79] = createBaseVNode("b", null, "店铺与身份", -1))
+              _cache[81] || (_cache[81] = createBaseVNode("b", null, "店铺与身份", -1))
             ]),
             createBaseVNode("span", _hoisted_19$1, [
               createBaseVNode("span", null, toDisplayString(unref(stores).length) + " 家店 · 本店 " + toDisplayString(unref(identities).length) + " 个身份", 1),
@@ -30781,7 +30792,7 @@ const _sfc_main$1 = {
             ])
           ]),
           sec.value.stores ? (openBlock(), createElementBlock("div", _hoisted_20$1, [
-            _cache[81] || (_cache[81] = createBaseVNode("div", { class: "mini-head" }, "店铺", -1)),
+            _cache[83] || (_cache[83] = createBaseVNode("div", { class: "mini-head" }, "店铺", -1)),
             (openBlock(true), createElementBlock(Fragment, null, renderList(visibleStores.value, (s) => {
               return openBlock(), createElementBlock("button", {
                 key: s.id,
@@ -30839,13 +30850,13 @@ const _sfc_main$1 = {
                 type: "primary",
                 onClick: addStore
               }, {
-                default: withCtx(() => [..._cache[80] || (_cache[80] = [
+                default: withCtx(() => [..._cache[82] || (_cache[82] = [
                   createTextVNode("建店", -1)
                 ])]),
                 _: 1
               })
             ])) : createCommentVNode("", true),
-            _cache[82] || (_cache[82] = createBaseVNode("div", {
+            _cache[84] || (_cache[84] = createBaseVNode("div", {
               class: "mini-head",
               style: { "margin-top": "16px" }
             }, "身份（店主 / 代理，随时切）", -1)),
@@ -30880,7 +30891,7 @@ const _sfc_main$1 = {
                 ])
               ]);
             }), 128)),
-            _cache[83] || (_cache[83] = createBaseVNode("div", {
+            _cache[85] || (_cache[85] = createBaseVNode("div", {
               class: "hint",
               style: { "padding": "8px 0 2px", "line-height": "1.8" }
             }, " 代理身份看不到成本和毛利，商品、分类、库存只能看不能改；切换身份用的是同一份数据，不会重新加载。 ", -1))
@@ -30898,7 +30909,7 @@ const _sfc_main$1 = {
                 name: "sync",
                 size: 17
               }),
-              _cache[84] || (_cache[84] = createBaseVNode("b", null, "数据同步", -1))
+              _cache[86] || (_cache[86] = createBaseVNode("b", null, "数据同步", -1))
             ]),
             createBaseVNode("span", _hoisted_42, [
               createBaseVNode("span", null, [
@@ -30920,12 +30931,12 @@ const _sfc_main$1 = {
               "data-q": unref(netStatus).quality,
               title: unref(netStatus).error || netHint.value
             }, [
-              _cache[86] || (_cache[86] = createBaseVNode("span", {
+              _cache[88] || (_cache[88] = createBaseVNode("span", {
                 class: "net-dot",
                 "aria-hidden": "true"
               }, null, -1)),
               createBaseVNode("span", _hoisted_45, [
-                _cache[85] || (_cache[85] = createBaseVNode("b", null, "网络环境", -1)),
+                _cache[87] || (_cache[87] = createBaseVNode("b", null, "网络环境", -1)),
                 createBaseVNode("small", null, toDisplayString(netLabel.value) + " · " + toDisplayString(netHint.value), 1)
               ]),
               createBaseVNode("button", {
@@ -30937,8 +30948,8 @@ const _sfc_main$1 = {
             ], 8, _hoisted_44),
             createBaseVNode("div", _hoisted_47, [
               createBaseVNode("span", _hoisted_48, [
-                _cache[87] || (_cache[87] = createBaseVNode("b", null, "对账方式", -1)),
-                _cache[88] || (_cache[88] = createBaseVNode("i", null, "可多选", -1)),
+                _cache[89] || (_cache[89] = createBaseVNode("b", null, "对账方式", -1)),
+                _cache[90] || (_cache[90] = createBaseVNode("i", null, "可多选", -1)),
                 createVNode(HelpTip, {
                   title: "对账方式怎么选",
                   tip: "三种方式可以叠加，至少留一种。先按店里的实际情况选，不用全开。",
@@ -30966,8 +30977,8 @@ const _sfc_main$1 = {
                     size: 12
                   })) : createCommentVNode("", true)
                 ]),
-                _cache[89] || (_cache[89] = createBaseVNode("b", null, "自动云对账", -1)),
-                _cache[90] || (_cache[90] = createBaseVNode("em", null, "荐", -1))
+                _cache[91] || (_cache[91] = createBaseVNode("b", null, "自动云对账", -1)),
+                _cache[92] || (_cache[92] = createBaseVNode("em", null, "荐", -1))
               ], 8, _hoisted_50),
               createBaseVNode("button", {
                 class: "sync-mode",
@@ -30982,7 +30993,7 @@ const _sfc_main$1 = {
                     size: 12
                   })) : createCommentVNode("", true)
                 ]),
-                _cache[91] || (_cache[91] = createBaseVNode("b", null, "手动云对账", -1))
+                _cache[93] || (_cache[93] = createBaseVNode("b", null, "手动云对账", -1))
               ], 8, _hoisted_52),
               createBaseVNode("button", {
                 class: "sync-mode",
@@ -30997,13 +31008,13 @@ const _sfc_main$1 = {
                     size: 12
                   })) : createCommentVNode("", true)
                 ]),
-                _cache[92] || (_cache[92] = createBaseVNode("b", null, "文件对账", -1))
+                _cache[94] || (_cache[94] = createBaseVNode("b", null, "文件对账", -1))
               ], 8, _hoisted_54)
             ]),
             !canEditCloudRules.value ? (openBlock(), createElementBlock("div", _hoisted_56, "对账方式以这家店为准，由店主或共享店铺者设置；代理只读。")) : createCommentVNode("", true),
             createBaseVNode("div", _hoisted_57, [
               createBaseVNode("span", _hoisted_58, [
-                _cache[93] || (_cache[93] = createBaseVNode("b", null, "导出方式", -1)),
+                _cache[95] || (_cache[95] = createBaseVNode("b", null, "导出方式", -1)),
                 createVNode(HelpTip, {
                   title: "云导出是什么",
                   tip: "微信里直接点下载经常被拦；云导出先把文件放到临时链接，再用浏览器取回。",
@@ -31023,7 +31034,7 @@ const _sfc_main$1 = {
                   size: 16
                 })
               ]),
-              _cache[94] || (_cache[94] = createBaseVNode("span", { class: "ex-txt" }, [
+              _cache[96] || (_cache[96] = createBaseVNode("span", { class: "ex-txt" }, [
                 createBaseVNode("b", null, "云导出"),
                 createBaseVNode("small", null, "微信里取文件更稳 · 链接存 1 小时")
               ], -1)),
@@ -31043,7 +31054,7 @@ const _sfc_main$1 = {
             cloudOn.value ? (openBlock(), createElementBlock("div", _hoisted_64, [
               createBaseVNode("div", _hoisted_65, [
                 createBaseVNode("span", _hoisted_66, [
-                  _cache[95] || (_cache[95] = createBaseVNode("b", null, "云群组", -1)),
+                  _cache[97] || (_cache[97] = createBaseVNode("b", null, "云群组", -1)),
                   createBaseVNode("i", null, toDisplayString(tempCfg.value.folderExpiryHours) + " 小时有效", 1),
                   createVNode(HelpTip, {
                     title: "云群组怎么用",
@@ -31060,15 +31071,15 @@ const _sfc_main$1 = {
                 ])
               ]),
               unref(devMode) ? (openBlock(), createElementBlock("div", _hoisted_67, [
-                _cache[96] || (_cache[96] = createTextVNode(" 本机记录 ", -1)),
+                _cache[98] || (_cache[98] = createTextVNode(" 本机记录 ", -1)),
                 createBaseVNode("b", null, toDisplayString(reqStats.value.count), 1),
-                _cache[97] || (_cache[97] = createTextVNode(" 次 · 服务端剩余 ", -1)),
+                _cache[99] || (_cache[99] = createTextVNode(" 次 · 服务端剩余 ", -1)),
                 createBaseVNode("b", {
                   style: normalizeStyle({ color: reqStats.value.serverRemaining != null && reqStats.value.serverRemaining <= 40 ? "var(--clay)" : "var(--jade)" })
                 }, toDisplayString(reqStats.value.serverRemaining == null ? "—" : reqStats.value.serverRemaining) + "/" + toDisplayString(reqStats.value.limit), 5),
                 createTextVNode(" · " + toDisplayString(reqResetText.value), 1)
               ])) : createCommentVNode("", true),
-              _cache[108] || (_cache[108] = createBaseVNode("div", { class: "cloud-credit" }, [
+              _cache[110] || (_cache[110] = createBaseVNode("div", { class: "cloud-credit" }, [
                 createTextVNode("云群组功能由 "),
                 createBaseVNode("a", {
                   href: "https://tempfile.org",
@@ -31093,12 +31104,12 @@ const _sfc_main$1 = {
                     disabled: !!tfBusy.value,
                     onClick: tfPasteBind
                   }, toDisplayString(tfBusy.value === "join" ? "正在识别…" : "粘贴，自动接上"), 9, _hoisted_70),
-                  _cache[98] || (_cache[98] = createBaseVNode("span", {
+                  _cache[100] || (_cache[100] = createBaseVNode("span", {
                     class: "hint",
                     style: { "margin-left": "auto", "align-self": "center" }
                   }, "只存本机，别发群里", -1))
                 ]),
-                _cache[99] || (_cache[99] = createBaseVNode("div", {
+                _cache[101] || (_cache[101] = createBaseVNode("div", {
                   class: "hint",
                   style: { "padding": "8px 2px 4px" }
                 }, "识别失败时，手动填这两项：", -1)),
@@ -31141,7 +31152,7 @@ const _sfc_main$1 = {
                 ]),
                 createBaseVNode("div", _hoisted_76, [
                   createBaseVNode("span", _hoisted_77, toDisplayString(tfExpiryText.value), 1),
-                  _cache[100] || (_cache[100] = createTextVNode(" · ", -1)),
+                  _cache[102] || (_cache[102] = createTextVNode(" · ", -1)),
                   createBaseVNode("span", {
                     class: "tnum",
                     style: normalizeStyle({ color: tfExpired(tf.value) ? "var(--clay)" : "var(--mute)" })
@@ -31151,20 +31162,20 @@ const _sfc_main$1 = {
                 createBaseVNode("div", _hoisted_79, toDisplayString(tf.value.folderId), 1),
                 createBaseVNode("div", _hoisted_80, " 本机已接入 · " + toDisplayString(cloudMembersText.value), 1),
                 unref(devMode) ? (openBlock(), createElementBlock("div", _hoisted_81, [
-                  _cache[101] || (_cache[101] = createTextVNode(" 本机成员码：", -1)),
+                  _cache[103] || (_cache[103] = createTextVNode(" 本机成员码：", -1)),
                   createBaseVNode("b", null, toDisplayString(localMemberCode.value), 1),
                   createTextVNode(" · " + toDisplayString(unref(isAgent) ? "代理" : tfIsCoordinator.value ? "创建者" : "成员"), 1),
-                  _cache[102] || (_cache[102] = createBaseVNode("br", null, null, -1)),
+                  _cache[104] || (_cache[104] = createBaseVNode("br", null, null, -1)),
                   createTextVNode(" 创建者：" + toDisplayString(tfIsCoordinator.value ? "本机" : tf.value.groupOwnerCode || unref(OWNER_CODE)), 1),
-                  _cache[103] || (_cache[103] = createBaseVNode("br", null, null, -1)),
+                  _cache[105] || (_cache[105] = createBaseVNode("br", null, null, -1)),
                   createTextVNode(" 本机记录：" + toDisplayString(cloudMembersText.value) + " · " + toDisplayString(cloudCheckedText.value) + " 检查 ", 1),
                   tf.value.cloudFolder && tf.value.cloudFolder.mainCopies ? (openBlock(), createElementBlock("span", _hoisted_82, "· " + toDisplayString(tf.value.cloudFolder.mainCopies) + " 份主文件", 1)) : createCommentVNode("", true),
                   tf.value.lastPullSig ? (openBlock(), createElementBlock("span", _hoisted_83, "· 已对齐")) : createCommentVNode("", true)
                 ])) : createCommentVNode("", true),
                 tfError.value ? (openBlock(), createElementBlock("div", _hoisted_84, [
-                  _cache[104] || (_cache[104] = createBaseVNode("b", null, "云群组暂时不可用", -1)),
+                  _cache[106] || (_cache[106] = createBaseVNode("b", null, "云群组暂时不可用", -1)),
                   createBaseVNode("span", null, toDisplayString(tfError.value), 1),
-                  _cache[105] || (_cache[105] = createBaseVNode("small", null, "本机账本没有受影响；先点「刷新文件」重试，或重新接入云群组。", -1))
+                  _cache[107] || (_cache[107] = createBaseVNode("small", null, "本机账本没有受影响；先点「刷新文件」重试，或重新接入云群组。", -1))
                 ])) : createCommentVNode("", true),
                 createBaseVNode("div", _hoisted_85, [
                   createBaseVNode("button", {
@@ -31230,7 +31241,7 @@ const _sfc_main$1 = {
                     autoOp.value ? (openBlock(), createElementBlock(Fragment, { key: 0 }, [
                       createTextVNode(" · 当前：" + toDisplayString(autoOp.value), 1)
                     ], 64)) : createCommentVNode("", true),
-                    _cache[106] || (_cache[106] = createTextVNode(" · 弹窗可关，任务会继续跑", -1))
+                    _cache[108] || (_cache[108] = createTextVNode(" · 弹窗可关，任务会继续跑", -1))
                   ]),
                   createBaseVNode("button", {
                     class: "chip sm",
@@ -31253,7 +31264,7 @@ const _sfc_main$1 = {
                     disabled: !!tfBusy.value,
                     onClick: toggleLocalAutoPause
                   }, toDisplayString(tf.value && tf.value.autoPaused ? "恢复本机自动对账" : "本机暂停自动对账"), 9, _hoisted_97),
-                  _cache[107] || (_cache[107] = createBaseVNode("span", {
+                  _cache[109] || (_cache[109] = createBaseVNode("span", {
                     class: "hint",
                     style: { "align-self": "center" }
                   }, "只停这台设备，不影响店主/其他成员", -1))
@@ -31321,8 +31332,8 @@ const _sfc_main$1 = {
             ])) : createCommentVNode("", true),
             createBaseVNode("div", _hoisted_110, [
               createBaseVNode("span", _hoisted_111, [
-                _cache[109] || (_cache[109] = createBaseVNode("b", null, "数据交账", -1)),
-                _cache[110] || (_cache[110] = createBaseVNode("i", null, "按场景选", -1)),
+                _cache[111] || (_cache[111] = createBaseVNode("b", null, "数据交账", -1)),
+                _cache[112] || (_cache[112] = createBaseVNode("i", null, "按场景选", -1)),
                 createVNode(HelpTip, {
                   title: "什么时候用文件交账",
                   tip: "店铺包只搬「一家店」，日常还是走上面的云群组。",
@@ -31349,7 +31360,7 @@ const _sfc_main$1 = {
                 ]),
                 createBaseVNode("b", null, [
                   createTextVNode(toDisplayString(exportingKind.value === "store" ? "正在准备导出…" : "导出店铺包") + " ", 1),
-                  _cache[111] || (_cache[111] = createBaseVNode("em", { class: "hc-tag" }, "只这家店", -1))
+                  _cache[113] || (_cache[113] = createBaseVNode("em", { class: "hc-tag" }, "只这家店", -1))
                 ])
               ], 8, _hoisted_113),
               createBaseVNode("label", _hoisted_115, [
@@ -31368,14 +31379,14 @@ const _sfc_main$1 = {
                 ]),
                 createBaseVNode("b", null, [
                   createTextVNode(toDisplayString(importing.value ? "正在导入…" : "导入店铺包") + " ", 1),
-                  _cache[112] || (_cache[112] = createBaseVNode("em", { class: "hc-tag" }, "更新 / 新店", -1))
+                  _cache[114] || (_cache[114] = createBaseVNode("em", { class: "hc-tag" }, "更新 / 新店", -1))
                 ])
               ])
             ]),
             createBaseVNode("div", _hoisted_118, [
               createBaseVNode("span", _hoisted_119, [
-                _cache[113] || (_cache[113] = createBaseVNode("b", null, "同一人 · 另一台设备", -1)),
-                _cache[114] || (_cache[114] = createBaseVNode("i", null, "整机", -1)),
+                _cache[115] || (_cache[115] = createBaseVNode("b", null, "同一人 · 另一台设备", -1)),
+                _cache[116] || (_cache[116] = createBaseVNode("i", null, "整机", -1)),
                 createVNode(HelpTip, {
                   title: "整机同步怎么选",
                   tip: "换手机或手机 ↔ 电脑时，整台设备的店铺和设置一起搬。",
@@ -31396,13 +31407,13 @@ const _sfc_main$1 = {
                     size: 18
                   })
                 ]),
-                _cache[115] || (_cache[115] = createBaseVNode("div", null, [
+                _cache[117] || (_cache[117] = createBaseVNode("div", null, [
                   createBaseVNode("b", null, "云中转同步码")
                 ], -1))
               ]),
               syncCodeInfo.value ? (openBlock(), createElementBlock("div", _hoisted_123, [
                 createBaseVNode("div", _hoisted_124, [
-                  _cache[116] || (_cache[116] = createBaseVNode("span", null, "同步码", -1)),
+                  _cache[118] || (_cache[118] = createBaseVNode("span", null, "同步码", -1)),
                   createBaseVNode("b", _hoisted_125, toDisplayString(syncCodeInfo.value.code), 1)
                 ]),
                 createBaseVNode("button", {
@@ -31445,7 +31456,7 @@ const _sfc_main$1 = {
                   onClick: importFromSyncCode
                 }, "用码同步", 8, _hoisted_132)
               ]),
-              _cache[117] || (_cache[117] = createBaseVNode("div", {
+              _cache[119] || (_cache[119] = createBaseVNode("div", {
                 class: "hint",
                 style: { "line-height": "1.7", "margin-top": "6px" }
               }, " 1 小时内有效 · 用码导入会整机覆盖 ", -1))
@@ -31464,7 +31475,7 @@ const _sfc_main$1 = {
                 ]),
                 createBaseVNode("b", null, [
                   createTextVNode(toDisplayString(exportingKind.value === "sync" ? "正在准备导出…" : "导出全部数据") + " ", 1),
-                  _cache[118] || (_cache[118] = createBaseVNode("em", { class: "hc-tag" }, "整机", -1))
+                  _cache[120] || (_cache[120] = createBaseVNode("em", { class: "hc-tag" }, "整机", -1))
                 ])
               ], 8, _hoisted_134),
               createBaseVNode("label", _hoisted_136, [
@@ -31482,14 +31493,14 @@ const _sfc_main$1 = {
                 ]),
                 createBaseVNode("b", null, [
                   createTextVNode(toDisplayString(syncing.value ? "正在覆盖…" : "导入全部数据") + " ", 1),
-                  _cache[119] || (_cache[119] = createBaseVNode("em", { class: "hc-tag" }, "整机", -1))
+                  _cache[121] || (_cache[121] = createBaseVNode("em", { class: "hc-tag" }, "整机", -1))
                 ])
               ])
             ]),
             createBaseVNode("div", _hoisted_138, [
               createBaseVNode("span", _hoisted_139, [
-                _cache[120] || (_cache[120] = createBaseVNode("b", null, "兜底", -1)),
-                _cache[121] || (_cache[121] = createBaseVNode("i", null, "已下载的文件", -1)),
+                _cache[122] || (_cache[122] = createBaseVNode("b", null, "兜底", -1)),
+                _cache[123] || (_cache[123] = createBaseVNode("i", null, "已下载的文件", -1)),
                 createVNode(HelpTip, {
                   title: "什么时候从这里导入",
                   tip: "浏览器或微信不让直接取回时，先落成文件，再从这里选回来。",
@@ -31515,7 +31526,7 @@ const _sfc_main$1 = {
                     size: 18
                   })
                 ]),
-                _cache[122] || (_cache[122] = createBaseVNode("b", null, "导入下载好的数据文件", -1))
+                _cache[124] || (_cache[124] = createBaseVNode("b", null, "导入下载好的数据文件", -1))
               ])
             ]),
             createBaseVNode("button", {
@@ -31530,7 +31541,7 @@ const _sfc_main$1 = {
                     size: 15
                   })
                 ]),
-                _cache[123] || (_cache[123] = createBaseVNode("span", { class: "dm-txt" }, [
+                _cache[125] || (_cache[125] = createBaseVNode("span", { class: "dm-txt" }, [
                   createBaseVNode("b", null, "本机存储与维护"),
                   createBaseVNode("em", null, "体检 · 压缩 · 重建")
                 ], -1))
@@ -31545,7 +31556,7 @@ const _sfc_main$1 = {
             dataAdv.value ? (openBlock(), createElementBlock("div", _hoisted_146, [
               createBaseVNode("div", _hoisted_147, [
                 createBaseVNode("span", _hoisted_148, [
-                  _cache[124] || (_cache[124] = createBaseVNode("b", null, "存储体检", -1)),
+                  _cache[126] || (_cache[126] = createBaseVNode("b", null, "存储体检", -1)),
                   createVNode(HelpTip, {
                     title: "为什么数据会越占越多",
                     tip: "数据都存在这台设备上，商品图、订单、库存流水会越用越多。这里能看清每类数据各占多少；想立刻把占位收回去，点下面的「重建当前库」，数据不会丢，只是把文件重新整理一遍。",
@@ -31605,7 +31616,7 @@ const _sfc_main$1 = {
                     size: 18
                   })
                 ]),
-                _cache[125] || (_cache[125] = createBaseVNode("span", { class: "txt" }, [
+                _cache[127] || (_cache[127] = createBaseVNode("span", { class: "txt" }, [
                   createBaseVNode("b", null, "压缩数据（图片）"),
                   createBaseVNode("span", null, "商品图超过 60KB 重压到 320px；重复的库存行合并。日志和库存流水属追溯依据，一律不动")
                 ], -1))
@@ -31621,7 +31632,7 @@ const _sfc_main$1 = {
                     size: 18
                   })
                 ]),
-                _cache[126] || (_cache[126] = createBaseVNode("span", { class: "txt" }, [
+                _cache[128] || (_cache[128] = createBaseVNode("span", { class: "txt" }, [
                   createBaseVNode("b", null, "重建当前库（缩回真实体积）"),
                   createBaseVNode("span", null, "搬进新库 + 校验通过才切换 + 旧库自动删除；旧库全程不动，中断也不丢数据")
                 ], -1))
@@ -31639,7 +31650,7 @@ const _sfc_main$1 = {
                 ]),
                 createBaseVNode("span", _hoisted_164, [
                   createBaseVNode("b", _hoisted_165, "清理 " + toDisplayString(staleDbs.value.length) + " 个旧库", 1),
-                  _cache[127] || (_cache[127] = createBaseVNode("span", null, "只删历史配置档留下的库，当前库一律保留", -1))
+                  _cache[129] || (_cache[129] = createBaseVNode("span", null, "只删历史配置档留下的库，当前库一律保留", -1))
                 ])
               ])) : createCommentVNode("", true)
             ])) : createCommentVNode("", true),
@@ -31665,7 +31676,7 @@ const _sfc_main$1 = {
                 name: "user",
                 size: 17
               }),
-              _cache[128] || (_cache[128] = createBaseVNode("b", null, "成员与协作", -1))
+              _cache[130] || (_cache[130] = createBaseVNode("b", null, "成员与协作", -1))
             ]),
             createBaseVNode("span", _hoisted_168, [
               createBaseVNode("span", null, toDisplayString(unref(isAgent) ? "代卖身份" : "代理 " + collabCounts.value.agent + " · 共享 " + collabCounts.value.shared + " / 8"), 1),
@@ -31687,7 +31698,7 @@ const _sfc_main$1 = {
                   name: "user",
                   size: 14
                 }),
-                _cache[129] || (_cache[129] = createTextVNode(" 代理管理 ", -1))
+                _cache[131] || (_cache[131] = createTextVNode(" 代理管理 ", -1))
               ])) : createCommentVNode("", true),
               unref(allow)("store:write") && store.value && store.value.mine ? (openBlock(), createElementBlock("button", {
                 key: 1,
@@ -31698,7 +31709,7 @@ const _sfc_main$1 = {
                   name: "layers",
                   size: 14
                 }),
-                _cache[130] || (_cache[130] = createTextVNode(" 共享店主 ", -1))
+                _cache[132] || (_cache[132] = createTextVNode(" 共享店主 ", -1))
               ])) : createCommentVNode("", true),
               unref(isAgent) ? (openBlock(), createElementBlock("button", {
                 key: 2,
@@ -31716,7 +31727,7 @@ const _sfc_main$1 = {
             unref(isAgent) && !tf.value ? (openBlock(), createElementBlock("div", _hoisted_172, " 本店还没接云群组：点上面的按钮会把这家店打包成文件，发给店主在「导入店铺包」里导入就行。 ")) : createCommentVNode("", true)
           ])) : createCommentVNode("", true)
         ], 2)) : createCommentVNode("", true),
-        _cache[229] || (_cache[229] = createBaseVNode("div", { class: "me-zone" }, [
+        _cache[232] || (_cache[232] = createBaseVNode("div", { class: "me-zone" }, [
           createBaseVNode("span", null, "收银与账本"),
           createBaseVNode("i", null, "每天开摊要用的")
         ], -1)),
@@ -31729,7 +31740,7 @@ const _sfc_main$1 = {
           }, [
             createBaseVNode("span", _hoisted_173, [
               createVNode(BrandMark, { size: 18 }),
-              _cache[131] || (_cache[131] = createBaseVNode("b", null, "收银台", -1))
+              _cache[133] || (_cache[133] = createBaseVNode("b", null, "收银台", -1))
             ]),
             createBaseVNode("span", _hoisted_174, [
               createBaseVNode("span", null, toDisplayString(unref(state).settings.sellLayout === "two" ? "两栏" : "单栏") + " · 折扣 " + toDisplayString(discountFloor.value) + "折起", 1),
@@ -31749,7 +31760,7 @@ const _sfc_main$1 = {
                     size: 16
                   })
                 ]),
-                _cache[132] || (_cache[132] = createBaseVNode("span", { class: "cs-txt" }, [
+                _cache[134] || (_cache[134] = createBaseVNode("span", { class: "cs-txt" }, [
                   createBaseVNode("b", null, "显示成本 / 毛利"),
                   createBaseVNode("small", null, "给自己看；代理身份永远不显示")
                 ], -1)),
@@ -31766,8 +31777,8 @@ const _sfc_main$1 = {
                     size: 16
                   })
                 ]),
-                _cache[133] || (_cache[133] = createBaseVNode("span", { class: "cs-txt" }, [
-                  createBaseVNode("b", null, "收款后语音播报"),
+                _cache[135] || (_cache[135] = createBaseVNode("span", { class: "cs-txt" }, [
+                  createBaseVNode("b", null, "开启语音播报"),
                   createBaseVNode("small", null, "报金额和找零，手上忙时不用盯屏")
                 ], -1)),
                 createVNode(_component_var_switch, {
@@ -31783,7 +31794,7 @@ const _sfc_main$1 = {
                     size: 16
                   })
                 ]),
-                _cache[134] || (_cache[134] = createBaseVNode("span", { class: "cs-txt" }, [
+                _cache[136] || (_cache[136] = createBaseVNode("span", { class: "cs-txt" }, [
                   createBaseVNode("b", null, "显示收款二维码"),
                   createBaseVNode("small", null, "没填码就不占收银台位置")
                 ], -1)),
@@ -31796,58 +31807,71 @@ const _sfc_main$1 = {
             ]),
             unref(state).settings.voice ? (openBlock(), createElementBlock("div", _hoisted_183, [
               createBaseVNode("div", _hoisted_184, [
-                _cache[135] || (_cache[135] = createBaseVNode("span", { class: "vp-label" }, "语音来源", -1)),
+                _cache[137] || (_cache[137] = createBaseVNode("span", { class: "vp-label" }, "播报时机", -1)),
                 createBaseVNode("div", _hoisted_185, [
                   createBaseVNode("button", {
-                    class: normalizeClass({ on: voiceMode.value === "system" }),
-                    onClick: _cache[20] || (_cache[20] = ($event) => unref(setSetting)("voiceMode", "system"))
-                  }, "系统语音", 2),
+                    class: normalizeClass({ on: (unref(state).settings.voiceWhen || "paid") === "checkout" }),
+                    onClick: _cache[20] || (_cache[20] = ($event) => unref(setSetting)("voiceWhen", "checkout"))
+                  }, "结算页自动", 2),
                   createBaseVNode("button", {
-                    class: normalizeClass({ on: voiceMode.value === "pack" }),
-                    onClick: _cache[21] || (_cache[21] = ($event) => unref(setSetting)("voiceMode", "pack"))
-                  }, "拼接语音包", 2)
+                    class: normalizeClass({ on: (unref(state).settings.voiceWhen || "paid") === "paid" }),
+                    onClick: _cache[21] || (_cache[21] = ($event) => unref(setSetting)("voiceWhen", "paid"))
+                  }, "结算后自动", 2)
                 ])
               ]),
               createBaseVNode("div", _hoisted_186, [
-                _cache[136] || (_cache[136] = createBaseVNode("span", { class: "vp-label" }, "播报收款方式", -1)),
+                _cache[138] || (_cache[138] = createBaseVNode("span", { class: "vp-label" }, "语音来源", -1)),
+                createBaseVNode("div", _hoisted_187, [
+                  createBaseVNode("button", {
+                    class: normalizeClass({ on: voiceMode.value === "system" }),
+                    onClick: _cache[22] || (_cache[22] = ($event) => unref(setSetting)("voiceMode", "system"))
+                  }, "系统语音", 2),
+                  createBaseVNode("button", {
+                    class: normalizeClass({ on: voiceMode.value === "pack" }),
+                    onClick: _cache[23] || (_cache[23] = ($event) => unref(setSetting)("voiceMode", "pack"))
+                  }, "拼接语音包", 2)
+                ])
+              ]),
+              createBaseVNode("div", _hoisted_188, [
+                _cache[139] || (_cache[139] = createBaseVNode("span", { class: "vp-label" }, "播报收款方式", -1)),
                 createVNode(_component_var_switch, {
                   "model-value": unref(state).settings.voiceWithMethod !== false,
                   size: 17,
-                  "onUpdate:modelValue": _cache[22] || (_cache[22] = (v) => unref(setSetting)("voiceWithMethod", !!v))
-                }, null, 8, ["model-value"])
-              ]),
-              createBaseVNode("div", _hoisted_187, [
-                _cache[137] || (_cache[137] = createBaseVNode("span", { class: "vp-label" }, "播报商品件数", -1)),
-                createVNode(_component_var_switch, {
-                  "model-value": !!unref(state).settings.voiceQty,
-                  size: 17,
-                  "onUpdate:modelValue": _cache[23] || (_cache[23] = (v) => unref(setSetting)("voiceQty", !!v))
-                }, null, 8, ["model-value"])
-              ]),
-              createBaseVNode("div", _hoisted_188, [
-                _cache[138] || (_cache[138] = createBaseVNode("span", { class: "vp-label" }, "播报商品种类", -1)),
-                createVNode(_component_var_switch, {
-                  "model-value": !!unref(state).settings.voiceCat,
-                  size: 17,
-                  "onUpdate:modelValue": _cache[24] || (_cache[24] = (v) => unref(setSetting)("voiceCat", !!v))
+                  "onUpdate:modelValue": _cache[24] || (_cache[24] = (v) => unref(setSetting)("voiceWithMethod", !!v))
                 }, null, 8, ["model-value"])
               ]),
               createBaseVNode("div", _hoisted_189, [
-                _cache[139] || (_cache[139] = createBaseVNode("span", null, "现在会这么念", -1)),
+                _cache[140] || (_cache[140] = createBaseVNode("span", { class: "vp-label" }, "播报商品件数", -1)),
+                createVNode(_component_var_switch, {
+                  "model-value": !!unref(state).settings.voiceQty,
+                  size: 17,
+                  "onUpdate:modelValue": _cache[25] || (_cache[25] = (v) => unref(setSetting)("voiceQty", !!v))
+                }, null, 8, ["model-value"])
+              ]),
+              createBaseVNode("div", _hoisted_190, [
+                _cache[141] || (_cache[141] = createBaseVNode("span", { class: "vp-label" }, "播报商品种类", -1)),
+                createVNode(_component_var_switch, {
+                  "model-value": !!unref(state).settings.voiceCat,
+                  size: 17,
+                  "onUpdate:modelValue": _cache[26] || (_cache[26] = (v) => unref(setSetting)("voiceCat", !!v))
+                }, null, 8, ["model-value"])
+              ]),
+              createBaseVNode("div", _hoisted_191, [
+                _cache[142] || (_cache[142] = createBaseVNode("span", null, "现在会这么念", -1)),
                 createBaseVNode("b", null, toDisplayString(voiceDemo.value), 1),
-                _cache[140] || (_cache[140] = createBaseVNode("small", null, "现金单会先念「现金」；种类和件数都开时合成一句，不念商品名。", -1))
+                _cache[143] || (_cache[143] = createBaseVNode("small", null, "现金单会先念「现金」；种类和件数都开时合成一句，不念商品名。", -1))
               ]),
               voiceMode.value === "pack" ? (openBlock(), createElementBlock(Fragment, { key: 0 }, [
-                !voiceLangs.value.length ? (openBlock(), createElementBlock("div", _hoisted_190, " 语音包清单没读出来。请检查网络后刷新页面重试（清单与音频只从线上取）。 ")) : (openBlock(), createElementBlock(Fragment, { key: 1 }, [
-                  createBaseVNode("div", _hoisted_191, [
-                    _cache[141] || (_cache[141] = createBaseVNode("span", { class: "vp-label" }, "方言", -1)),
-                    createBaseVNode("div", _hoisted_192, [
+                !voiceLangs.value.length ? (openBlock(), createElementBlock("div", _hoisted_192, " 语音包清单没读出来。请检查网络后刷新页面重试（清单与音频只从线上取）。 ")) : (openBlock(), createElementBlock(Fragment, { key: 1 }, [
+                  createBaseVNode("div", _hoisted_193, [
+                    _cache[144] || (_cache[144] = createBaseVNode("span", { class: "vp-label" }, "方言", -1)),
+                    createBaseVNode("div", _hoisted_194, [
                       (openBlock(true), createElementBlock(Fragment, null, renderList(voiceLangs.value, (l) => {
                         return openBlock(), createElementBlock("button", {
                           key: l.id,
                           class: normalizeClass({ on: l.id === curLangId.value }),
                           onClick: ($event) => pickVoiceLang(l.id)
-                        }, toDisplayString(l.label), 11, _hoisted_193);
+                        }, toDisplayString(l.label), 11, _hoisted_195);
                       }), 128))
                     ])
                   ]),
@@ -31857,44 +31881,44 @@ const _sfc_main$1 = {
                       class: normalizeClass(["vp-voice", { on: v.id === curVoiceId.value }]),
                       onClick: ($event) => pickVoice(v.id)
                     }, [
-                      createBaseVNode("div", _hoisted_195, [
+                      createBaseVNode("div", _hoisted_197, [
                         createBaseVNode("b", null, toDisplayString(v.label), 1),
-                        voiceBusy.value === curLangId.value + "/" + v.id ? (openBlock(), createElementBlock("span", _hoisted_196, "下载中 " + toDisplayString(voiceProgress.value.done) + "/" + toDisplayString(voiceProgress.value.total), 1)) : voiceIsReady(v) ? (openBlock(), createElementBlock("span", _hoisted_197, "已就绪")) : voiceIsCached(v) ? (openBlock(), createElementBlock("span", _hoisted_198, "已缓存")) : (openBlock(), createElementBlock("span", _hoisted_199, "未下载 · " + toDisplayString((v.bytes / 1024).toFixed(0)) + "KB", 1))
+                        voiceBusy.value === curLangId.value + "/" + v.id ? (openBlock(), createElementBlock("span", _hoisted_198, "下载中 " + toDisplayString(voiceProgress.value.done) + "/" + toDisplayString(voiceProgress.value.total), 1)) : voiceIsReady(v) ? (openBlock(), createElementBlock("span", _hoisted_199, "已就绪")) : voiceIsCached(v) ? (openBlock(), createElementBlock("span", _hoisted_200, "已缓存")) : (openBlock(), createElementBlock("span", _hoisted_201, "未下载 · " + toDisplayString((v.bytes / 1024).toFixed(0)) + "KB", 1))
                       ]),
-                      createBaseVNode("div", _hoisted_200, [
+                      createBaseVNode("div", _hoisted_202, [
                         !voiceIsReady(v) ? (openBlock(), createElementBlock("button", {
                           key: 0,
                           class: "vp-btn",
                           disabled: !!voiceBusy.value,
                           onClick: withModifiers(($event) => downloadVoice(v), ["stop"])
-                        }, toDisplayString(voiceBusy.value === curLangId.value + "/" + v.id ? Math.round(voiceProgress.value.done / Math.max(1, voiceProgress.value.total) * 100) + "%" : voiceIsCached(v) ? "载入" : "下载"), 9, _hoisted_201)) : createCommentVNode("", true),
+                        }, toDisplayString(voiceBusy.value === curLangId.value + "/" + v.id ? Math.round(voiceProgress.value.done / Math.max(1, voiceProgress.value.total) * 100) + "%" : voiceIsCached(v) ? "载入" : "下载"), 9, _hoisted_203)) : createCommentVNode("", true),
                         createBaseVNode("button", {
                           class: "vp-btn",
                           disabled: !voiceIsReady(v),
                           onClick: withModifiers(($event) => tryVoice(v), ["stop"])
-                        }, "试听 88.88", 8, _hoisted_202),
-                        missingTip(v) ? (openBlock(), createElementBlock("span", _hoisted_203, toDisplayString(missingTip(v)), 1)) : createCommentVNode("", true)
+                        }, "试听 88.88", 8, _hoisted_204),
+                        missingTip(v) ? (openBlock(), createElementBlock("span", _hoisted_205, toDisplayString(missingTip(v)), 1)) : createCommentVNode("", true)
                       ]),
-                      voiceBusy.value === curLangId.value + "/" + v.id ? (openBlock(), createElementBlock("div", _hoisted_204, [
+                      voiceBusy.value === curLangId.value + "/" + v.id ? (openBlock(), createElementBlock("div", _hoisted_206, [
                         createBaseVNode("i", {
                           style: normalizeStyle({ width: Math.round(voiceProgress.value.done / Math.max(1, voiceProgress.value.total) * 100) + "%" })
                         }, null, 4)
                       ])) : createCommentVNode("", true)
-                    ], 10, _hoisted_194);
+                    ], 10, _hoisted_196);
                   }), 128)),
-                  createBaseVNode("div", _hoisted_205, [
-                    _cache[142] || (_cache[142] = createBaseVNode("span", { class: "vp-label" }, "停顿", -1)),
-                    createBaseVNode("div", _hoisted_206, [
+                  createBaseVNode("div", _hoisted_207, [
+                    _cache[145] || (_cache[145] = createBaseVNode("span", { class: "vp-label" }, "停顿", -1)),
+                    createBaseVNode("div", _hoisted_208, [
                       (openBlock(), createElementBlock(Fragment, null, renderList([280, 380, 520, 700], (ms) => {
                         return createBaseVNode("button", {
                           key: ms,
                           class: normalizeClass({ on: Number(unref(state).settings.voicePause || 380) === ms }),
                           onClick: ($event) => unref(setSetting)("voicePause", ms)
-                        }, toDisplayString(ms) + "ms", 11, _hoisted_207);
+                        }, toDisplayString(ms) + "ms", 11, _hoisted_209);
                       }), 64))
                     ])
                   ]),
-                  createBaseVNode("div", _hoisted_208, [
+                  createBaseVNode("div", _hoisted_210, [
                     createBaseVNode("span", null, "已下载 " + toDisplayString(voiceStore.value.packs) + " 套 · " + toDisplayString((voiceStore.value.bytes / 1024).toFixed(0)) + "KB", 1),
                     voiceStore.value.packs ? (openBlock(), createElementBlock("button", {
                       key: 0,
@@ -31905,53 +31929,31 @@ const _sfc_main$1 = {
                 ], 64))
               ], 64)) : createCommentVNode("", true)
             ])) : createCommentVNode("", true),
-            createBaseVNode("div", _hoisted_209, [
-              createBaseVNode("div", _hoisted_210, [
-                createBaseVNode("span", _hoisted_211, [
+            createBaseVNode("div", _hoisted_211, [
+              createBaseVNode("div", _hoisted_212, [
+                createBaseVNode("span", _hoisted_213, [
                   createVNode(_sfc_main$t, {
                     name: "list",
                     size: 15
                   })
                 ]),
-                _cache[143] || (_cache[143] = createBaseVNode("b", null, "商品布局", -1)),
-                _cache[144] || (_cache[144] = createBaseVNode("small", null, "开单时商品怎么排", -1))
+                _cache[146] || (_cache[146] = createBaseVNode("b", null, "商品布局", -1)),
+                _cache[147] || (_cache[147] = createBaseVNode("small", null, "开单时商品怎么排", -1))
               ]),
-              createBaseVNode("div", _hoisted_212, [
+              createBaseVNode("div", _hoisted_214, [
                 createBaseVNode("button", {
                   class: "layout-opt",
                   "data-on": unref(state).settings.sellLayout !== "two",
-                  onClick: _cache[25] || (_cache[25] = ($event) => unref(setSetting)("sellLayout", "single"))
+                  onClick: _cache[27] || (_cache[27] = ($event) => unref(setSetting)("sellLayout", "single"))
                 }, [
-                  _cache[145] || (_cache[145] = createBaseVNode("span", { class: "lp-visual single" }, [
+                  _cache[148] || (_cache[148] = createBaseVNode("span", { class: "lp-visual single" }, [
                     createBaseVNode("i"),
                     createBaseVNode("i"),
                     createBaseVNode("i")
                   ], -1)),
-                  _cache[146] || (_cache[146] = createBaseVNode("span", { class: "lp-txt" }, [
+                  _cache[149] || (_cache[149] = createBaseVNode("span", { class: "lp-txt" }, [
                     createBaseVNode("b", null, "单栏"),
                     createBaseVNode("small", null, "按钮更大好按")
-                  ], -1)),
-                  createBaseVNode("span", _hoisted_214, [
-                    createVNode(_sfc_main$t, {
-                      name: "check",
-                      size: 10
-                    })
-                  ])
-                ], 8, _hoisted_213),
-                createBaseVNode("button", {
-                  class: "layout-opt",
-                  "data-on": unref(state).settings.sellLayout === "two",
-                  onClick: _cache[26] || (_cache[26] = ($event) => unref(setSetting)("sellLayout", "two"))
-                }, [
-                  _cache[147] || (_cache[147] = createBaseVNode("span", { class: "lp-visual two" }, [
-                    createBaseVNode("i"),
-                    createBaseVNode("i"),
-                    createBaseVNode("i"),
-                    createBaseVNode("i")
-                  ], -1)),
-                  _cache[148] || (_cache[148] = createBaseVNode("span", { class: "lp-txt" }, [
-                    createBaseVNode("b", null, "两栏"),
-                    createBaseVNode("small", null, "一屏多看一倍")
                   ], -1)),
                   createBaseVNode("span", _hoisted_216, [
                     createVNode(_sfc_main$t, {
@@ -31959,41 +31961,63 @@ const _sfc_main$1 = {
                       size: 10
                     })
                   ])
-                ], 8, _hoisted_215)
+                ], 8, _hoisted_215),
+                createBaseVNode("button", {
+                  class: "layout-opt",
+                  "data-on": unref(state).settings.sellLayout === "two",
+                  onClick: _cache[28] || (_cache[28] = ($event) => unref(setSetting)("sellLayout", "two"))
+                }, [
+                  _cache[150] || (_cache[150] = createBaseVNode("span", { class: "lp-visual two" }, [
+                    createBaseVNode("i"),
+                    createBaseVNode("i"),
+                    createBaseVNode("i"),
+                    createBaseVNode("i")
+                  ], -1)),
+                  _cache[151] || (_cache[151] = createBaseVNode("span", { class: "lp-txt" }, [
+                    createBaseVNode("b", null, "两栏"),
+                    createBaseVNode("small", null, "一屏多看一倍")
+                  ], -1)),
+                  createBaseVNode("span", _hoisted_218, [
+                    createVNode(_sfc_main$t, {
+                      name: "check",
+                      size: 10
+                    })
+                  ])
+                ], 8, _hoisted_217)
               ]),
-              _cache[149] || (_cache[149] = createBaseVNode("div", { class: "cb-note" }, "货少、想慢慢点，用单栏；货多、要在一屏里快速找到，用两栏。", -1))
+              _cache[152] || (_cache[152] = createBaseVNode("div", { class: "cb-note" }, "货少、想慢慢点，用单栏；货多、要在一屏里快速找到，用两栏。", -1))
             ]),
-            createBaseVNode("div", _hoisted_217, [
-              createBaseVNode("div", _hoisted_218, [
-                createBaseVNode("span", _hoisted_219, [
+            createBaseVNode("div", _hoisted_219, [
+              createBaseVNode("div", _hoisted_220, [
+                createBaseVNode("span", _hoisted_221, [
                   createVNode(_sfc_main$t, {
                     name: "chart",
                     size: 15
                   })
                 ]),
-                _cache[150] || (_cache[150] = createBaseVNode("b", null, "最低折扣", -1)),
-                _cache[151] || (_cache[151] = createBaseVNode("small", null, "店主定，共享店铺者可改", -1))
+                _cache[153] || (_cache[153] = createBaseVNode("b", null, "最低折扣", -1)),
+                _cache[154] || (_cache[154] = createBaseVNode("small", null, "店主定，共享店铺者可改", -1))
               ]),
-              createBaseVNode("div", _hoisted_220, [
-                createBaseVNode("div", _hoisted_221, [
+              createBaseVNode("div", _hoisted_222, [
+                createBaseVNode("div", _hoisted_223, [
                   createBaseVNode("b", null, toDisplayString(discountFloor.value), 1),
-                  _cache[152] || (_cache[152] = createBaseVNode("small", null, "折", -1))
+                  _cache[155] || (_cache[155] = createBaseVNode("small", null, "折", -1))
                 ]),
-                createBaseVNode("div", _hoisted_222, [
-                  _cache[153] || (_cache[153] = createBaseVNode("b", null, "最低可售", -1)),
+                createBaseVNode("div", _hoisted_224, [
+                  _cache[156] || (_cache[156] = createBaseVNode("b", null, "最低可售", -1)),
                   createBaseVNode("small", null, "售价 100 元时，最低卖 " + toDisplayString(discountExample.value) + " 元", 1)
                 ]),
                 createBaseVNode("span", {
                   class: normalizeClass(["dr-role", { agent: unref(isAgent) || !canEditCloudRules.value }])
                 }, toDisplayString(cloudRulesHint.value), 3)
               ]),
-              createBaseVNode("div", _hoisted_223, [
-                createBaseVNode("div", _hoisted_224, [
+              createBaseVNode("div", _hoisted_225, [
+                createBaseVNode("div", _hoisted_226, [
                   createBaseVNode("i", {
                     style: normalizeStyle({ width: discountFill.value })
                   }, null, 4)
                 ]),
-                createBaseVNode("div", _hoisted_225, [
+                createBaseVNode("div", _hoisted_227, [
                   (openBlock(), createElementBlock(Fragment, null, renderList(discountSteps, (d) => {
                     return createBaseVNode("button", {
                       key: d,
@@ -32002,17 +32026,17 @@ const _sfc_main$1 = {
                       "data-on": Number(discountFloor.value) === d,
                       onClick: ($event) => unref(setSetting)("minDiscount", d)
                     }, [
-                      _cache[154] || (_cache[154] = createBaseVNode("em", { class: "ds-dot" }, null, -1)),
+                      _cache[157] || (_cache[157] = createBaseVNode("em", { class: "ds-dot" }, null, -1)),
                       createBaseVNode("b", null, toDisplayString(d), 1)
-                    ], 8, _hoisted_226);
+                    ], 8, _hoisted_228);
                   }), 64))
                 ]),
-                _cache[155] || (_cache[155] = createBaseVNode("div", { class: "ds-foot" }, [
+                _cache[158] || (_cache[158] = createBaseVNode("div", { class: "ds-foot" }, [
                   createBaseVNode("span", null, "7 折 · 更低"),
                   createBaseVNode("span", null, "10 折 · 原价")
                 ], -1))
               ]),
-              createBaseVNode("div", _hoisted_227, [
+              createBaseVNode("div", _hoisted_229, [
                 unref(isAgent) ? (openBlock(), createElementBlock(Fragment, { key: 0 }, [
                   createTextVNode("代理只能按店主定的最低折扣卖，不能改这一项。")
                 ], 64)) : !canEditCloudRules.value ? (openBlock(), createElementBlock(Fragment, { key: 1 }, [
@@ -32022,88 +32046,88 @@ const _sfc_main$1 = {
                 ], 64))
               ])
             ]),
-            createBaseVNode("div", _hoisted_228, [
-              createBaseVNode("div", _hoisted_229, [
-                createBaseVNode("span", _hoisted_230, [
+            createBaseVNode("div", _hoisted_230, [
+              createBaseVNode("div", _hoisted_231, [
+                createBaseVNode("span", _hoisted_232, [
                   createVNode(_sfc_main$t, {
                     name: "search",
                     size: 15
                   })
                 ]),
-                _cache[156] || (_cache[156] = createBaseVNode("b", null, "扫码入口", -1)),
-                _cache[157] || (_cache[157] = createBaseVNode("small", null, "首页那两个扫码按钮", -1))
+                _cache[159] || (_cache[159] = createBaseVNode("b", null, "扫码入口", -1)),
+                _cache[160] || (_cache[160] = createBaseVNode("small", null, "首页那两个扫码按钮", -1))
               ]),
-              createBaseVNode("div", _hoisted_231, [
-                createBaseVNode("div", _hoisted_232, [
-                  createBaseVNode("span", _hoisted_233, [
+              createBaseVNode("div", _hoisted_233, [
+                createBaseVNode("div", _hoisted_234, [
+                  createBaseVNode("span", _hoisted_235, [
                     createVNode(_sfc_main$t, {
                       name: "search",
                       size: 16
                     })
                   ]),
-                  _cache[158] || (_cache[158] = createBaseVNode("span", { class: "cs-txt" }, [
+                  _cache[161] || (_cache[161] = createBaseVNode("span", { class: "cs-txt" }, [
                     createBaseVNode("b", null, "扫码开单"),
                     createBaseVNode("small", null, "扫到条码直接加进本单")
                   ], -1)),
                   createVNode(_component_var_switch, {
                     "model-value": unref(state).settings.scanSell !== false,
                     size: 19,
-                    "onUpdate:modelValue": _cache[27] || (_cache[27] = (v) => unref(setSetting)("scanSell", !!v))
+                    "onUpdate:modelValue": _cache[29] || (_cache[29] = (v) => unref(setSetting)("scanSell", !!v))
                   }, null, 8, ["model-value"])
                 ]),
-                createBaseVNode("div", _hoisted_234, [
-                  createBaseVNode("span", _hoisted_235, [
+                createBaseVNode("div", _hoisted_236, [
+                  createBaseVNode("span", _hoisted_237, [
                     createVNode(_sfc_main$t, {
                       name: "list",
                       size: 16
                     })
                   ]),
-                  _cache[159] || (_cache[159] = createBaseVNode("span", { class: "cs-txt" }, [
+                  _cache[162] || (_cache[162] = createBaseVNode("span", { class: "cs-txt" }, [
                     createBaseVNode("b", null, "扫码查价"),
                     createBaseVNode("small", null, "扫到条码看商品详情与价格")
                   ], -1)),
                   createVNode(_component_var_switch, {
                     "model-value": unref(state).settings.scanFind !== false,
                     size: 19,
-                    "onUpdate:modelValue": _cache[28] || (_cache[28] = (v) => unref(setSetting)("scanFind", !!v))
+                    "onUpdate:modelValue": _cache[30] || (_cache[30] = (v) => unref(setSetting)("scanFind", !!v))
                   }, null, 8, ["model-value"])
                 ])
               ]),
-              _cache[160] || (_cache[160] = createBaseVNode("div", { class: "cb-note" }, " 两个都关掉，首页就不显示扫码入口，也不会加载任何扫码组件；开着时识别组件只在真正扫码时才下载。 ", -1))
+              _cache[163] || (_cache[163] = createBaseVNode("div", { class: "cb-note" }, " 两个都关掉，首页就不显示扫码入口，也不会加载任何扫码组件；开着时识别组件只在真正扫码时才下载。 ", -1))
             ]),
             createBaseVNode("button", {
               class: "qr-entry",
               style: { "margin-top": "10px" },
-              onClick: _cache[29] || (_cache[29] = ($event) => qrOpen.value = true)
+              onClick: _cache[31] || (_cache[31] = ($event) => qrOpen.value = true)
             }, [
-              createBaseVNode("span", _hoisted_236, [
+              createBaseVNode("span", _hoisted_238, [
                 createVNode(_sfc_main$t, {
                   name: "qrcode",
                   size: 19
                 })
               ]),
-              _cache[161] || (_cache[161] = createBaseVNode("span", { class: "qr-entry-txt" }, [
+              _cache[164] || (_cache[164] = createBaseVNode("span", { class: "qr-entry-txt" }, [
                 createBaseVNode("b", null, "收款二维码"),
                 createBaseVNode("small", null, "微信 / 支付宝，可上传图片或贴链接")
               ], -1)),
-              createBaseVNode("span", _hoisted_237, [
-                createBaseVNode("span", _hoisted_238, [
+              createBaseVNode("span", _hoisted_239, [
+                createBaseVNode("span", _hoisted_240, [
                   unref(storePayQR)("wechat") ? (openBlock(), createElementBlock("img", {
                     key: 0,
                     loading: "lazy",
                     decoding: "async",
                     src: unref(storePayQR)("wechat"),
                     alt: "微信收款码"
-                  }, null, 8, _hoisted_239)) : (openBlock(), createElementBlock("span", _hoisted_240, "微")),
+                  }, null, 8, _hoisted_241)) : (openBlock(), createElementBlock("span", _hoisted_242, "微")),
                   unref(storePayQR)("alipay") ? (openBlock(), createElementBlock("img", {
                     key: 2,
                     loading: "lazy",
                     decoding: "async",
                     src: unref(storePayQR)("alipay"),
                     alt: "支付宝收款码"
-                  }, null, 8, _hoisted_241)) : (openBlock(), createElementBlock("span", _hoisted_242, "支"))
+                  }, null, 8, _hoisted_243)) : (openBlock(), createElementBlock("span", _hoisted_244, "支"))
                 ]),
-                createBaseVNode("span", _hoisted_243, [
+                createBaseVNode("span", _hoisted_245, [
                   createTextVNode(toDisplayString(unref(isAgent) || !canEditCloudRules.value ? "查看" : "设置"), 1),
                   createVNode(_sfc_main$t, {
                     name: "chev",
@@ -32112,7 +32136,7 @@ const _sfc_main$1 = {
                 ])
               ])
             ]),
-            _cache[162] || (_cache[162] = createBaseVNode("div", {
+            _cache[165] || (_cache[165] = createBaseVNode("div", {
               class: "hint",
               style: { "margin-top": "8px" }
             }, "收款码以店主为基准：自己的店默认用「我的默认码」，共享店用它自己的码；共享店铺者可以改这家店的码，代理只读。", -1))
@@ -32123,16 +32147,16 @@ const _sfc_main$1 = {
         }, [
           createBaseVNode("button", {
             class: "fold-head",
-            onClick: _cache[30] || (_cache[30] = ($event) => toggle("cost"))
+            onClick: _cache[32] || (_cache[32] = ($event) => toggle("cost"))
           }, [
-            createBaseVNode("span", _hoisted_244, [
+            createBaseVNode("span", _hoisted_246, [
               createVNode(_sfc_main$t, {
                 name: "chart",
                 size: 17
               }),
-              _cache[163] || (_cache[163] = createBaseVNode("b", null, "杂费与摊位费", -1))
+              _cache[166] || (_cache[166] = createBaseVNode("b", null, "杂费与摊位费", -1))
             ]),
-            createBaseVNode("span", _hoisted_245, [
+            createBaseVNode("span", _hoisted_247, [
               createBaseVNode("span", null, toDisplayString(unref(expenses).length) + " 笔 · 本月摊 " + toDisplayString(unref(money$2)(costMonth.value)), 1),
               createVNode(_sfc_main$t, {
                 class: "chev",
@@ -32141,8 +32165,8 @@ const _sfc_main$1 = {
               })
             ])
           ]),
-          sec.value.cost ? (openBlock(), createElementBlock("div", _hoisted_246, [
-            _cache[166] || (_cache[166] = createBaseVNode("div", {
+          sec.value.cost ? (openBlock(), createElementBlock("div", _hoisted_248, [
+            _cache[169] || (_cache[169] = createBaseVNode("div", {
               class: "hint",
               style: { "line-height": "1.8", "padding": "6px 0 2px" }
             }, [
@@ -32155,9 +32179,9 @@ const _sfc_main$1 = {
                 key: e.id,
                 class: "exp-row"
               }, [
-                createBaseVNode("div", _hoisted_247, [
+                createBaseVNode("div", _hoisted_249, [
                   createBaseVNode("b", null, toDisplayString(e.name || unref(kindName)(e.kind)), 1),
-                  createBaseVNode("span", _hoisted_248, [
+                  createBaseVNode("span", _hoisted_250, [
                     createTextVNode(toDisplayString(unref(modeName)(e.mode)), 1),
                     e.mode !== "once" ? (openBlock(), createElementBlock(Fragment, { key: 0 }, [
                       createTextVNode(" · " + toDisplayString(ymd(e.from)) + " → " + toDisplayString(ymd(e.to)), 1)
@@ -32167,9 +32191,9 @@ const _sfc_main$1 = {
                     createTextVNode(" · " + toDisplayString(expRecorderText(e)), 1)
                   ])
                 ]),
-                createBaseVNode("div", _hoisted_249, [
-                  createBaseVNode("b", _hoisted_250, toDisplayString(unref(money$2)(e.amount)), 1),
-                  createBaseVNode("div", _hoisted_251, [
+                createBaseVNode("div", _hoisted_251, [
+                  createBaseVNode("b", _hoisted_252, toDisplayString(unref(money$2)(e.amount)), 1),
+                  createBaseVNode("div", _hoisted_253, [
                     createBaseVNode("button", {
                       class: "icon-btn",
                       "aria-label": "编辑",
@@ -32179,7 +32203,7 @@ const _sfc_main$1 = {
                         name: "edit",
                         size: 15
                       })
-                    ], 8, _hoisted_252),
+                    ], 8, _hoisted_254),
                     createBaseVNode("button", {
                       class: "icon-btn danger",
                       "aria-label": "删除",
@@ -32189,12 +32213,12 @@ const _sfc_main$1 = {
                         name: "trash",
                         size: 15
                       })
-                    ], 8, _hoisted_253)
+                    ], 8, _hoisted_255)
                   ])
                 ])
               ]);
             }), 128)),
-            !unref(expenses).length ? (openBlock(), createElementBlock("div", _hoisted_254, [..._cache[164] || (_cache[164] = [
+            !unref(expenses).length ? (openBlock(), createElementBlock("div", _hoisted_256, [..._cache[167] || (_cache[167] = [
               createBaseVNode("b", null, "还没记过杂费", -1),
               createTextVNode("摊位费按天摊进去，净利才准", -1)
             ])])) : createCommentVNode("", true),
@@ -32213,7 +32237,7 @@ const _sfc_main$1 = {
                 size: 16,
                 style: { "margin-right": "6px" }
               }),
-              _cache[165] || (_cache[165] = createTextVNode("记一笔杂费 ", -1))
+              _cache[168] || (_cache[168] = createTextVNode("记一笔杂费 ", -1))
             ])
           ])) : createCommentVNode("", true)
         ], 2),
@@ -32222,18 +32246,18 @@ const _sfc_main$1 = {
         }, [
           createBaseVNode("button", {
             class: "fold-head",
-            onClick: _cache[31] || (_cache[31] = ($event) => toggle("report"))
+            onClick: _cache[33] || (_cache[33] = ($event) => toggle("report"))
           }, [
-            createBaseVNode("span", _hoisted_255, [
+            createBaseVNode("span", _hoisted_257, [
               createVNode(_sfc_main$t, {
                 name: "chart",
                 size: 17
               }),
-              _cache[167] || (_cache[167] = createBaseVNode("b", null, "报表与导出", -1)),
-              _cache[168] || (_cache[168] = createBaseVNode("em", { class: "fh-tag" }, "10 张表", -1))
+              _cache[170] || (_cache[170] = createBaseVNode("b", null, "报表与导出", -1)),
+              _cache[171] || (_cache[171] = createBaseVNode("em", { class: "fh-tag" }, "10 张表", -1))
             ]),
-            createBaseVNode("span", _hoisted_256, [
-              _cache[169] || (_cache[169] = createBaseVNode("span", null, "Excel / PDF / CSV", -1)),
+            createBaseVNode("span", _hoisted_258, [
+              _cache[172] || (_cache[172] = createBaseVNode("span", null, "Excel / PDF / CSV", -1)),
               createVNode(_sfc_main$t, {
                 class: "chev",
                 name: "chev",
@@ -32241,38 +32265,38 @@ const _sfc_main$1 = {
               })
             ])
           ]),
-          sec.value.report ? (openBlock(), createElementBlock("div", _hoisted_257, [
+          sec.value.report ? (openBlock(), createElementBlock("div", _hoisted_259, [
             createBaseVNode("div", {
               class: normalizeClass(["rep-card", { on: !!unref(state).settings.reportPro }])
             }, [
-              createBaseVNode("div", _hoisted_258, [
-                createBaseVNode("span", _hoisted_259, [
+              createBaseVNode("div", _hoisted_260, [
+                createBaseVNode("span", _hoisted_261, [
                   createVNode(_sfc_main$t, {
                     name: "chart",
                     size: 17
                   })
                 ]),
-                createBaseVNode("span", _hoisted_260, [
-                  _cache[170] || (_cache[170] = createBaseVNode("b", null, "多维度经营报表", -1)),
+                createBaseVNode("span", _hoisted_262, [
+                  _cache[173] || (_cache[173] = createBaseVNode("b", null, "多维度经营报表", -1)),
                   createBaseVNode("small", null, toDisplayString(unref(state).settings.reportPro ? "导出 Excel（10 张表）/ PDF 文件" : "导出纯数据 CSV 表格"), 1)
                 ]),
                 createVNode(_component_var_switch, {
                   "model-value": !!unref(state).settings.reportPro,
                   size: 20,
-                  "onUpdate:modelValue": _cache[32] || (_cache[32] = (v) => unref(setSetting)("reportPro", !!v))
+                  "onUpdate:modelValue": _cache[34] || (_cache[34] = (v) => unref(setSetting)("reportPro", !!v))
                 }, null, 8, ["model-value"])
               ]),
-              _cache[172] || (_cache[172] = createStaticVNode('<ul class="rep-list" data-v-1b3e6026><li data-v-1b3e6026><b data-v-1b3e6026>看板</b><span data-v-1b3e6026>6 个大数字 + 一句话结论 + 钱去哪了 + 亮点 / 质量 / 提醒</span></li><li data-v-1b3e6026><b data-v-1b3e6026>每日走势</b><span data-v-1b3e6026>每天带日环比和走势条，掉得厉害一眼看见</span></li><li data-v-1b3e6026><b data-v-1b3e6026>商品排行</b><span data-v-1b3e6026>带占比条和累计占比（帕累托）</span></li><li data-v-1b3e6026><b data-v-1b3e6026>分类 / 时段 / 收款方式</b><span data-v-1b3e6026>占比条横向对比</span></li><li data-v-1b3e6026><b data-v-1b3e6026>明细表</b><span data-v-1b3e6026>每日（日环比）、商品（件均价）、杂费、代理四张</span></li></ul><p class="rep-note" data-v-1b3e6026> 开启后，统计页多出两个按钮：<b data-v-1b3e6026>导出 Excel</b>（10 张表：看板、汇总、每日、商品排行、分类、时段、收款方式、杂费、代理、使用说明） 和 <b data-v-1b3e6026>导出 PDF</b>（点一下直接生成 .pdf 下载到本地，图表和表格原样带上）。 每日明细带星期、日环比和走势条；商品排行加了件均价、累计占比；收款方式多了笔均。 表头都能筛选，打印时首行自动重复。原来那八段 CSV 还在——关掉这个开关就用回 CSV。 </p>', 2)),
+              _cache[175] || (_cache[175] = createStaticVNode('<ul class="rep-list" data-v-73c3e815><li data-v-73c3e815><b data-v-73c3e815>看板</b><span data-v-73c3e815>6 个大数字 + 一句话结论 + 钱去哪了 + 亮点 / 质量 / 提醒</span></li><li data-v-73c3e815><b data-v-73c3e815>每日走势</b><span data-v-73c3e815>每天带日环比和走势条，掉得厉害一眼看见</span></li><li data-v-73c3e815><b data-v-73c3e815>商品排行</b><span data-v-73c3e815>带占比条和累计占比（帕累托）</span></li><li data-v-73c3e815><b data-v-73c3e815>分类 / 时段 / 收款方式</b><span data-v-73c3e815>占比条横向对比</span></li><li data-v-73c3e815><b data-v-73c3e815>明细表</b><span data-v-73c3e815>每日（日环比）、商品（件均价）、杂费、代理四张</span></li></ul><p class="rep-note" data-v-73c3e815> 开启后，统计页多出两个按钮：<b data-v-73c3e815>导出 Excel</b>（10 张表：看板、汇总、每日、商品排行、分类、时段、收款方式、杂费、代理、使用说明） 和 <b data-v-73c3e815>导出 PDF</b>（点一下直接生成 .pdf 下载到本地，图表和表格原样带上）。 每日明细带星期、日环比和走势条；商品排行加了件均价、累计占比；收款方式多了笔均。 表头都能筛选，打印时首行自动重复。原来那八段 CSV 还在——关掉这个开关就用回 CSV。 </p>', 2)),
               createBaseVNode("button", {
                 class: "hc-btn",
                 style: { "margin-top": "10px" },
-                onClick: _cache[33] || (_cache[33] = ($event) => unref(go)("stats"))
+                onClick: _cache[35] || (_cache[35] = ($event) => unref(go)("stats"))
               }, [
                 createVNode(_sfc_main$t, {
                   name: "chart",
                   size: 13
                 }),
-                _cache[171] || (_cache[171] = createTextVNode("去统计页导出 ", -1))
+                _cache[174] || (_cache[174] = createTextVNode("去统计页导出 ", -1))
               ])
             ], 2)
           ])) : createCommentVNode("", true)
@@ -32283,16 +32307,16 @@ const _sfc_main$1 = {
         }, [
           createBaseVNode("button", {
             class: "fold-head",
-            onClick: _cache[34] || (_cache[34] = ($event) => toggle("member"))
+            onClick: _cache[36] || (_cache[36] = ($event) => toggle("member"))
           }, [
-            createBaseVNode("span", _hoisted_261, [
+            createBaseVNode("span", _hoisted_263, [
               createVNode(_sfc_main$t, {
                 name: "user",
                 size: 17
               }),
-              _cache[173] || (_cache[173] = createBaseVNode("b", null, "会员与权益", -1))
+              _cache[176] || (_cache[176] = createBaseVNode("b", null, "会员与权益", -1))
             ]),
-            createBaseVNode("span", _hoisted_262, [
+            createBaseVNode("span", _hoisted_264, [
               createBaseVNode("span", null, toDisplayString(unref(authUser).id ? level.value.name : "未登录"), 1),
               createVNode(_sfc_main$t, {
                 class: "chev",
@@ -32301,12 +32325,12 @@ const _sfc_main$1 = {
               })
             ])
           ]),
-          sec.value.member ? (openBlock(), createElementBlock("div", _hoisted_263, [
+          sec.value.member ? (openBlock(), createElementBlock("div", _hoisted_265, [
             createBaseVNode("div", {
               class: normalizeClass(["mem-card", "tone-" + (level.value.key || "free")])
             }, [
-              createBaseVNode("div", _hoisted_264, [
-                createBaseVNode("span", _hoisted_265, toDisplayString(level.value.name), 1),
+              createBaseVNode("div", _hoisted_266, [
+                createBaseVNode("span", _hoisted_267, toDisplayString(level.value.name), 1),
                 createBaseVNode("button", {
                   class: "mem-refresh",
                   onClick: refreshLevel
@@ -32315,17 +32339,17 @@ const _sfc_main$1 = {
                     name: "sync",
                     size: 12
                   }),
-                  _cache[174] || (_cache[174] = createTextVNode("刷新等级", -1))
+                  _cache[177] || (_cache[177] = createTextVNode("刷新等级", -1))
                 ])
               ]),
-              createBaseVNode("div", _hoisted_266, toDisplayString(unref(authUser).id ? unref(authUser).email || "已登录" : "登录后自动识别会员等级"), 1),
-              createBaseVNode("ul", _hoisted_267, [
+              createBaseVNode("div", _hoisted_268, toDisplayString(unref(authUser).id ? unref(authUser).email || "已登录" : "登录后自动识别会员等级"), 1),
+              createBaseVNode("ul", _hoisted_269, [
                 (openBlock(true), createElementBlock(Fragment, null, renderList(level.value.perks, (p) => {
                   return openBlock(), createElementBlock("li", { key: p }, toDisplayString(p), 1);
                 }), 128))
               ])
             ], 2),
-            createBaseVNode("div", _hoisted_268, [
+            createBaseVNode("div", _hoisted_270, [
               (openBlock(true), createElementBlock(Fragment, null, renderList(unref(MEMBER_LEVELS), (l) => {
                 return openBlock(), createElementBlock("div", {
                   key: l.role,
@@ -32339,7 +32363,7 @@ const _sfc_main$1 = {
                 ], 2);
               }), 128))
             ]),
-            _cache[175] || (_cache[175] = createBaseVNode("p", { class: "hint mem-note" }, [
+            _cache[178] || (_cache[178] = createBaseVNode("p", { class: "hint mem-note" }, [
               createTextVNode(" 等级读的是 Authing 账号里的 "),
               createBaseVNode("b", null, "customData.role"),
               createTextVNode("："),
@@ -32352,7 +32376,7 @@ const _sfc_main$1 = {
             ], -1))
           ])) : createCommentVNode("", true)
         ], 2)) : createCommentVNode("", true),
-        _cache[230] || (_cache[230] = createBaseVNode("div", { class: "me-zone" }, [
+        _cache[233] || (_cache[233] = createBaseVNode("div", { class: "me-zone" }, [
           createBaseVNode("span", null, "应用设置"),
           createBaseVNode("i", null, "外观、字号、本机数据")
         ], -1)),
@@ -32361,16 +32385,16 @@ const _sfc_main$1 = {
         }, [
           createBaseVNode("button", {
             class: "fold-head",
-            onClick: _cache[35] || (_cache[35] = ($event) => toggle("look"))
+            onClick: _cache[37] || (_cache[37] = ($event) => toggle("look"))
           }, [
-            createBaseVNode("span", _hoisted_269, [
+            createBaseVNode("span", _hoisted_271, [
               createVNode(_sfc_main$t, {
                 name: "theme",
                 size: 17
               }),
-              _cache[176] || (_cache[176] = createBaseVNode("b", null, "外观", -1))
+              _cache[179] || (_cache[179] = createBaseVNode("b", null, "外观", -1))
             ]),
-            createBaseVNode("span", _hoisted_270, [
+            createBaseVNode("span", _hoisted_272, [
               createBaseVNode("span", null, toDisplayString(unref(state).settings.dark ? "夜间" : "日间") + " · 字号" + toDisplayString((unref(FONT_STEPS).find((f) => f.key === unref(state).settings.fontScale) || {}).name || "标准"), 1),
               createVNode(_sfc_main$t, {
                 class: "chev",
@@ -32379,35 +32403,35 @@ const _sfc_main$1 = {
               })
             ])
           ]),
-          sec.value.look ? (openBlock(), createElementBlock("div", _hoisted_271, [
-            _cache[178] || (_cache[178] = createBaseVNode("div", { class: "field-label" }, "主题色", -1)),
-            createBaseVNode("div", _hoisted_272, [
+          sec.value.look ? (openBlock(), createElementBlock("div", _hoisted_273, [
+            _cache[181] || (_cache[181] = createBaseVNode("div", { class: "field-label" }, "主题色", -1)),
+            createBaseVNode("div", _hoisted_274, [
               (openBlock(true), createElementBlock(Fragment, null, renderList(unref(THEME_COLORS), (c) => {
                 return openBlock(), createElementBlock("button", {
                   key: c.key,
                   class: "chip",
                   "data-on": unref(state).settings.themeColor === c.key,
                   onClick: ($event) => themeColor(c.key)
-                }, toDisplayString(c.name), 9, _hoisted_273);
+                }, toDisplayString(c.name), 9, _hoisted_275);
               }), 128))
             ]),
-            createBaseVNode("div", _hoisted_274, [
-              _cache[177] || (_cache[177] = createBaseVNode("span", null, "夜间模式", -1)),
+            createBaseVNode("div", _hoisted_276, [
+              _cache[180] || (_cache[180] = createBaseVNode("span", null, "夜间模式", -1)),
               createVNode(_component_var_switch, {
                 "model-value": !!unref(state).settings.dark,
                 size: 19,
                 "onUpdate:modelValue": toggleDark
               }, null, 8, ["model-value"])
             ]),
-            _cache[179] || (_cache[179] = createBaseVNode("div", { class: "field-label" }, "字号", -1)),
-            createBaseVNode("div", _hoisted_275, [
+            _cache[182] || (_cache[182] = createBaseVNode("div", { class: "field-label" }, "字号", -1)),
+            createBaseVNode("div", _hoisted_277, [
               (openBlock(true), createElementBlock(Fragment, null, renderList(unref(FONT_STEPS), (f) => {
                 return openBlock(), createElementBlock("button", {
                   key: f.key,
                   class: "chip",
                   "data-on": unref(state).settings.fontScale === f.key,
                   onClick: ($event) => setFont(f.key)
-                }, toDisplayString(f.name), 9, _hoisted_276);
+                }, toDisplayString(f.name), 9, _hoisted_278);
               }), 128))
             ])
           ])) : createCommentVNode("", true)
@@ -32417,16 +32441,16 @@ const _sfc_main$1 = {
         }, [
           createBaseVNode("button", {
             class: "fold-head",
-            onClick: _cache[36] || (_cache[36] = ($event) => toggle("local"))
+            onClick: _cache[38] || (_cache[38] = ($event) => toggle("local"))
           }, [
-            createBaseVNode("span", _hoisted_277, [
+            createBaseVNode("span", _hoisted_279, [
               createVNode(_sfc_main$t, {
                 name: "box",
                 size: 17
               }),
-              _cache[180] || (_cache[180] = createBaseVNode("b", null, "本机存储、功能与日志", -1))
+              _cache[183] || (_cache[183] = createBaseVNode("b", null, "本机存储、功能与日志", -1))
             ]),
-            createBaseVNode("span", _hoisted_278, [
+            createBaseVNode("span", _hoisted_280, [
               createBaseVNode("span", null, toDisplayString(usage.value && usage.value.estimate && usage.value.estimate.usage != null ? fmtBytes(usage.value.estimate.usage) : "—"), 1),
               createVNode(_sfc_main$t, {
                 class: "chev",
@@ -32435,79 +32459,79 @@ const _sfc_main$1 = {
               })
             ])
           ]),
-          sec.value.local ? (openBlock(), createElementBlock("div", _hoisted_279, [
-            createBaseVNode("div", _hoisted_280, [
-              _cache[181] || (_cache[181] = createBaseVNode("span", null, "存储方案", -1)),
+          sec.value.local ? (openBlock(), createElementBlock("div", _hoisted_281, [
+            createBaseVNode("div", _hoisted_282, [
+              _cache[184] || (_cache[184] = createBaseVNode("span", null, "存储方案", -1)),
               createBaseVNode("b", null, toDisplayString(unref(state).storageLabel || unref(state).storageKind), 1)
             ]),
-            createBaseVNode("div", _hoisted_281, [
-              _cache[182] || (_cache[182] = createBaseVNode("span", null, "IndexedDB", -1)),
+            createBaseVNode("div", _hoisted_283, [
+              _cache[185] || (_cache[185] = createBaseVNode("span", null, "IndexedDB", -1)),
               createBaseVNode("b", null, [
                 createTextVNode(toDisplayString(usage.value && usage.value.estimate && usage.value.estimate.usage != null ? fmtBytes(usage.value.estimate.usage) : "—") + " ", 1),
-                createBaseVNode("span", _hoisted_282, "配额 " + toDisplayString(usage.value && usage.value.estimate && usage.value.estimate.quota != null ? fmtBytes(usage.value.estimate.quota) : "—"), 1)
-              ])
-            ]),
-            createBaseVNode("div", _hoisted_283, [
-              _cache[183] || (_cache[183] = createBaseVNode("span", null, "localStorage", -1)),
-              createBaseVNode("b", null, [
-                createTextVNode(toDisplayString(usage.value ? fmtBytes(usage.value.localBytes) : "—"), 1),
-                createBaseVNode("span", _hoisted_284, toDisplayString(usage.value ? usage.value.localKeys + " 个键" : ""), 1)
+                createBaseVNode("span", _hoisted_284, "配额 " + toDisplayString(usage.value && usage.value.estimate && usage.value.estimate.quota != null ? fmtBytes(usage.value.estimate.quota) : "—"), 1)
               ])
             ]),
             createBaseVNode("div", _hoisted_285, [
-              _cache[184] || (_cache[184] = createBaseVNode("span", null, "设备", -1)),
-              createBaseVNode("b", _hoisted_286, toDisplayString(deviceId.value), 1)
+              _cache[186] || (_cache[186] = createBaseVNode("span", null, "localStorage", -1)),
+              createBaseVNode("b", null, [
+                createTextVNode(toDisplayString(usage.value ? fmtBytes(usage.value.localBytes) : "—"), 1),
+                createBaseVNode("span", _hoisted_286, toDisplayString(usage.value ? usage.value.localKeys + " 个键" : ""), 1)
+              ])
             ]),
             createBaseVNode("div", _hoisted_287, [
-              _cache[185] || (_cache[185] = createBaseVNode("span", null, "数据量", -1)),
+              _cache[187] || (_cache[187] = createBaseVNode("span", null, "设备", -1)),
+              createBaseVNode("b", _hoisted_288, toDisplayString(deviceId.value), 1)
+            ]),
+            createBaseVNode("div", _hoisted_289, [
+              _cache[188] || (_cache[188] = createBaseVNode("span", null, "数据量", -1)),
               createBaseVNode("b", null, toDisplayString(unref(state).collections.products.length) + " 商品 · " + toDisplayString(unref(state).collections.orders.length) + " 订单", 1)
             ]),
-            unref(state).storageErrors.length ? (openBlock(), createElementBlock("div", _hoisted_288, "降级原因：" + toDisplayString(unref(state).storageErrors.join(" / ")), 1)) : createCommentVNode("", true),
-            createBaseVNode("div", _hoisted_289, [
+            unref(state).storageErrors.length ? (openBlock(), createElementBlock("div", _hoisted_290, "降级原因：" + toDisplayString(unref(state).storageErrors.join(" / ")), 1)) : createCommentVNode("", true),
+            createBaseVNode("div", _hoisted_291, [
               createBaseVNode("button", {
                 class: "chip",
                 onClick: loadUsage
               }, "刷新用量"),
               createBaseVNode("button", {
                 class: "chip danger",
-                onClick: _cache[37] || (_cache[37] = ($event) => wipe("all"))
+                onClick: _cache[39] || (_cache[39] = ($event) => wipe("all"))
               }, "清空全部（IndexedDB + localStorage）")
             ]),
-            _cache[189] || (_cache[189] = createBaseVNode("div", {
+            _cache[192] || (_cache[192] = createBaseVNode("div", {
               class: "hint",
               style: { "margin-top": "8px" }
             }, "清空只影响这台设备，换设备/换浏览器各有一份自己的库。", -1)),
-            _cache[190] || (_cache[190] = createBaseVNode("div", {
+            _cache[193] || (_cache[193] = createBaseVNode("div", {
               class: "mini-head",
               style: { "margin-top": "18px" }
             }, "功能与图片", -1)),
             createBaseVNode("div", {
               class: normalizeClass(["host-card", { on: !!unref(state).settings.imageHost }])
             }, [
-              createBaseVNode("div", _hoisted_290, [
-                createBaseVNode("span", _hoisted_291, [
+              createBaseVNode("div", _hoisted_292, [
+                createBaseVNode("span", _hoisted_293, [
                   createVNode(_sfc_main$t, {
                     name: "upload",
                     size: 17
                   })
                 ]),
-                createBaseVNode("span", _hoisted_292, [
-                  _cache[186] || (_cache[186] = createBaseVNode("b", null, "图片上传到图床", -1)),
+                createBaseVNode("span", _hoisted_294, [
+                  _cache[189] || (_cache[189] = createBaseVNode("b", null, "图片上传到图床", -1)),
                   createBaseVNode("small", null, toDisplayString(unref(state).settings.imageHost ? "本机只存链接，导出包更小" : "图片压缩后存本机，不经过第三方"), 1)
                 ]),
                 createVNode(_component_var_switch, {
                   "model-value": !!unref(state).settings.imageHost,
                   size: 20,
-                  "onUpdate:modelValue": _cache[38] || (_cache[38] = (v) => unref(setSetting)("imageHost", !!v))
+                  "onUpdate:modelValue": _cache[40] || (_cache[40] = (v) => unref(setSetting)("imageHost", !!v))
                 }, null, 8, ["model-value"])
               ]),
-              createBaseVNode("div", _hoisted_293, [
-                _cache[187] || (_cache[187] = createBaseVNode("span", {
+              createBaseVNode("div", _hoisted_295, [
+                _cache[190] || (_cache[190] = createBaseVNode("span", {
                   class: "hc-dot",
                   "aria-hidden": "true"
                 }, null, -1)),
                 createBaseVNode("span", null, toDisplayString(unref(state).settings.imageHost ? "已开启 · 商品图与头像走图床" : "未开启 · 图留在本机 IndexedDB"), 1),
-                localImgCount.value ? (openBlock(), createElementBlock("em", _hoisted_294, toDisplayString(localImgCount.value) + " 张本机图", 1)) : createCommentVNode("", true)
+                localImgCount.value ? (openBlock(), createElementBlock("em", _hoisted_296, toDisplayString(localImgCount.value) + " 张本机图", 1)) : createCommentVNode("", true)
               ]),
               unref(state).settings.imageHost && localImgCount.value ? (openBlock(), createElementBlock("button", {
                 key: 0,
@@ -32518,10 +32542,10 @@ const _sfc_main$1 = {
                   name: "upload",
                   size: 13
                 }),
-                _cache[188] || (_cache[188] = createTextVNode(" 迁移本机旧图 ", -1)),
+                _cache[191] || (_cache[191] = createTextVNode(" 迁移本机旧图 ", -1)),
                 createBaseVNode("em", null, toDisplayString(localImgCount.value) + " 张", 1)
               ])) : createCommentVNode("", true),
-              createBaseVNode("p", _hoisted_295, [
+              createBaseVNode("p", _hoisted_297, [
                 unref(state).settings.imageHost ? (openBlock(), createElementBlock(Fragment, { key: 0 }, [
                   createTextVNode("图会上传到 esaimg.cdn1.vip，本机只留链接；上传失败会自动回退存本机，不会丢图。换手机时店铺包里带上链接，图照样能显示。")
                 ], 64)) : (openBlock(), createElementBlock(Fragment, { key: 1 }, [
@@ -32529,11 +32553,11 @@ const _sfc_main$1 = {
                 ], 64))
               ])
             ], 2),
-            _cache[191] || (_cache[191] = createBaseVNode("div", {
+            _cache[194] || (_cache[194] = createBaseVNode("div", {
               class: "mini-head",
               style: { "margin-top": "14px" }
             }, "示例数据", -1)),
-            createBaseVNode("div", _hoisted_296, [
+            createBaseVNode("div", _hoisted_298, [
               unref(allow)("store:write") && hasSample.value ? (openBlock(), createElementBlock("button", {
                 key: 0,
                 class: "chip danger",
@@ -32545,7 +32569,7 @@ const _sfc_main$1 = {
                 onClick: reset
               }, "恢复示例数据")) : createCommentVNode("", true)
             ]),
-            _cache[192] || (_cache[192] = createBaseVNode("div", {
+            _cache[195] || (_cache[195] = createBaseVNode("div", {
               class: "mini-head",
               style: { "margin-top": "16px" }
             }, "最近操作", -1)),
@@ -32555,9 +32579,9 @@ const _sfc_main$1 = {
                 class: normalizeClass(["log-row", { linkable: logClickable(l) }]),
                 onClick: ($event) => openLogRow(l)
               }, [
-                createBaseVNode("span", _hoisted_298, toDisplayString(unref(fmtTime)(l.at)), 1),
-                createBaseVNode("span", _hoisted_299, toDisplayString(typeText(l.type)), 1),
-                createBaseVNode("span", _hoisted_300, [
+                createBaseVNode("span", _hoisted_300, toDisplayString(unref(fmtTime)(l.at)), 1),
+                createBaseVNode("span", _hoisted_301, toDisplayString(typeText(l.type)), 1),
+                createBaseVNode("span", _hoisted_302, [
                   createTextVNode(toDisplayString(l.text), 1),
                   logClickable(l) ? (openBlock(), createBlock(_sfc_main$t, {
                     key: 0,
@@ -32565,7 +32589,7 @@ const _sfc_main$1 = {
                     size: 12,
                     class: "log-go"
                   })) : createCommentVNode("", true),
-                  createBaseVNode("em", _hoisted_301, [
+                  createBaseVNode("em", _hoisted_303, [
                     createTextVNode(toDisplayString(l.operatorName || "我"), 1),
                     logWhere(l) ? (openBlock(), createElementBlock(Fragment, { key: 0 }, [
                       createTextVNode(" · " + toDisplayString(logWhere(l)), 1)
@@ -32575,9 +32599,9 @@ const _sfc_main$1 = {
                     ], 64)) : createCommentVNode("", true)
                   ])
                 ])
-              ], 10, _hoisted_297);
+              ], 10, _hoisted_299);
             }), 128)),
-            !recentLogs.value.length ? (openBlock(), createElementBlock("div", _hoisted_302, "还没有记录。开单、改库存、调拨、建店都会自动留一条。")) : createCommentVNode("", true),
+            !recentLogs.value.length ? (openBlock(), createElementBlock("div", _hoisted_304, "还没有记录。开单、改库存、调拨、建店都会自动留一条。")) : createCommentVNode("", true),
             createBaseVNode("button", {
               class: "chip",
               style: { "margin-top": "10px" },
@@ -32585,25 +32609,25 @@ const _sfc_main$1 = {
             }, "查看全部 " + toDisplayString(scopedLogs.value.length) + " 条", 1)
           ])) : createCommentVNode("", true)
         ], 2),
-        _cache[231] || (_cache[231] = createBaseVNode("div", { class: "me-zone" }, [
+        _cache[234] || (_cache[234] = createBaseVNode("div", { class: "me-zone" }, [
           createBaseVNode("span", null, "说明与支持"),
           createBaseVNode("i", null, "怎么用、有问题找谁")
         ], -1)),
-        createBaseVNode("div", _hoisted_303, [
+        createBaseVNode("div", _hoisted_305, [
           createBaseVNode("button", {
             class: "menu-row",
             style: { "width": "100%" },
-            onClick: _cache[39] || (_cache[39] = ($event) => helpOpen.value = true)
+            onClick: _cache[41] || (_cache[41] = ($event) => helpOpen.value = true)
           }, [
-            createBaseVNode("span", _hoisted_304, [
+            createBaseVNode("span", _hoisted_306, [
               createVNode(_sfc_main$t, {
                 name: "list",
                 size: 17
               }),
-              _cache[193] || (_cache[193] = createBaseVNode("b", null, "功能使用说明", -1))
+              _cache[196] || (_cache[196] = createBaseVNode("b", null, "功能使用说明", -1))
             ]),
-            createBaseVNode("span", _hoisted_305, [
-              _cache[194] || (_cache[194] = createBaseVNode("span", null, "开单 / 库存 / 代理 / 导出", -1)),
+            createBaseVNode("span", _hoisted_307, [
+              _cache[197] || (_cache[197] = createBaseVNode("span", null, "开单 / 库存 / 代理 / 导出", -1)),
               createVNode(_sfc_main$t, {
                 class: "chev",
                 name: "chev",
@@ -32619,39 +32643,39 @@ const _sfc_main$1 = {
             rel: "noopener",
             onClick: openPromoPage
           }, [
-            createBaseVNode("span", _hoisted_307, [
+            createBaseVNode("span", _hoisted_309, [
               createVNode(_sfc_main$t, {
                 name: "link",
                 size: 17
               }),
-              _cache[195] || (_cache[195] = createBaseVNode("b", null, "品牌与功能", -1))
+              _cache[198] || (_cache[198] = createBaseVNode("b", null, "品牌与功能", -1))
             ]),
-            createBaseVNode("span", _hoisted_308, [
-              _cache[196] || (_cache[196] = createBaseVNode("span", null, "全部功能 / 真实截图", -1)),
+            createBaseVNode("span", _hoisted_310, [
+              _cache[199] || (_cache[199] = createBaseVNode("span", null, "全部功能 / 真实截图", -1)),
               createVNode(_sfc_main$t, {
                 class: "chev",
                 name: "chev",
                 size: 14
               })
             ])
-          ], 8, _hoisted_306)
+          ], 8, _hoisted_308)
         ]),
-        createBaseVNode("div", _hoisted_309, [
+        createBaseVNode("div", _hoisted_311, [
           createBaseVNode("button", {
             class: "menu-row",
             style: { "width": "100%" },
             type: "button",
-            onClick: _cache[40] || (_cache[40] = ($event) => supportOpen.value = "community")
+            onClick: _cache[42] || (_cache[42] = ($event) => supportOpen.value = "community")
           }, [
-            createBaseVNode("span", _hoisted_310, [
+            createBaseVNode("span", _hoisted_312, [
               createVNode(_sfc_main$t, {
                 name: "user",
                 size: 17
               }),
-              _cache[197] || (_cache[197] = createBaseVNode("b", null, "交流答疑群", -1))
+              _cache[200] || (_cache[200] = createBaseVNode("b", null, "交流答疑群", -1))
             ]),
-            createBaseVNode("span", _hoisted_311, [
-              _cache[198] || (_cache[198] = createBaseVNode("span", null, "企业微信群 · 用法 / 报 bug", -1)),
+            createBaseVNode("span", _hoisted_313, [
+              _cache[201] || (_cache[201] = createBaseVNode("span", null, "企业微信群 · 用法 / 报 bug", -1)),
               createVNode(_sfc_main$t, {
                 class: "chev",
                 name: "chev",
@@ -32663,17 +32687,17 @@ const _sfc_main$1 = {
             class: "menu-row",
             style: { "width": "100%", "border-top": "1px solid #E4E8E2" },
             type: "button",
-            onClick: _cache[41] || (_cache[41] = ($event) => supportOpen.value = "reward")
+            onClick: _cache[43] || (_cache[43] = ($event) => supportOpen.value = "reward")
           }, [
-            createBaseVNode("span", _hoisted_312, [
+            createBaseVNode("span", _hoisted_314, [
               createVNode(_sfc_main$t, {
                 name: "gift",
                 size: 17
               }),
-              _cache[199] || (_cache[199] = createBaseVNode("b", null, "打赏作者", -1))
+              _cache[202] || (_cache[202] = createBaseVNode("b", null, "打赏作者", -1))
             ]),
-            createBaseVNode("span", _hoisted_313, [
-              _cache[200] || (_cache[200] = createBaseVNode("span", null, "用着顺手，请作者喝杯茶", -1)),
+            createBaseVNode("span", _hoisted_315, [
+              _cache[203] || (_cache[203] = createBaseVNode("span", null, "用着顺手，请作者喝杯茶", -1)),
               createVNode(_sfc_main$t, {
                 class: "chev",
                 name: "chev",
@@ -32681,16 +32705,16 @@ const _sfc_main$1 = {
               })
             ])
           ]),
-          createBaseVNode("a", _hoisted_314, [
-            createBaseVNode("span", _hoisted_315, [
+          createBaseVNode("a", _hoisted_316, [
+            createBaseVNode("span", _hoisted_317, [
               createVNode(_sfc_main$t, {
                 name: "mail",
                 size: 17
               }),
-              _cache[201] || (_cache[201] = createBaseVNode("b", null, "反馈与联系作者", -1))
+              _cache[204] || (_cache[204] = createBaseVNode("b", null, "反馈与联系作者", -1))
             ]),
-            createBaseVNode("span", _hoisted_316, [
-              _cache[202] || (_cache[202] = createBaseVNode("span", null, "fivecc@qq.com", -1)),
+            createBaseVNode("span", _hoisted_318, [
+              _cache[205] || (_cache[205] = createBaseVNode("span", null, "fivecc@qq.com", -1)),
               createVNode(_sfc_main$t, {
                 class: "chev",
                 name: "chev",
@@ -32699,7 +32723,7 @@ const _sfc_main$1 = {
             ])
           ])
         ]),
-        createBaseVNode("div", _hoisted_317, [
+        createBaseVNode("div", _hoisted_319, [
           createBaseVNode("span", {
             class: "brand-tap",
             onClick: tapDevTrigger,
@@ -32712,27 +32736,27 @@ const _sfc_main$1 = {
               tagline: "八收三扣，盈利有数"
             })
           ]),
-          createBaseVNode("span", _hoisted_318, [
+          createBaseVNode("span", _hoisted_320, [
             createBaseVNode("b", null, toDisplayString(unref(brandDomain)), 1),
-            _cache[203] || (_cache[203] = createBaseVNode("span", null, "v3.18.2", -1))
+            _cache[206] || (_cache[206] = createBaseVNode("span", null, "v3.18.3", -1))
           ])
         ]),
         createVNode(_component_var_popup, {
           show: logOpen.value,
           position: "bottom",
-          "onUpdate:show": _cache[43] || (_cache[43] = (v) => logOpen.value = v)
+          "onUpdate:show": _cache[45] || (_cache[45] = (v) => logOpen.value = v)
         }, {
           default: withCtx(() => [
-            createBaseVNode("div", _hoisted_319, [
-              createBaseVNode("header", _hoisted_320, [
+            createBaseVNode("div", _hoisted_321, [
+              createBaseVNode("header", _hoisted_322, [
                 createBaseVNode("div", null, [
                   createBaseVNode("b", null, "全部操作日志 · " + toDisplayString(store.value ? store.value.name : ""), 1),
-                  createBaseVNode("div", _hoisted_321, "本店日志（含代理/共管在他店的操作）· 共 " + toDisplayString(scopedLogs.value.length) + " 条，全量保留、随同步包一起流转", 1)
+                  createBaseVNode("div", _hoisted_323, "本店日志（含代理/共管在他店的操作）· 共 " + toDisplayString(scopedLogs.value.length) + " 条，全量保留、随同步包一起流转", 1)
                 ]),
                 createBaseVNode("button", {
                   class: "icon-btn",
                   "aria-label": "关闭",
-                  onClick: _cache[42] || (_cache[42] = ($event) => unref(withBusy)("正在收起日志…", async () => {
+                  onClick: _cache[44] || (_cache[44] = ($event) => unref(withBusy)("正在收起日志…", async () => {
                     logOpen.value = false;
                   }))
                 }, [
@@ -32742,16 +32766,16 @@ const _sfc_main$1 = {
                   })
                 ])
               ]),
-              createBaseVNode("div", _hoisted_322, [
+              createBaseVNode("div", _hoisted_324, [
                 (openBlock(true), createElementBlock(Fragment, null, renderList(shownLogs.value, (l) => {
                   return openBlock(), createElementBlock("div", {
                     key: l.id,
                     class: normalizeClass(["log-row", { linkable: logClickable(l) }]),
                     onClick: ($event) => openLogRow(l)
                   }, [
-                    createBaseVNode("span", _hoisted_324, toDisplayString(unref(fmtTime)(l.at)), 1),
-                    createBaseVNode("span", _hoisted_325, toDisplayString(typeText(l.type)), 1),
-                    createBaseVNode("span", _hoisted_326, [
+                    createBaseVNode("span", _hoisted_326, toDisplayString(unref(fmtTime)(l.at)), 1),
+                    createBaseVNode("span", _hoisted_327, toDisplayString(typeText(l.type)), 1),
+                    createBaseVNode("span", _hoisted_328, [
                       createTextVNode(toDisplayString(l.text), 1),
                       logClickable(l) ? (openBlock(), createBlock(_sfc_main$t, {
                         key: 0,
@@ -32759,7 +32783,7 @@ const _sfc_main$1 = {
                         size: 12,
                         class: "log-go"
                       })) : createCommentVNode("", true),
-                      createBaseVNode("em", _hoisted_327, [
+                      createBaseVNode("em", _hoisted_329, [
                         createTextVNode(toDisplayString(l.operatorName || "我"), 1),
                         logWhere(l) ? (openBlock(), createElementBlock(Fragment, { key: 0 }, [
                           createTextVNode(" · " + toDisplayString(logWhere(l)), 1)
@@ -32769,9 +32793,9 @@ const _sfc_main$1 = {
                         ], 64)) : createCommentVNode("", true)
                       ])
                     ])
-                  ], 10, _hoisted_323);
+                  ], 10, _hoisted_325);
                 }), 128)),
-                !scopedLogs.value.length ? (openBlock(), createElementBlock("div", _hoisted_328, [..._cache[204] || (_cache[204] = [
+                !scopedLogs.value.length ? (openBlock(), createElementBlock("div", _hoisted_330, [..._cache[207] || (_cache[207] = [
                   createBaseVNode("b", null, "这家店还没有日志", -1),
                   createTextVNode("开单、改库存、调拨都会记下来", -1)
                 ])])) : shownLogs.value.length < scopedLogs.value.length ? (openBlock(), createElementBlock("button", {
@@ -32780,12 +32804,12 @@ const _sfc_main$1 = {
                   style: { "margin-top": "12px" },
                   onClick: loadMoreLogs
                 }, [
-                  createBaseVNode("span", _hoisted_329, [
-                    _cache[205] || (_cache[205] = createTextVNode("还有 ", -1)),
+                  createBaseVNode("span", _hoisted_331, [
+                    _cache[208] || (_cache[208] = createTextVNode("还有 ", -1)),
                     createBaseVNode("b", null, toDisplayString(scopedLogs.value.length - shownLogs.value.length), 1),
-                    _cache[206] || (_cache[206] = createTextVNode(" 条", -1))
+                    _cache[209] || (_cache[209] = createTextVNode(" 条", -1))
                   ]),
-                  _cache[207] || (_cache[207] = createBaseVNode("span", { class: "lm-sub" }, "再看 80 条", -1)),
+                  _cache[210] || (_cache[210] = createBaseVNode("span", { class: "lm-sub" }, "再看 80 条", -1)),
                   createVNode(_sfc_main$t, {
                     name: "chev",
                     size: 14,
@@ -32800,21 +32824,21 @@ const _sfc_main$1 = {
         createVNode(_component_var_popup, {
           show: !!supportOpen.value,
           position: "bottom",
-          "onUpdate:show": _cache[48] || (_cache[48] = (v) => {
+          "onUpdate:show": _cache[50] || (_cache[50] = (v) => {
             if (!v) supportOpen.value = "";
           })
         }, {
           default: withCtx(() => [
-            createBaseVNode("div", _hoisted_330, [
-              createBaseVNode("header", _hoisted_331, [
+            createBaseVNode("div", _hoisted_332, [
+              createBaseVNode("header", _hoisted_333, [
                 createBaseVNode("div", null, [
                   createBaseVNode("b", null, toDisplayString(supportOpen.value === "community" ? "交流答疑群" : "请作者喝杯茶"), 1),
-                  createBaseVNode("div", _hoisted_332, toDisplayString(supportOpen.value === "community" ? "用法不清楚、想报 bug、有想加的功能，进群说" : "如果它帮你少算错一单、少漏一笔，就算请作者喝杯茶。"), 1)
+                  createBaseVNode("div", _hoisted_334, toDisplayString(supportOpen.value === "community" ? "用法不清楚、想报 bug、有想加的功能，进群说" : "如果它帮你少算错一单、少漏一笔，就算请作者喝杯茶。"), 1)
                 ]),
                 createBaseVNode("button", {
                   class: "icon-btn",
                   "aria-label": "关闭",
-                  onClick: _cache[44] || (_cache[44] = ($event) => supportOpen.value = "")
+                  onClick: _cache[46] || (_cache[46] = ($event) => supportOpen.value = "")
                 }, [
                   createVNode(_sfc_main$t, {
                     name: "close",
@@ -32822,61 +32846,61 @@ const _sfc_main$1 = {
                   })
                 ])
               ]),
-              createBaseVNode("div", _hoisted_333, [
+              createBaseVNode("div", _hoisted_335, [
                 supportOpen.value === "community" ? (openBlock(), createElementBlock(Fragment, { key: 0 }, [
-                  createBaseVNode("div", _hoisted_334, [
-                    createBaseVNode("span", _hoisted_335, [
+                  createBaseVNode("div", _hoisted_336, [
+                    createBaseVNode("span", _hoisted_337, [
                       createBaseVNode("img", {
                         src: COMMUNITY_QR,
                         alt: "83摊盈助手 官方企业微信社群二维码",
                         loading: "lazy",
                         decoding: "async",
-                        onLoad: _cache[45] || (_cache[45] = ($event) => $event.target.classList.add("loaded"))
+                        onLoad: _cache[47] || (_cache[47] = ($event) => $event.target.classList.add("loaded"))
                       }, null, 32),
-                      _cache[208] || (_cache[208] = createBaseVNode("i", {
+                      _cache[211] || (_cache[211] = createBaseVNode("i", {
                         class: "qr-skel",
                         "aria-hidden": "true"
                       }, null, -1))
                     ])
                   ]),
-                  _cache[209] || (_cache[209] = createBaseVNode("p", { class: "sup-tip" }, "长按图片识别，或用微信「扫一扫」。群里主要是摊主之间互相答疑，作者也会在。", -1))
+                  _cache[212] || (_cache[212] = createBaseVNode("p", { class: "sup-tip" }, "长按图片识别，或用微信「扫一扫」。群里主要是摊主之间互相答疑，作者也会在。", -1))
                 ], 64)) : (openBlock(), createElementBlock(Fragment, { key: 1 }, [
-                  createBaseVNode("div", _hoisted_336, [
+                  createBaseVNode("div", _hoisted_338, [
                     createBaseVNode("figure", null, [
-                      createBaseVNode("span", _hoisted_337, [
+                      createBaseVNode("span", _hoisted_339, [
                         createBaseVNode("img", {
                           src: REWARD_WECHAT,
                           alt: "微信赞赏码",
                           loading: "lazy",
                           decoding: "async",
-                          onLoad: _cache[46] || (_cache[46] = ($event) => $event.target.classList.add("loaded"))
+                          onLoad: _cache[48] || (_cache[48] = ($event) => $event.target.classList.add("loaded"))
                         }, null, 32),
-                        _cache[210] || (_cache[210] = createBaseVNode("i", {
+                        _cache[213] || (_cache[213] = createBaseVNode("i", {
                           class: "qr-skel",
                           "aria-hidden": "true"
                         }, null, -1))
                       ]),
-                      _cache[211] || (_cache[211] = createBaseVNode("figcaption", null, "微信", -1))
+                      _cache[214] || (_cache[214] = createBaseVNode("figcaption", null, "微信", -1))
                     ]),
                     createBaseVNode("figure", null, [
-                      createBaseVNode("span", _hoisted_338, [
+                      createBaseVNode("span", _hoisted_340, [
                         createBaseVNode("img", {
                           src: REWARD_ALIPAY,
                           alt: "支付宝赞赏码",
                           loading: "lazy",
                           decoding: "async",
-                          onLoad: _cache[47] || (_cache[47] = ($event) => $event.target.classList.add("loaded"))
+                          onLoad: _cache[49] || (_cache[49] = ($event) => $event.target.classList.add("loaded"))
                         }, null, 32),
-                        _cache[212] || (_cache[212] = createBaseVNode("i", {
+                        _cache[215] || (_cache[215] = createBaseVNode("i", {
                           class: "qr-skel",
                           "aria-hidden": "true"
                         }, null, -1))
                       ]),
-                      _cache[213] || (_cache[213] = createBaseVNode("figcaption", null, "支付宝", -1))
+                      _cache[216] || (_cache[216] = createBaseVNode("figcaption", null, "支付宝", -1))
                     ])
                   ]),
-                  _cache[214] || (_cache[214] = createBaseVNode("p", { class: "sup-tip" }, "长按识别微信或支付宝，金额随意，一分也是心意。打赏会用来继续修问题、补功能，也会给摊主群添点资料。", -1)),
-                  _cache[215] || (_cache[215] = createBaseVNode("p", { class: "sup-tip sup-note" }, "不打赏也一直能正常用，先把摊照顾好。", -1))
+                  _cache[217] || (_cache[217] = createBaseVNode("p", { class: "sup-tip" }, "长按识别微信或支付宝，金额随意，一分也是心意。打赏会用来继续修问题、补功能，也会给摊主群添点资料。", -1)),
+                  _cache[218] || (_cache[218] = createBaseVNode("p", { class: "sup-tip sup-note" }, "不打赏也一直能正常用，先把摊照顾好。", -1))
                 ], 64))
               ])
             ])
@@ -32885,24 +32909,24 @@ const _sfc_main$1 = {
         }, 8, ["show"]),
         createVNode(QrCodeSheet, {
           show: qrOpen.value,
-          "onUpdate:show": _cache[49] || (_cache[49] = ($event) => qrOpen.value = $event)
+          "onUpdate:show": _cache[51] || (_cache[51] = ($event) => qrOpen.value = $event)
         }, null, 8, ["show"]),
         createVNode(_component_var_popup, {
           show: avatarOpen.value,
           position: "bottom",
-          "onUpdate:show": _cache[53] || (_cache[53] = (v) => avatarOpen.value = v)
+          "onUpdate:show": _cache[55] || (_cache[55] = (v) => avatarOpen.value = v)
         }, {
           default: withCtx(() => [
-            createBaseVNode("div", _hoisted_339, [
-              createBaseVNode("header", _hoisted_340, [
-                _cache[216] || (_cache[216] = createBaseVNode("div", null, [
+            createBaseVNode("div", _hoisted_341, [
+              createBaseVNode("header", _hoisted_342, [
+                _cache[219] || (_cache[219] = createBaseVNode("div", null, [
                   createBaseVNode("b", null, "更换头像"),
                   createBaseVNode("div", { class: "hint" }, "上传的图会压到 128px，不占本机空间")
                 ], -1)),
                 createBaseVNode("button", {
                   class: "icon-btn",
                   "aria-label": "关闭",
-                  onClick: _cache[50] || (_cache[50] = ($event) => avatarOpen.value = false)
+                  onClick: _cache[52] || (_cache[52] = ($event) => avatarOpen.value = false)
                 }, [
                   createVNode(_sfc_main$t, {
                     name: "close",
@@ -32910,24 +32934,24 @@ const _sfc_main$1 = {
                   })
                 ])
               ]),
-              createBaseVNode("div", _hoisted_341, [
-                createBaseVNode("div", _hoisted_342, [
+              createBaseVNode("div", _hoisted_343, [
+                createBaseVNode("div", _hoisted_344, [
                   unref(state).settings.avatar ? (openBlock(), createElementBlock("img", {
                     key: 0,
                     loading: "lazy",
                     decoding: "async",
                     src: unref(state).settings.avatar,
                     alt: "当前头像"
-                  }, null, 8, _hoisted_343)) : (openBlock(), createBlock(_sfc_main$t, {
+                  }, null, 8, _hoisted_345)) : (openBlock(), createBlock(_sfc_main$t, {
                     key: 1,
                     name: "user",
                     size: 30
                   })),
-                  avatarUploading.value ? (openBlock(), createElementBlock("span", _hoisted_344, [
+                  avatarUploading.value ? (openBlock(), createElementBlock("span", _hoisted_346, [
                     createVNode(BrandLoading, { size: 26 })
                   ])) : createCommentVNode("", true)
                 ]),
-                createBaseVNode("label", _hoisted_345, [
+                createBaseVNode("label", _hoisted_347, [
                   createBaseVNode("input", {
                     type: "file",
                     accept: "image/*",
@@ -32938,15 +32962,15 @@ const _sfc_main$1 = {
                     name: "upload",
                     size: 18
                   }),
-                  _cache[217] || (_cache[217] = createBaseVNode("span", null, "从相册选一张", -1))
+                  _cache[220] || (_cache[220] = createBaseVNode("span", null, "从相册选一张", -1))
                 ]),
-                _cache[219] || (_cache[219] = createBaseVNode("div", {
+                _cache[222] || (_cache[222] = createBaseVNode("div", {
                   class: "field-label",
                   style: { "margin-top": "14px" }
                 }, "或者贴一个图片链接", -1)),
-                createBaseVNode("div", _hoisted_346, [
+                createBaseVNode("div", _hoisted_348, [
                   withDirectives(createBaseVNode("input", {
-                    "onUpdate:modelValue": _cache[51] || (_cache[51] = ($event) => avatarUrl.value = $event),
+                    "onUpdate:modelValue": _cache[53] || (_cache[53] = ($event) => avatarUrl.value = $event),
                     class: "inp",
                     placeholder: "https://…/avatar.jpg"
                   }, null, 512), [
@@ -32956,7 +32980,7 @@ const _sfc_main$1 = {
                     type: "primary",
                     onClick: useAvatarUrl
                   }, {
-                    default: withCtx(() => [..._cache[218] || (_cache[218] = [
+                    default: withCtx(() => [..._cache[221] || (_cache[221] = [
                       createTextVNode("用这个", -1)
                     ])]),
                     _: 1
@@ -32965,7 +32989,7 @@ const _sfc_main$1 = {
                 createBaseVNode("button", {
                   class: "chip",
                   style: { "margin-top": "14px" },
-                  onClick: _cache[52] || (_cache[52] = ($event) => saveAvatar(""))
+                  onClick: _cache[54] || (_cache[54] = ($event) => saveAvatar(""))
                 }, "恢复默认头像")
               ])
             ])
@@ -32975,14 +32999,14 @@ const _sfc_main$1 = {
         createVNode(_component_var_popup, {
           show: menu.value.show,
           position: "bottom",
-          "onUpdate:show": _cache[55] || (_cache[55] = (v) => menu.value.show = v)
+          "onUpdate:show": _cache[57] || (_cache[57] = (v) => menu.value.show = v)
         }, {
           default: withCtx(() => [
-            createBaseVNode("div", _hoisted_347, [
-              _cache[220] || (_cache[220] = createBaseVNode("div", { class: "drag" }, null, -1)),
-              createBaseVNode("div", _hoisted_348, [
+            createBaseVNode("div", _hoisted_349, [
+              _cache[223] || (_cache[223] = createBaseVNode("div", { class: "drag" }, null, -1)),
+              createBaseVNode("div", _hoisted_350, [
                 createBaseVNode("b", null, toDisplayString(menu.value.title), 1),
-                createBaseVNode("span", _hoisted_349, toDisplayString(menu.value.sub), 1)
+                createBaseVNode("span", _hoisted_351, toDisplayString(menu.value.sub), 1)
               ]),
               (openBlock(true), createElementBlock(Fragment, null, renderList(menu.value.items, (it, i) => {
                 return openBlock(), createElementBlock("button", {
@@ -32990,7 +33014,7 @@ const _sfc_main$1 = {
                   class: normalizeClass(["menu-row", { danger: it.danger }]),
                   onClick: ($event) => runMenu(it)
                 }, [
-                  createBaseVNode("span", _hoisted_351, [
+                  createBaseVNode("span", _hoisted_353, [
                     createBaseVNode("b", null, toDisplayString(it.label), 1),
                     createBaseVNode("span", null, toDisplayString(it.desc), 1)
                   ]),
@@ -33003,11 +33027,11 @@ const _sfc_main$1 = {
                     name: "chev",
                     size: 14
                   }))
-                ], 10, _hoisted_350);
+                ], 10, _hoisted_352);
               }), 128)),
               createBaseVNode("button", {
                 class: "menu-cancel",
-                onClick: _cache[54] || (_cache[54] = ($event) => menu.value.show = false)
+                onClick: _cache[56] || (_cache[56] = ($event) => menu.value.show = false)
               }, "取消")
             ])
           ]),
@@ -33015,32 +33039,32 @@ const _sfc_main$1 = {
         }, 8, ["show"]),
         createVNode(AgentSheet, {
           show: agentOpen.value,
-          "onUpdate:show": _cache[56] || (_cache[56] = ($event) => agentOpen.value = $event)
+          "onUpdate:show": _cache[58] || (_cache[58] = ($event) => agentOpen.value = $event)
         }, null, 8, ["show"]),
         createVNode(SharedSheet, {
           show: sharedOpen.value,
-          "onUpdate:show": _cache[57] || (_cache[57] = ($event) => sharedOpen.value = $event)
+          "onUpdate:show": _cache[59] || (_cache[59] = ($event) => sharedOpen.value = $event)
         }, null, 8, ["show"]),
         createVNode(LoginSheet, {
           show: loginOpen.value,
-          "onUpdate:show": _cache[58] || (_cache[58] = ($event) => loginOpen.value = $event)
+          "onUpdate:show": _cache[60] || (_cache[60] = ($event) => loginOpen.value = $event)
         }, null, 8, ["show"]),
         createVNode(_component_var_popup, {
           show: expAllOpen.value,
           position: "bottom",
-          "onUpdate:show": _cache[61] || (_cache[61] = (v) => expAllOpen.value = v)
+          "onUpdate:show": _cache[63] || (_cache[63] = (v) => expAllOpen.value = v)
         }, {
           default: withCtx(() => [
-            createBaseVNode("div", _hoisted_352, [
-              createBaseVNode("header", _hoisted_353, [
+            createBaseVNode("div", _hoisted_354, [
+              createBaseVNode("header", _hoisted_355, [
                 createBaseVNode("div", null, [
-                  _cache[221] || (_cache[221] = createBaseVNode("b", null, "全部杂费", -1)),
-                  createBaseVNode("div", _hoisted_354, toDisplayString(unref(expenses).length) + " 笔 · 按记录时间倒序，最新在最上面", 1)
+                  _cache[224] || (_cache[224] = createBaseVNode("b", null, "全部杂费", -1)),
+                  createBaseVNode("div", _hoisted_356, toDisplayString(unref(expenses).length) + " 笔 · 按记录时间倒序，最新在最上面", 1)
                 ]),
                 createBaseVNode("button", {
                   class: "icon-btn",
                   "aria-label": "关闭",
-                  onClick: _cache[59] || (_cache[59] = ($event) => expAllOpen.value = false)
+                  onClick: _cache[61] || (_cache[61] = ($event) => expAllOpen.value = false)
                 }, [
                   createVNode(_sfc_main$t, {
                     name: "close",
@@ -33048,15 +33072,15 @@ const _sfc_main$1 = {
                   })
                 ])
               ]),
-              createBaseVNode("div", _hoisted_355, [
+              createBaseVNode("div", _hoisted_357, [
                 (openBlock(true), createElementBlock(Fragment, null, renderList(unref(expenses), (e) => {
                   return openBlock(), createElementBlock("div", {
                     key: e.id,
                     class: "exp-row"
                   }, [
-                    createBaseVNode("div", _hoisted_356, [
+                    createBaseVNode("div", _hoisted_358, [
                       createBaseVNode("b", null, toDisplayString(e.name || unref(kindName)(e.kind)), 1),
-                      createBaseVNode("span", _hoisted_357, [
+                      createBaseVNode("span", _hoisted_359, [
                         createTextVNode(toDisplayString(unref(modeName)(e.mode)), 1),
                         e.mode !== "once" ? (openBlock(), createElementBlock(Fragment, { key: 0 }, [
                           createTextVNode(" · " + toDisplayString(ymd(e.from)) + " → " + toDisplayString(ymd(e.to)), 1)
@@ -33066,9 +33090,9 @@ const _sfc_main$1 = {
                         createTextVNode(" · " + toDisplayString(expRecorderText(e)), 1)
                       ])
                     ]),
-                    createBaseVNode("div", _hoisted_358, [
-                      createBaseVNode("b", _hoisted_359, toDisplayString(unref(money$2)(e.amount)), 1),
-                      createBaseVNode("div", _hoisted_360, [
+                    createBaseVNode("div", _hoisted_360, [
+                      createBaseVNode("b", _hoisted_361, toDisplayString(unref(money$2)(e.amount)), 1),
+                      createBaseVNode("div", _hoisted_362, [
                         createBaseVNode("button", {
                           class: "icon-btn",
                           "aria-label": "编辑",
@@ -33078,7 +33102,7 @@ const _sfc_main$1 = {
                             name: "edit",
                             size: 15
                           })
-                        ], 8, _hoisted_361),
+                        ], 8, _hoisted_363),
                         createBaseVNode("button", {
                           class: "icon-btn danger",
                           "aria-label": "删除",
@@ -33088,20 +33112,20 @@ const _sfc_main$1 = {
                             name: "trash",
                             size: 15
                           })
-                        ], 8, _hoisted_362)
+                        ], 8, _hoisted_364)
                       ])
                     ])
                   ]);
                 }), 128)),
-                !unref(expenses).length ? (openBlock(), createElementBlock("div", _hoisted_363, [..._cache[222] || (_cache[222] = [
+                !unref(expenses).length ? (openBlock(), createElementBlock("div", _hoisted_365, [..._cache[225] || (_cache[225] = [
                   createBaseVNode("b", null, "还没记过杂费", -1),
                   createTextVNode("摊位费按天摊进去，净利才准", -1)
                 ])])) : createCommentVNode("", true)
               ]),
-              createBaseVNode("footer", _hoisted_364, [
+              createBaseVNode("footer", _hoisted_366, [
                 createBaseVNode("button", {
                   class: "btn ghost",
-                  onClick: _cache[60] || (_cache[60] = ($event) => expAllOpen.value = false)
+                  onClick: _cache[62] || (_cache[62] = ($event) => expAllOpen.value = false)
                 }, "关闭")
               ])
             ])
@@ -33111,24 +33135,24 @@ const _sfc_main$1 = {
         createVNode(_component_var_popup, {
           show: expOpen.value,
           position: "bottom",
-          "onUpdate:show": _cache[71] || (_cache[71] = (v) => expOpen.value = v)
+          "onUpdate:show": _cache[73] || (_cache[73] = (v) => expOpen.value = v)
         }, {
           default: withCtx(() => [
-            createBaseVNode("div", _hoisted_365, [
-              createBaseVNode("header", _hoisted_366, [
+            createBaseVNode("div", _hoisted_367, [
+              createBaseVNode("header", _hoisted_368, [
                 createBaseVNode("div", null, [
                   createBaseVNode("b", null, toDisplayString(expEditId.value ? "修改杂费" : "记一笔杂费"), 1),
-                  editingExpense.value ? (openBlock(), createElementBlock("div", _hoisted_367, [
+                  editingExpense.value ? (openBlock(), createElementBlock("div", _hoisted_369, [
                     createTextVNode("记录人：" + toDisplayString(expRecorderText(editingExpense.value)), 1),
                     editingExpense.value.createdBy && editingExpense.value.createdBy.at ? (openBlock(), createElementBlock(Fragment, { key: 0 }, [
                       createTextVNode(" · " + toDisplayString(unref(fmtTime)(editingExpense.value.createdBy.at)), 1)
                     ], 64)) : createCommentVNode("", true)
-                  ])) : (openBlock(), createElementBlock("div", _hoisted_368, "这条会记在你名下（" + toDisplayString(unref(isAgent) ? "代理" : isSharedOwner.value ? "共享店主" : "店主") + "）", 1))
+                  ])) : (openBlock(), createElementBlock("div", _hoisted_370, "这条会记在你名下（" + toDisplayString(unref(isAgent) ? "代理" : isSharedOwner.value ? "共享店主" : "店主") + "）", 1))
                 ]),
                 createBaseVNode("button", {
                   class: "icon-btn",
                   "aria-label": "关闭",
-                  onClick: _cache[62] || (_cache[62] = ($event) => expOpen.value = false)
+                  onClick: _cache[64] || (_cache[64] = ($event) => expOpen.value = false)
                 }, [
                   createVNode(_sfc_main$t, {
                     name: "close",
@@ -33136,96 +33160,96 @@ const _sfc_main$1 = {
                   })
                 ])
               ]),
-              createBaseVNode("div", _hoisted_369, [
-                _cache[224] || (_cache[224] = createBaseVNode("div", { class: "field-label" }, "类型", -1)),
-                createBaseVNode("div", _hoisted_370, [
+              createBaseVNode("div", _hoisted_371, [
+                _cache[227] || (_cache[227] = createBaseVNode("div", { class: "field-label" }, "类型", -1)),
+                createBaseVNode("div", _hoisted_372, [
                   (openBlock(true), createElementBlock(Fragment, null, renderList(unref(EXPENSE_KINDS), (k) => {
                     return openBlock(), createElementBlock("button", {
                       key: k.key,
                       class: "chip",
                       "data-on": expForm.value.kind === k.key,
                       onClick: ($event) => pickExpKind(k)
-                    }, toDisplayString(k.name), 9, _hoisted_371);
+                    }, toDisplayString(k.name), 9, _hoisted_373);
                   }), 128))
                 ]),
-                createBaseVNode("div", _hoisted_372, toDisplayString(expKindMeta.value.hint), 1),
+                createBaseVNode("div", _hoisted_374, toDisplayString(expKindMeta.value.hint), 1),
                 withDirectives(createBaseVNode("input", {
                   class: "inp",
                   style: { "margin-top": "10px" },
-                  "onUpdate:modelValue": _cache[63] || (_cache[63] = ($event) => expForm.value.name = $event),
+                  "onUpdate:modelValue": _cache[65] || (_cache[65] = ($event) => expForm.value.name = $event),
                   placeholder: expNamePlaceholder.value,
                   maxlength: "40"
-                }, null, 8, _hoisted_373), [
+                }, null, 8, _hoisted_375), [
                   [vModelText, expForm.value.name]
                 ]),
-                _cache[225] || (_cache[225] = createBaseVNode("div", {
+                _cache[228] || (_cache[228] = createBaseVNode("div", {
                   class: "field-label",
                   style: { "margin-top": "10px" }
                 }, "金额", -1)),
                 withDirectives(createBaseVNode("input", {
                   class: "inp tnum",
-                  "onUpdate:modelValue": _cache[64] || (_cache[64] = ($event) => expForm.value.amount = $event),
+                  "onUpdate:modelValue": _cache[66] || (_cache[66] = ($event) => expForm.value.amount = $event),
                   inputmode: "decimal",
                   placeholder: "0.00"
                 }, null, 512), [
                   [vModelText, expForm.value.amount]
                 ]),
-                createBaseVNode("div", _hoisted_374, [
+                createBaseVNode("div", _hoisted_376, [
                   (openBlock(), createElementBlock(Fragment, null, renderList(EXP_QUICK_AMOUNTS, (a) => {
                     return createBaseVNode("button", {
                       key: a,
                       class: "chip sm",
                       onClick: ($event) => expForm.value.amount = String(a)
-                    }, "¥" + toDisplayString(a), 9, _hoisted_375);
+                    }, "¥" + toDisplayString(a), 9, _hoisted_377);
                   }), 64))
                 ]),
-                _cache[226] || (_cache[226] = createBaseVNode("div", {
+                _cache[229] || (_cache[229] = createBaseVNode("div", {
                   class: "field-label",
                   style: { "margin-top": "10px" }
                 }, "怎么算", -1)),
-                createBaseVNode("div", _hoisted_376, [
+                createBaseVNode("div", _hoisted_378, [
                   (openBlock(true), createElementBlock(Fragment, null, renderList(unref(EXPENSE_MODES), (m) => {
                     return openBlock(), createElementBlock("button", {
                       key: m.key,
                       class: "chip",
                       "data-on": expForm.value.mode === m.key,
                       onClick: ($event) => expForm.value.mode = m.key
-                    }, toDisplayString(m.name), 9, _hoisted_377);
+                    }, toDisplayString(m.name), 9, _hoisted_379);
                   }), 128))
                 ]),
-                createBaseVNode("div", _hoisted_378, [
+                createBaseVNode("div", _hoisted_380, [
                   createBaseVNode("button", {
                     class: "chip sm",
-                    onClick: _cache[65] || (_cache[65] = ($event) => {
+                    onClick: _cache[67] || (_cache[67] = ($event) => {
                       expForm.value.from = ymd(new Date((/* @__PURE__ */ new Date()).getFullYear(), (/* @__PURE__ */ new Date()).getMonth(), 1));
                       expForm.value.to = ymd(new Date((/* @__PURE__ */ new Date()).getFullYear(), (/* @__PURE__ */ new Date()).getMonth() + 1, 0));
                     })
                   }, "按本月"),
                   createBaseVNode("button", {
                     class: "chip sm",
-                    onClick: _cache[66] || (_cache[66] = ($event) => {
+                    onClick: _cache[68] || (_cache[68] = ($event) => {
                       expForm.value.from = ymd(unref(startOfDay)());
                       expForm.value.to = ymd(unref(startOfDay)());
                     })
                   }, "只记今天")
                 ]),
-                createBaseVNode("div", _hoisted_379, [
+                createBaseVNode("div", _hoisted_381, [
                   createBaseVNode("label", null, [
                     createBaseVNode("span", null, toDisplayString(expForm.value.mode === "once" ? "发生日期" : "开始"), 1),
                     withDirectives(createBaseVNode("input", {
                       class: "inp",
                       type: "date",
-                      "onUpdate:modelValue": _cache[67] || (_cache[67] = ($event) => expForm.value.from = $event)
+                      "onUpdate:modelValue": _cache[69] || (_cache[69] = ($event) => expForm.value.from = $event)
                     }, null, 512), [
                       [vModelText, expForm.value.from]
                     ])
                   ]),
-                  expForm.value.mode !== "once" ? (openBlock(), createElementBlock("label", _hoisted_380, [
-                    _cache[223] || (_cache[223] = createBaseVNode("span", null, "结束", -1)),
+                  expForm.value.mode !== "once" ? (openBlock(), createElementBlock("label", _hoisted_382, [
+                    _cache[226] || (_cache[226] = createBaseVNode("span", null, "结束", -1)),
                     withDirectives(createBaseVNode("input", {
                       class: "inp",
                       type: "date",
-                      "onUpdate:modelValue": _cache[68] || (_cache[68] = ($event) => expForm.value.to = $event)
+                      "onUpdate:modelValue": _cache[70] || (_cache[70] = ($event) => expForm.value.to = $event)
                     }, null, 512), [
                       [vModelText, expForm.value.to]
                     ])
@@ -33234,18 +33258,18 @@ const _sfc_main$1 = {
                 withDirectives(createBaseVNode("input", {
                   class: "inp",
                   style: { "margin-top": "10px" },
-                  "onUpdate:modelValue": _cache[69] || (_cache[69] = ($event) => expForm.value.note = $event),
+                  "onUpdate:modelValue": _cache[71] || (_cache[71] = ($event) => expForm.value.note = $event),
                   placeholder: "备注（选填）",
                   maxlength: "80"
                 }, null, 512), [
                   [vModelText, expForm.value.note]
                 ]),
-                createBaseVNode("div", _hoisted_381, toDisplayString(expHint.value), 1)
+                createBaseVNode("div", _hoisted_383, toDisplayString(expHint.value), 1)
               ]),
-              createBaseVNode("footer", _hoisted_382, [
+              createBaseVNode("footer", _hoisted_384, [
                 createBaseVNode("button", {
                   class: "btn ghost",
-                  onClick: _cache[70] || (_cache[70] = ($event) => expOpen.value = false)
+                  onClick: _cache[72] || (_cache[72] = ($event) => expOpen.value = false)
                 }, "取消"),
                 createBaseVNode("button", {
                   class: "btn jade",
@@ -33256,24 +33280,24 @@ const _sfc_main$1 = {
           ]),
           _: 1
         }, 8, ["show"]),
-        rebuild.value.on ? (openBlock(), createElementBlock("div", _hoisted_383, [
-          createBaseVNode("div", _hoisted_384, [
-            createBaseVNode("div", _hoisted_385, [
+        rebuild.value.on ? (openBlock(), createElementBlock("div", _hoisted_385, [
+          createBaseVNode("div", _hoisted_386, [
+            createBaseVNode("div", _hoisted_387, [
               createVNode(BrandLoading, { size: 58 }),
-              _cache[227] || (_cache[227] = createBaseVNode("div", { class: "busy-slogan" }, [
+              _cache[230] || (_cache[230] = createBaseVNode("div", { class: "busy-slogan" }, [
                 createTextVNode("八方营收，减除三费"),
                 createBaseVNode("br"),
                 createTextVNode("摆摊算盈")
               ], -1))
             ]),
-            createBaseVNode("div", _hoisted_386, toDisplayString(rebuild.value.title), 1),
-            createBaseVNode("div", _hoisted_387, toDisplayString(rebuild.value.text), 1),
-            createBaseVNode("div", _hoisted_388, [
+            createBaseVNode("div", _hoisted_388, toDisplayString(rebuild.value.title), 1),
+            createBaseVNode("div", _hoisted_389, toDisplayString(rebuild.value.text), 1),
+            createBaseVNode("div", _hoisted_390, [
               createBaseVNode("i", {
                 style: normalizeStyle({ width: rebuild.value.pct + "%" })
               }, null, 4)
             ]),
-            createBaseVNode("div", _hoisted_389, toDisplayString(rebuild.value.mode === "rebuild" ? "完成后页面自动刷新。" : "") + "请不要关闭页面、切到别的标签页或锁屏。", 1),
+            createBaseVNode("div", _hoisted_391, toDisplayString(rebuild.value.mode === "rebuild" ? "完成后页面自动刷新。" : "") + "请不要关闭页面、切到别的标签页或锁屏。", 1),
             rebuild.value.canClose ? (openBlock(), createElementBlock("button", {
               key: 0,
               class: "busy-close",
@@ -33284,13 +33308,13 @@ const _sfc_main$1 = {
         ])) : createCommentVNode("", true),
         createVNode(HelpSheet, {
           show: helpOpen.value,
-          "onUpdate:show": _cache[72] || (_cache[72] = ($event) => helpOpen.value = $event)
+          "onUpdate:show": _cache[74] || (_cache[74] = ($event) => helpOpen.value = $event)
         }, null, 8, ["show"])
       ]);
     };
   }
 };
-const MeView = /* @__PURE__ */ _export_sfc(_sfc_main$1, [["__scopeId", "data-v-1b3e6026"]]);
+const MeView = /* @__PURE__ */ _export_sfc(_sfc_main$1, [["__scopeId", "data-v-73c3e815"]]);
 const errBox = reactive({ list: [], count: 0, seen: 0 });
 let installed$1 = false;
 const MAX = 30;
@@ -33355,9 +33379,9 @@ function warmWorkersWhenIdle() {
   if (scheduled) return;
   scheduled = true;
   const c = typeof navigator !== "undefined" && (navigator.connection || navigator.mozConnection || navigator.webkitConnection);
-  if (c && (c.saveData || c.effectiveType === "slow-2g" || c.effectiveType === "2g")) return;
+  const slow = c && (c.saveData || c.effectiveType === "slow-2g" || c.effectiveType === "2g");
   const run2 = () => {
-    preloadCodecWorker().catch(() => {
+    if (!slow) preloadCodecWorker().catch(() => {
     });
     preloadAutoSyncWorker().catch(() => {
     });
@@ -33461,7 +33485,7 @@ const RAPID_SELECTOR = ".round, .tabs button, .pay-methods button, [data-rapid]"
 const _sfc_main = {
   __name: "App",
   setup(__props) {
-    const DevConsole = defineAsyncComponent(() => __vitePreload(() => import("./DevConsole-DDcdJHVD.js"), true ? __vite__mapDeps([0,1,2,3,4,5,6,7]) : void 0, import.meta.url));
+    const DevConsole = defineAsyncComponent(() => __vitePreload(() => import("./DevConsole-DP1JQOGH.js"), true ? __vite__mapDeps([0,1,2,3,4,5,6,7]) : void 0, import.meta.url));
     watch(devMode, (on) => {
       if (on) __vitePreload(() => Promise.resolve().then(() => devmode), true ? void 0 : void 0, import.meta.url).then((m) => m.installDevTools()).catch(() => {
       });

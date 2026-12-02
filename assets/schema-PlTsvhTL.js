@@ -81,7 +81,10 @@ function defaultSettings() {
     showCost: true,
     // 店主视角是否显示成本/毛利（代理永远不显示）
     voice: false,
-    // 收款后语音播报金额/找零（总开关）
+    // 开启语音播报（总开关）
+    /* 【播报时机】-paid = 结算后自动播报（默认，原「收款后语音播报」）；
+       checkout = 进到结算页就自动播报一遍应收，方便顾客当面听清。两者互斥。 */
+    voiceWhen: "paid",
     /* 【语音来源】-system = 浏览器自带语音（默认，零配置）；
        pack = 拼接语音包（本地 mp3 按词拼，支持方言/音色，音频在 public/audio）。 */
     voiceMode: "system",

@@ -944,7 +944,7 @@
     if (a >= 0 && b > a) return JSON.parse(t.slice(a, b + 1));
     throw new Error("数据包格式不对");
   }
-  async function timedFetch(url, opts = {}, timeoutMs = 45e3) {
+  async function timedRead(url, opts, timeoutMs, read) {
     const ctl = new AbortController();
     const timer = setTimeout(() => {
       try {
@@ -954,7 +954,8 @@
     }, timeoutMs);
     try {
       const res = await fetch(url, { ...opts, signal: ctl.signal });
-      return res;
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      return await read(res);
     } finally {
       clearTimeout(timer);
     }
@@ -993,12 +994,10 @@
     const file = new File([text], name, { type: "application/json" });
     fd.append("files", file, name);
     fd.append("expiryHours", String(Math.max(1, Number(expiryHours) || 1)));
-    const res = await timedFetch(apiBase + "/upload/local", {
+    const json = await timedRead(apiBase + "/upload/local", {
       method: "POST",
       body: fd
-    }, timeoutMs || 6e4);
-    if (!res.ok) throw new Error("上传失败 HTTP " + res.status);
-    const json = await res.json().catch(() => null);
+    }, timeoutMs || 6e4, (res) => res.json().catch(() => null));
     return normalizeUpload(json, name, origin);
   }
   async function extractAndUpload(payload) {
@@ -1053,9 +1052,7 @@
     };
   }
   async function fetchPack({ url, timeoutMs }) {
-    const res = await timedFetch(url, { mode: "cors" }, timeoutMs || 45e3);
-    if (!res.ok) throw new Error("下载失败 HTTP " + res.status);
-    const text = await res.text();
+    const text = await timedRead(url, { mode: "cors" }, timeoutMs || 45e3, (res) => res.text());
     const pack = decodeText(text);
     return { pack, bytes: text.length };
   }

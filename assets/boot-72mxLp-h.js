@@ -1,6 +1,6 @@
 import "./modulepreload-polyfill-DaKOjhqt.js";
 import { f as findProfileWithAgentStore, s as switchProfile, a as findProfileByAgentCode, b as addProfile, g as getOrCreateProfile, i as initStorage, d as dbNameForProfile, c as storage } from "./index-DKdvLXV1.js";
-import { C as COLLECTIONS } from "./schema-bTvutXbW.js";
+import { C as COLLECTIONS } from "./schema-PlTsvhTL.js";
 function fromBase64(b64) {
   const bin = atob(String(b64 || ""));
   const bytes = new Uint8Array(bin.length);
