@@ -105,14 +105,40 @@
 
       var params = new URLSearchParams(location.search)
       var id = String(params.get('id') || '').trim()
+      /* 【代转备用通道】-极简快传 / UpFile / 极速传 给的是第三方地址，名字是 ASCII 乱码。
+         云导出改由 83 出一条 /dl/?u=<上游地址> 的链接，这里替用户读回字节并按中文名存下，
+         用户拿到的文件名和以前主通道一致。上游只认白名单，别这里变成任意下载器。 */
+      var upstream = String(params.get('u') || '').trim()
       /* 排障开关：?manual=1 停在页面上，不自动下载，方便检查入口页本身 */
       var manual = params.get('manual') === '1'
       /* 兼容可能被聊天工具改写成 #id=xxx&name=xxx 的链接 */
-      if (!id && location.hash) {
+      if (!id && !upstream && location.hash) {
         var hp = new URLSearchParams(location.hash.replace(/^#/, ''))
         id = String(hp.get('id') || '').trim()
+        upstream = String(hp.get('u') || '').trim()
       }
-      if (!/^[A-Za-z0-9_-]{5,}$/.test(id)) {
+      var ALLOW_HOSTS = [
+        '8-3.de5.net',
+        'tempfile.org', 'www.tempfile.org',
+        '123share.cn', 'www.123share.cn',
+        'upfile.live', 'www.upfile.live',
+        'jisuchuan.com', 'www.jisuchuan.com'
+      ]
+      function hostOf (u) {
+        try { return new URL(u).host.toLowerCase() } catch (e) { return '' }
+      }
+      var srcHost = ''
+      if (upstream) {
+        if (!/^https:\/\//i.test(upstream)) {
+          fail('这条下载链接的来源地址不完整，可能复制时被截断了。')
+          return
+        }
+        srcHost = hostOf(upstream)
+        if (ALLOW_HOSTS.indexOf(srcHost) < 0) {
+          fail('这条链接不是 83 摊盈助手认可的下载来源。')
+          return
+        }
+      } else if (!/^[A-Za-z0-9_-]{5,}$/.test(id)) {
         fail('链接里缺少文件编号，可能复制时被截断了。')
         return
       }
@@ -132,7 +158,7 @@
         filename = filename.slice(0, dot > 20 ? dot : filename.length).slice(0, 120 - ext.length) + ext
       }
 
-      var target = 'https://tempfile.org/' + encodeURIComponent(id) + '/download'
+      var target = upstream || ('https://tempfile.org/' + encodeURIComponent(id) + '/download')
       var downloading = false
 
       fileEl.textContent = ''
@@ -143,8 +169,16 @@
         fileEl.appendChild(nameLine)
       }
       var idLine = document.createElement('span')
-      idLine.textContent = '文件编号：' + id
+      idLine.textContent = srcHost ? ('来源：' + srcHost) : ('文件编号：' + id)
       fileEl.appendChild(idLine)
+
+      if (srcHost) {
+        var srcLabel = /123share/.test(srcHost) ? '极简快传'
+          : /upfile/.test(srcHost) ? 'UpFile'
+          : /jisuchuan/.test(srcHost) ? '极速传'
+          : '临时网盘'
+        desc.textContent = '文件临时存在「' + srcLabel + '」，83摊盈助手替你读回来并按原文件名保存。'
+      }
 
       function isWeChat () { return /MicroMessenger/i.test(navigator.userAgent || '') }
 
@@ -187,6 +221,10 @@
             signal: ctl ? ctl.signal : undefined
           })
           if (!res.ok) throw new Error('HTTP ' + res.status)
+          var ctype = String(res.headers.get('Content-Type') || '')
+          /* 备用通道有的把下载做成一张网页（UpFile / 极速传的分享页）：
+             读回来是 HTML，改名字也没意义，直接跳去它自己的页面让用户点。 */
+          if (/text\/html/i.test(ctype)) throw new Error('NOT_A_FILE')
           var len = Number(res.headers.get('Content-Length') || 0)
           /* 超大文件不在页面里整包进内存；直接跳转，避免手机浏览器被撑爆。 */
           if (len && len > 64 * 1024 * 1024) throw new Error('FILE_TOO_LARGE')
@@ -195,7 +233,7 @@
           var url = URL.createObjectURL(blob)
           var a = document.createElement('a')
           a.href = url
-          a.download = filename || ('83-download-' + id)
+          a.download = filename || ('83-download-' + (id || 'cloud'))
           a.style.display = 'none'
           document.body.appendChild(a)
           a.click()
@@ -205,8 +243,8 @@
           tip.textContent = '文件名已按原始中文名保存；微信里如果没反应，请复制链接到系统浏览器。'
           setIdle('重新下载')
         } catch (e) {
-          /* 读取失败不挡下载：退回 tempfile 原始地址，至少文件能拿到。 */
-          desc.textContent = '浏览器没读到文件，正在改用临时地址下载…'
+          /* 读取失败不挡下载：退回上游原始地址，至少文件能拿到。 */
+          desc.textContent = '浏览器没读到文件，正在改用原始下载页…'
           goTarget()
         } finally {
           if (timer) clearTimeout(timer)
